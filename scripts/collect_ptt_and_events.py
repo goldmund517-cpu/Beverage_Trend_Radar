@@ -150,127 +150,70 @@ def classify_news_to_event(item):
         else:
             return {
                 "event_key": "EVT-ROUNDUP-MULTI-PROMO",
-                "brand_label": "跨品牌合集（雙11與買一送一懶人包）",
-                "event_title": "【多品牌促銷合集】雙11、立冬與週末手搖飲「買一送一／11元」跨品牌優惠懶人包（涵蓋 CoCo、迷客夏、日出茶太、五桐號、星巴克、鶴茶樓等）",
+                "brand_label": "跨品牌合集（促銷與買一送一懶人包）",
+                "event_title": "【多品牌促銷合集】近期手搖飲「買一送一／優惠／聯名」跨品牌懶人包",
                 "event_categories": ["合集", "促銷"],
                 "is_merged_event": True,
-                "merge_basis": "媒體例行彙整之跨品牌買一送一與雙11促銷懶人包（合集），歸類為「合集（促銷）」，避免將媒體轉載與合集篇數誤當成單一商品熱度。"
+                "merge_basis": "媒體例行彙整之跨品牌買一送一與促銷懶人包（合集），歸類為「合集（促銷）」，避免將媒體轉載與合集篇數誤當成單一商品熱度。"
             }
 
-    # 2. 單一品牌事件歸納（僅在確認同品牌、同系列／同活動時歸納；無法確認同源者一律保留單篇獨立！）
+    # 2. 單一品牌事件歸納（動態依「品牌＋主題／系列／引號品名」歸納，不寫死特定月份事件）
     if len(brands_in_title) == 1:
         b = brands_in_title[0]
+        # 提取標題中的主題詞或引號品名
+        quoted = re.findall(r"[「『]([^」』]{2,16})[」』]", title)
+        promo_words = {"買一送一", "買1送1", "優惠", "免費", "折", "半價", "推薦", "必喝"}
+        valid_quotes = [q for q in quoted if not any(pw in q for pw in promo_words)]
 
-        # (A) 迷客夏
-        if b == "迷客夏":
-            if any(k in title for k in ["太妃", "森半", "法芙娜", "買11送11", "買11贈11", "買11 送 11", "新品抹茶", "抹茶戰局", "抹茶、太妃"]):
-                return {
-                    "event_key": "EVT-MILKSHA-WINTER-1111",
-                    "brand_label": "迷客夏 Milksha",
-                    "event_title": "迷客夏 — 冬季新品「太妃序曲／太妃奶Q／森半抹茶」上市、法芙娜可可回歸暨雙11「買11送11／11元娜杯紅茶」活動",
-                    "event_categories": ["新品", "舊品回歸", "促銷"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一波冬季菜單改版暨雙11檔期（2026/11/09～11/11 發布），涵蓋新品（太妃序曲、太妃奶Q、森半抹茶）、舊品回歸（法芙娜可可）與雙11促銷（買11送11、11元娜杯紅茶）。"
-                }
-            if "糖燻奶霜" in title or "迷客夏3.0" in title or "全台最大迷客夏" in title:
-                return {
-                    "event_key": "EVT-MILKSHA-SMOKED-CREAM",
-                    "brand_label": "迷客夏 Milksha",
-                    "event_title": "迷客夏 — 「迷客夏 3.0」新店型開幕暨限定新品「娜杯糖燻奶霜」折 10 元促銷",
-                    "event_categories": ["新品", "促銷"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一事件（2026/10/27～10/28 迷客夏 3.0 概念店開幕與新品「娜杯糖燻奶霜」上市折 10 元優惠）。"
-                }
-            if "朵莉之家" in title:
-                return {
-                    "event_key": "EVT-MILKSHA-DOLLY",
-                    "brand_label": "迷客夏 Milksha",
-                    "event_title": "迷客夏 × 金馬入圍動畫《歡迎來到朵莉之家》聯名暨 75 折限定套組促銷",
-                    "event_categories": ["促銷"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一跨界動漫聯名活動（迷客夏 ×《歡迎來到朵莉之家》75 折套組）。"
-                }
+        theme_aliases = [
+            (["聖誕", "耶誕", "酷卡"], "聖誕檔期"),
+            (["ZO&FRIENDS", "GD愛貓", "小雛菊", "聯名"], "聯名活動"),
+            (["草莓"], "草莓系列"),
+            (["芋泥"], "芋泥系列"),
+            (["抹茶"], "抹茶系列"),
+            (["可可", "巧克力", "絲絨可可"], "可可系列"),
+            (["買一送一", "買1送1", "好友日"], "買一送一"),
+            (["皮克敏", "Pikmin"], "皮克敏聯名"),
+            (["柚"], "柚子系列"),
+            (["太妃"], "太妃系列"),
+            (["蕎麥"], "蕎麥系列"),
+            (["榴槤"], "榴槤系列"),
+            (["酪梨"], "酪梨系列"),
+            (["葡萄"], "葡萄系列"),
+            (["蘋果", "紅蘋"], "蘋果系列"),
+            (["芒果"], "芒果系列"),
+            (["奶茶"], "奶茶系列"),
+            (["回歸"], "經典回歸"),
+        ]
+        matched_theme = None
+        for keys, canon_topic in theme_aliases:
+            if any(k.lower() in title.lower() for k in keys):
+                matched_theme = canon_topic
+                break
+        topic_name = matched_theme or (valid_quotes[0] if valid_quotes else None)
 
-        # (B) CoCo都可
-        if b == "CoCo都可":
-            if any(k in title for k in ["皮克敏", "Pikmin"]):
-                return {
-                    "event_key": "EVT-COCO-PIKMIN",
-                    "brand_label": "CoCo都可",
-                    "event_title": "CoCo都可 ×《Pikmin Bloom 皮克敏》聯名活動（8款咖啡杯造型飾品皮克敏／金色花苗與特殊明信片）",
-                    "event_categories": ["促銷"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一跨界遊戲聯名活動（11/5 開跑之 CoCo × Pikmin Bloom 咖啡杯飾品金色花苗與明信片活動）。"
-                }
-            if any(k in title for k in ["可可甜心", "可可珍奶", "蕎麥可可"]):
-                return {
-                    "event_key": "EVT-COCO-COCOSWEET",
-                    "brand_label": "CoCo都可",
-                    "event_title": "CoCo都可 — 冬季「可可甜心」系列（可可珍奶、蕎麥可可）新品上市暨 2 杯 85 元促銷",
-                    "event_categories": ["新品", "促銷"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一系列冬季新品（11/1 開賣之 CoCo「可可甜心」系列：可可珍奶、蕎麥可可 2 杯 85 元）。"
-                }
-            if any(k in title for k in ["百香雙響炮", "冬韻擂茶", "28茉", "粉角", "買一送一", "好友日"]) and "菜單推薦" not in title:
-                return {
-                    "event_key": "EVT-COCO-BOGO-FLASH",
-                    "brand_label": "CoCo都可",
-                    "event_title": "CoCo都可 — 常態品項單日快閃促銷（百香雙響炮／咖啡特調／冬韻擂茶買一送一）",
-                    "event_categories": ["促銷"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌單日好友日／雙11快閃買一送一促銷報導。"
-                }
+        if topic_name and not any(skip in title for skip in ["菜單推薦", "熱銷榜"]):
+            import hashlib
+            slug = hashlib.md5(f"{b}:{topic_name}".encode("utf-8")).hexdigest()[:8].upper()
+            cats = []
+            if any(k in title for k in ["回歸", "重磅回歸", "復刻"]):
+                cats.append("舊品回歸")
+            if any(k in title for k in ["新品", "新推", "開賣", "上市", "登場", "限定", "系列"]):
+                cats.append("新品")
+            if any(k in title for k in ["買一送一", "買1送1", "優惠", "折", "送", "免費", "抽", "聯名"]):
+                cats.append("促銷")
+            if not cats:
+                cats.append("新品")
+            return {
+                "event_key": f"EVT-BRAND-{slug}",
+                "brand_label": b,
+                "event_title": f"{b} — 「{topic_name}」相關新品／活動報導",
+                "event_categories": cats,
+                "is_merged_event": True,
+                "merge_basis": f"同品牌（{b}）且標題聚焦共同主題「{topic_name}」之新聞報導。"
+            }
 
-        # (C) 龜記茗品
-        if b == "龜記茗品":
-            if any(k in title for k in ["Oatly", "抹茶"]):
-                return {
-                    "event_key": "EVT-GUIJI-OATLY-MATCHA",
-                    "brand_label": "龜記茗品",
-                    "event_title": "龜記茗品 × Oatly 聯名 — 3 款抹茶手搖新品（抹茶燕麥乳系列，11/16 開賣）",
-                    "event_categories": ["新品"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一聯名新品系列（2026/11/02 發布之龜記 × Oatly 3 款抹茶新品）。"
-                }
-
-        # (D) 麻古茶坊
-        if b == "麻古茶坊":
-            if "芋泥" in title:
-                return {
-                    "event_key": "EVT-MACU-TARO-RETURN",
-                    "brand_label": "麻古茶坊 MACU",
-                    "event_title": "麻古茶坊 — 冬季「濃厚芋泥系列」三款人氣飲品回歸開賣",
-                    "event_categories": ["舊品回歸"],
-                    "is_merged_event": False,
-                    "merge_basis": "單一品牌明確舊品回歸事件（麻古茶坊冬季芋泥系列回歸）。"
-                }
-
-        # (E) 大茗本位製茶堂
-        if b == "大茗本位製茶堂":
-            if any(k in title for k in ["榴槤", "芒果美式"]):
-                return {
-                    "event_key": "EVT-DAMING-DURIAN",
-                    "brand_label": "大茗本位製茶堂",
-                    "event_title": "大茗本位製茶堂 — 萬聖節限定「榴槤冰淇淋茶飲／手搖飲」與芒果美式新品",
-                    "event_categories": ["新品"],
-                    "is_merged_event": True,
-                    "merge_basis": "同品牌、同一波萬聖節限定新品（2026/10/19～10/20 發布之大茗榴槤冰淇淋茶飲與芒果美式）。"
-                }
-
-        # (F) 珍煮丹
-        if b == "珍煮丹":
-            if "蕎麥" in title:
-                return {
-                    "event_key": "EVT-TRUEDAN-BUCKWHEAT",
-                    "brand_label": "珍煮丹",
-                    "event_title": "珍煮丹 — 「蕎麥系列」無咖啡因穀物手搖新品上市",
-                    "event_categories": ["新品"],
-                    "is_merged_event": False,
-                    "merge_basis": "單一品牌明確新品上市報導。"
-                }
-
-    # 3. 嚴格遵守「無法確認同源的內容，不要強制合併」：
-    #    其餘單篇報導（如單篇菜單盤點、單篇跨業聯名沐浴乳、便利商店皮克敏、無明確同源之單篇報導）一律獨立保留！
+    # 3. 無法確認同源的單篇報導一律獨立保留！
     brand_str = "、".join(brands_in_title) if brands_in_title else "非單一手搖品牌／跨通路新聞（待單篇核對）"
     cats = []
     if any(k in title for k in ["回歸", "重磅回歸", "復刻"]):
@@ -288,165 +231,93 @@ def classify_news_to_event(item):
         "event_title": f"【單篇獨立保留（未強制合併）】{title}",
         "event_categories": cats,
         "is_merged_event": False,
-        "merge_basis": "依驗收規範「無法確認同源的內容，不要強制合併」，此篇與其他手搖飲新品事件不同源（或屬單篇獨立題材），保留為獨立單篇事件。"
+        "merge_basis": "依驗收規範「無法確認同源的內容，不要強制合併」，此篇保留為獨立單篇事件。"
     }
 
 
-def build_three_crosscheck_cases(events_by_id, ptt_payload):
+def build_three_crosscheck_cases(ordered_events, ptt_payload):
     """
-    依第 4、5 點要求：
-    選三個新聞事件，查找本次 PTT 採集範圍內是否有對應的消費者討論。
-    找不到時寫「本次採集範圍內未找到」，絕不寫成「無人討論」；不必硬湊三個成功案例。
-    每個案例並列「媒體報導了什麼」「使用者實際說了什麼」「目前還不知道什麼」，附來源供核對。
+    動態選取目前新聞聲量最高的前 3 個單一品牌焦點事件，
+    查找本次 PTT 採集範圍內是否有對應的消費者討論，找不到時明確寫「本次採集範圍內未找到」。
     """
-    ev_milksha = events_by_id["EVT-MILKSHA-WINTER-1111"]
-    ev_coco = events_by_id["EVT-COCO-PIKMIN"]
-    ev_macu = events_by_id["EVT-MACU-TARO-RETURN"]
-
-    return [
-        {
-            "case_id": "CASE-01",
-            "event_id": ev_milksha["event_id"],
-            "brand_label": ev_milksha["brand_label"],
-            "event_title": ev_milksha["event_title"],
-            "event_categories": ev_milksha["event_categories"],
-            "media_source_count": ev_milksha["source_count"],
-            "ptt_match_status": "本次採集範圍內未找到（當期冬季新品討論）",
-            "what_media_reported": {
-                "summary": (
-                    f"共 {ev_milksha['source_count']} 筆依連結去重的新聞紀錄（涵蓋 {ev_milksha['unique_publisher_count']} 家媒體，如 UDN 聯合新聞網、NOWnews 今日新聞、ETtoday 旅遊雲、Niusnews 妞新聞、食尚玩家、工商時報等）"
-                    "集中於 2026-11-09 至 2026-11-11 報導：迷客夏於 11/11 推出冬季限定「太妃序曲」系列、全新咀嚼配料「太妃奶Q」、日本「森半抹茶／靜岡焙茶」升級新品，"
-                    "同場宣布人氣「法芙娜可可」系列回歸，並搭配雙11祭出「線上買11送11」、「點新品免費加太妃奶Q」與「11元加購娜杯紅茶」促銷。部分媒體標題使用「未開賣就爆紅」「眾店員求饒」等宣傳字眼。"
-                ),
-                "verified_sources": ev_milksha["source_records"][:5]
-            },
-            "what_users_actually_said": {
-                "status_badge": "本次採集範圍內未找到",
-                "summary": (
-                    "【本次採集範圍內未找到】針對 2026 年 11 月剛上市之「太妃序曲／太妃奶Q／森半抹茶」新品及雙11買11送11活動，於 PTT 飲料板 (Drink) 最新文章列表與關鍵字搜尋（q=迷客夏）中，均未找到對應的消費者試喝心得或討論。"
-                    "\n\n📌 實際檢索結果核對：在 PTT Drink 板搜尋「迷客夏」共回傳 20 筆歷史文章，其中最新兩篇為 2026-08-05 的 `[贈送] 迷客夏 10元折價券五張`（作者 dollysheep24）與 2026-04-29 的 `[討論] 迷客夏九折優惠`（作者 hc726，徵求共用會員累積點數）；"
-                    "最近一篇實際飲品心得則停留在 2025-06-06 的 `[心得] 迷客夏台味海鹽檸檬可樂、可樂拿鐵`。由此可證：媒體高達 14 篇的密集宣傳與「爆紅」標題，屬於上市初期之公關與促銷曝光，在本次 PTT 採集範圍內尚無消費者實測口碑。"
-                ),
-                "ptt_search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E8%BF%B7%E5%AE%A2%E5%A4%8F",
-                "referenced_ptt_articles": [
-                    {
-                        "ptt_evidence_id": "PTT-DRINK-007",
-                        "title": "[贈送] 迷客夏 10元折價券五張",
-                        "author": "dollysheep24 (妃妃)",
-                        "published_at": "Wed Aug  5 13:49:20 2026",
-                        "url": "https://www.ptt.cc/bbs/Drink/M.1785908962.A.C9D.html",
-                        "relevance_note": "PTT Drink 板搜尋「迷客夏」最新第 1 篇（8/05 折價券贈送文，非 11 月冬季新品討論）"
-                    },
-                    {
-                        "ptt_evidence_id": "PTT-DRINK-008",
-                        "title": "[討論] 迷客夏九折優惠",
-                        "author": "hc726 (妞兒)",
-                        "published_at": "Wed Apr 29 00:34:35 2026",
-                        "url": "https://www.ptt.cc/bbs/Drink/M.1777394077.A.184.html",
-                        "relevance_note": "PTT Drink 板搜尋「迷客夏」最新第 2 篇（4/29 會員九折討論，非 11 月冬季新品討論）"
-                    }
-                ]
-            },
-            "what_is_still_unknown": [
-                "消費者對新配料「太妃奶Q」與「森半抹茶」升級版的實際口味評價（甜度是否過甜、抹味是否濃厚、無糖是否好喝）目前未知。",
-                "雙11「線上買11送11」與門市「11元加購娜杯紅茶」的實際兌換率、門市排隊狀況與真實銷量未知（媒體標題「眾店員求饒」無公開量化數據佐證）。",
-                "由於 Google News RSS 僅含標題與摘要，11 款冬季新品的完整單杯定價（中杯／大杯價格表）尚未從 RSS 欄位取得，需進入新聞內文或官網菜單核對。",
-                "Threads、Dcard 手搖板、Instagram Reels 等其他年輕社群平台是否有開箱討論，因目前尚未納入正式自動化採集，現階段標示為「未知／未取得」（絕不將 PTT 未找到等同於全網無人討論）。"
-            ]
-        },
-        {
-            "case_id": "CASE-02",
-            "event_id": ev_coco["event_id"],
-            "brand_label": ev_coco["brand_label"],
-            "event_title": ev_coco["event_title"],
-            "event_categories": ev_coco["event_categories"],
-            "media_source_count": ev_coco["source_count"],
-            "ptt_match_status": "本次採集範圍內未找到（皮克敏聯名活動討論；僅有 CoCo 其他品項心得）",
-            "what_media_reported": {
-                "summary": (
-                    f"共 {ev_coco['source_count']} 筆依連結去重的新聞紀錄（涵蓋 {ev_coco['unique_publisher_count']} 家媒體，如 NOWnews、TVBS、UDN、ETtoday、4Gamers、ELLE、Marie Claire、WalkerLand 等）"
-                    "於 2026-11-02 至 2026-11-11 密集報導：CoCo都可自 11/5 起與手遊《Pikmin Bloom 皮克敏》展開聯名合作，全台門市 menjadi 遊戲特殊地點，"
-                    "玩家到店掃描或達成步數任務可免費領取「8 款咖啡杯造型飾品皮克敏」金色花苗與聯名限定明信片，部分報導並順帶提及 CoCo 茉香凍奶綠買一送一或奶茶三兄弟 45 元促銷。"
-                ),
-                "verified_sources": ev_coco["source_records"][:5]
-            },
-            "what_users_actually_said": {
-                "status_badge": "本次採集範圍內未找到（聯名活動本身）",
-                "summary": (
-                    "【本次採集範圍內未找到】針對「CoCo × 皮克敏 Pikmin Bloom 聯名金色花苗與明信片」活動，於 PTT 飲料板 (Drink) 最新列表與關鍵字搜尋（q=CoCo）中，未找到任何板友討論皮克敏聯名活動。"
-                    "\n\n📌 同品牌既有飲品之真實消費者聲音（可核對來源）：在 PTT Drink 板搜尋「CoCo」最新一篇試喝心得為 2026-07-20 的 `[心得] coco茉香凍奶綠`（剛好是媒體在皮克敏聯名新聞 `GNEWS-044` 中順帶宣傳買一送一的同款飲品）。"
-                    "\n- 原文作者 `starpipiuu` 實際評價：「之前很喜歡coco的28茉輕乳茶…昨天跟朋友一起去買，他點了茉香凍奶綠，我喝一口發現有點像之前的28茉耶，而且裡面還有茶凍可以咬，口感更豐富」。"
-                    "\n- 推噓文板友實際回饋（共 4 則）：板友 `pippen2002`（→）留言「ss93r奶精?? pass」、板友 `shairg`（推）留言「我也不愛奶精」、板友 `punkmilk`（推）留言「我也覺得好喝，有特價都會買」、板友 `lkdsa`（→）留言「之前偶爾會買28 沒想到停售了」。"
-                    "\n這顯示媒體宣傳側重「皮克敏遊戲打卡與買一送一促銷」，而 PTT 飲料板消費者實際在意的是「基底使用奶精還是鮮奶」以及「是否停售／有無特價」。"
-                ),
-                "ptt_search_url": "https://www.ptt.cc/bbs/Drink/search?q=CoCo",
-                "referenced_ptt_articles": [
-                    {
-                        "ptt_evidence_id": "PTT-DRINK-009",
-                        "title": "[心得] coco茉香凍奶綠",
-                        "author": "starpipiuu (小新新)",
-                        "published_at": "Mon Jul 20 16:16:23 2026",
-                        "url": "https://www.ptt.cc/bbs/Drink/M.1784535385.A.A41.html",
-                        "relevance_note": "PTT Drink 板搜尋「CoCo」最新第 1 篇（針對 CoCo 茉香凍奶綠之消費者真實評價與推文對「奶精」之正負意見，非皮克敏聯名討論）"
-                    }
-                ]
-            },
-            "what_is_still_unknown": [
-                "《Pikmin Bloom》玩家因為「免費領金色花苗」而實際在 CoCo 門市掏錢購買飲品的轉換率未知（媒體報導強調「來店免費領花苗」，因此遊戲熱度不等於飲品銷量）。",
-                "CoCo 同期另一波冬季新品「可可甜心（可可珍奶、蕎麥可可）」（EVT-COCO-COCOSWEET，3 篇單品新聞＋3 篇合集新聞）在本次 PTT 採集範圍內亦未找到試喝心得，實際口味評價未知。",
-                "皮克敏玩家的討論可能集中在遊戲專板（如 PTT Pikmin / Mobile-game 板或巴哈姆特、Threads），在僅採集 PTT Drink 板的情況下無法得知玩家社群的打卡熱度。"
-            ]
-        },
-        {
-            "case_id": "CASE-03",
-            "event_id": ev_macu["event_id"],
-            "brand_label": ev_macu["brand_label"],
-            "event_title": ev_macu["event_title"],
-            "event_categories": ev_macu["event_categories"],
-            "media_source_count": ev_macu["source_count"],
-            "ptt_match_status": "2026/11 本波剛開賣未找到新文；但採集到前一波冬季同款「麻古芋泥奶茶」真實試喝心得（1 篇）",
-            "what_media_reported": {
-                "summary": (
-                    "卡優新聞網（GNEWS-014，2026-11-10 發布）單篇報導「麻古茶坊芋泥系列回歸開賣 三款人氣飲品一次喝」，宣布麻古茶坊冬季限定芋泥系列正式回歸。"
-                    "由於此事件屬於「舊品回歸」，媒體報導重點在於「冬季人氣回歸開賣」與「三款芋泥飲品一次登場」的上市訊息。"
-                ),
-                "verified_sources": ev_macu["source_records"]
-            },
-            "what_users_actually_said": {
-                "status_badge": "本波剛開賣未見新文｜已採集前一波同款「麻古芋泥奶茶」實測心得",
-                "summary": (
-                    "1. 針對 2026-11-10 剛發布回歸的這一波：**本次採集範圍內未找到 2026 年 11 月當期新發布的 PTT 試喝文**。"
-                    "\n2. 針對同款回歸商品「麻古茶坊芋泥奶茶」之實際消費者經驗：在 PTT Drink 板搜尋「麻古」最新第 1 篇即為 `[心得] Coco/麻古/全家Let's Tea`（`PTT-DRINK-010`，作者 `a5925457 (桌桌)`，發布於前一波冬季 `2025-12-09 08:40:08`，共 0 則推文）。"
-                    "\n- 作者原文實際評價：「2.麻古茶坊芋泥奶茶$75：喝起來就是芋頭牛奶，能喝得到芋泥&吃到細小芋頭顆粒，口感還不錯 芋頭味也夠，冬天就喜歡這種濃厚系的，有機會想試米麻糬芋泥奶茶。」"
-                    "\n- 此外，在另一篇涵蓋麻古的實測心得 `[心得] 初韻/大茗/麻古酪梨品項評比`（`PTT-DRINK-013`，共 24 則推噓文）中，板友 `abcdef434`（推）對麻古季節限定飲品的常態印象為：「每次麻古出的季節限定都是喝完會飽到天靈蓋」、板友 `ciaoliang`（推）表示：「麻古料真的很多」。"
-                ),
-                "ptt_search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E9%BA%BB%E5%8F%A4",
-                "referenced_ptt_articles": [
-                    {
-                        "ptt_evidence_id": "PTT-DRINK-010",
-                        "title": "[心得] Coco/麻古/全家Let's Tea",
-                        "author": "a5925457 (桌桌)",
-                        "published_at": "Tue Dec  9 08:40:08 2025",
-                        "url": "https://www.ptt.cc/bbs/Drink/M.1765240811.A.E5F.html",
-                        "relevance_note": "PTT Drink 板搜尋「麻古」最新第 1 篇：實測同款商品「麻古茶坊芋泥奶茶 $75」，明確紀錄口感（喝得到芋泥與細小芋頭顆粒）與回購意願（想試米麻糬芋泥奶茶）。"
-                    },
-                    {
-                        "ptt_evidence_id": "PTT-DRINK-013",
-                        "title": "[心得] 初韻/大茗/麻古酪梨品項評比",
-                        "author": "asd3404 ()",
-                        "published_at": "Wed Aug 20 15:25:54 2025",
-                        "url": "https://www.ptt.cc/bbs/Drink/M.1755674756.A.7AB.html",
-                        "relevance_note": "PTT Drink 板搜尋「麻古」第 2 篇（24 則推噓文）：反映板友對麻古季節限定品項「料多、飽足感極強」之口碑特徵。"
-                    }
-                ]
-            },
-            "what_is_still_unknown": [
-                "2026 年 11 月本次回歸的「三款芋泥飲品」具體是哪三款（是否仍包含米麻糬芋泥奶茶或有更換配方）、以及今年是否調漲價格（2025/12 板友實測芋泥奶茶為 $75，今年最新定價在 RSS 標題中未揭露）。",
-                "2026 年 11 月回歸後的當期消費者實際購買反應與品質穩定度未知（需待開賣數日後持續追蹤是否有新心得文）。",
-                "前一波 PTT 心得文（PTT-DRINK-010）僅代表單一作者 `a5925457` 的個人體驗且該篇無其他板友推噓文，樣本數極小（n=1），不得直接推論為整體市場熱銷。"
-            ]
-        }
+    focused = [
+        e for e in ordered_events
+        if not e["event_id"].startswith("EVT-ROUNDUP-") and not e["event_id"].startswith("EVT-INDEPENDENT-")
     ]
+    if len(focused) < 3:
+        focused = focused + [e for e in ordered_events if e not in focused]
+    top_events = focused[:3]
+
+    ptt_articles = ptt_payload.get("articles", [])
+    cases = []
+    for idx, ev in enumerate(top_events, 1):
+        brand_short = ev["brand_label"].split(" ")[0].replace("茶坊", "").replace("茗品", "").replace("本位製茶堂", "").replace("熟成紅茶", "")
+        matched_ptt = []
+        for art in ptt_articles:
+            ro = art.get("raw_original", {})
+            pa = art.get("programmatic_analysis", {})
+            text_all = f"{ro.get('title', '')}\n{ro.get('body_text', '')}"
+            if brand_short in text_all or ev["brand_label"] in pa.get("detected_brands_in_post", []):
+                matched_ptt.append(art)
+
+        pubs = ev.get("unique_publishers", [])
+        pubs_preview = "、".join(pubs[:5]) + (" 等" if len(pubs) > 5 else "")
+        dates = sorted([r.get("published_at", "")[:10] for r in ev.get("source_records", []) if r.get("published_at")])
+        date_span = f"{dates[0]} 至 {dates[-1]}" if dates else "近期"
+
+        if matched_ptt:
+            status_badge = f"本次採集範圍內共檢出 {len(matched_ptt)} 篇同品牌 PTT 文章"
+            ptt_summary = (
+                f"在 PTT 飲料板 (Drink) 採集範圍內，共檢出 {len(matched_ptt)} 篇提及「{ev['brand_label']}」之文章（含近期列表與品牌搜尋）。"
+                f"最新一篇為 `{matched_ptt[0]['raw_original'].get('title', '')}`（作者 `{matched_ptt[0]['raw_original'].get('author', '')}`，"
+                f"發布於 {matched_ptt[0]['raw_original'].get('published_at', '')}），請點擊下方原始連結核對是否直接針對本檔新品。"
+            )
+            ref_list = [
+                {
+                    "ptt_evidence_id": a["ptt_evidence_id"],
+                    "title": a["raw_original"].get("title", ""),
+                    "author": a["raw_original"].get("author", ""),
+                    "published_at": a["raw_original"].get("published_at", ""),
+                    "url": a["url"],
+                    "relevance_note": f"PTT Drink 板命中品牌「{ev['brand_label']}」（分類：{a['programmatic_analysis'].get('post_category_tag', '')}）"
+                }
+                for a in matched_ptt[:3]
+            ]
+        else:
+            status_badge = "本次採集範圍內未找到"
+            ptt_summary = (
+                f"【本次採集範圍內未找到】針對「{ev['event_title']}」，於本次 PTT 飲料板 (Drink) 最新文章列表與品牌搜尋中，"
+                f"未找到對應的消費者試喝心得或討論。這表示目前聲量主要來自媒體公關／活動曝光，尚待後續觀察消費者實測回饋。"
+            )
+            ref_list = []
+
+        cases.append({
+            "case_id": f"CASE-{idx:02d}",
+            "event_id": ev["event_id"],
+            "brand_label": ev["brand_label"],
+            "event_title": ev["event_title"],
+            "event_categories": ev["event_categories"],
+            "media_source_count": ev["source_count"],
+            "ptt_match_status": status_badge,
+            "what_media_reported": {
+                "summary": (
+                    f"共 {ev['source_count']} 筆依連結去重的新聞紀錄（涵蓋 {ev['unique_publisher_count']} 家媒體，如 {pubs_preview}）"
+                    f"於 {date_span} 報導：{ev['event_title']}。"
+                ),
+                "verified_sources": ev["source_records"][:5]
+            },
+            "what_users_actually_said": {
+                "status_badge": status_badge,
+                "summary": ptt_summary,
+                "ptt_search_url": f"https://www.ptt.cc/bbs/Drink/search?q={urllib.parse.quote(brand_short)}",
+                "referenced_ptt_articles": ref_list
+            },
+            "what_is_still_unknown": [
+                f"Google News RSS 僅提供標題與摘要，該活動／新品之完整門市原價與實際銷量尚無公開量化數據。",
+                "Threads、Dcard、Instagram Reels 等未納入全面自動化爬蟲之平台討論目前標示為「未涵蓋／未知」（不將 PTT 未檢出等同於全網無人討論）。"
+            ]
+        })
+    return cases
 
 
 # ============================================================================
@@ -607,7 +478,7 @@ def parse_ptt_article(url, discovered_via, list_title_fallback=""):
     }
 
 
-def collect_ptt_drink_sample(force_refresh=False):
+def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
     if not force_refresh and os.path.exists(VERIFIED_PTT_PATH):
         with open(VERIFIED_PTT_PATH, "r", encoding="utf-8") as f:
             existing = json.load(f)
@@ -659,7 +530,14 @@ def collect_ptt_drink_sample(force_refresh=False):
         prev_html = fetch_html(prev_page_url)
         candidate_entries.extend(parse_ptt_list_page(prev_html, f"PTT Drink 板上頁列表 ({m_prev.group(1)})"))
 
-    search_queries = ["迷客夏", "CoCo", "龜記", "麻古", "大茗"]
+    default_brands = ["迷客夏", "CoCo", "龜記", "麻古", "大茗"]
+    search_queries = []
+    for b in (dynamic_brands or []) + default_brands:
+        short_b = b.split(" ")[0].replace("都可", "").replace("茶坊", "").replace("茗品", "").replace("本位製茶堂", "").replace("熟成紅茶", "").replace("島嶼紅茶", "")
+        if short_b and short_b not in search_queries:
+            search_queries.append(short_b)
+        if len(search_queries) >= 6:
+            break
     search_logs = []
     for sq in search_queries:
         sq_url = f"https://www.ptt.cc/bbs/Drink/search?q={urllib.parse.quote(sq)}"
@@ -797,8 +675,13 @@ def main():
     total_retained_records = sum(ev["source_count"] for ev in ordered_events)
     assert total_retained_records == len(records), f"紀錄數不符: {total_retained_records} != {len(records)}"
 
-    # 2. 取得 PTT 飲料板端到端採集資料
-    ptt_result = collect_ptt_drink_sample(force_refresh=force_ptt)
+    # 2. 取得 PTT 飲料板端到端採集資料（依目前新聞熱門品牌動態檢索）
+    top_brands = []
+    for fe in focused_events:
+        b = fe.get("brand_label", "")
+        if b and b not in top_brands:
+            top_brands.append(b)
+    ptt_result = collect_ptt_drink_sample(force_refresh=force_ptt, dynamic_brands=top_brands[:5])
 
     ptt_payload = {
         "collection_metadata": {
@@ -817,12 +700,12 @@ def main():
         json.dump(ptt_payload, f, ensure_ascii=False, indent=2)
 
     # 3. 建立三個新聞事件與消費者討論之並列核對案例
-    crosscheck_cases = build_three_crosscheck_cases(events_by_id, ptt_payload)
+    crosscheck_cases = build_three_crosscheck_cases(ordered_events, ptt_payload)
 
     events_payload = {
         "metadata": {
             "generated_at": datetime.now(TZ_TW).isoformat(timespec="seconds"),
-            "metric_terminology_correction": "原『95筆不重複新聞』已正式修正為『95筆依連結去重的新聞紀錄』，並另行呈現整理後之『事件數』，避免將媒體轉載量或跨品牌合集當成獨立消費者口碑。",
+            "metric_terminology_correction": f"共 {len(records)} 筆依連結去重的新聞紀錄，並另行呈現整理後之『事件數』，避免將媒體轉載量或跨品牌合集當成獨立消費者口碑。",
             "total_link_deduplicated_news_records": len(records),
             "total_retained_records_in_events": total_retained_records,
             "total_events_count": len(ordered_events),

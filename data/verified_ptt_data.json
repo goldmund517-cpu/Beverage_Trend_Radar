@@ -2,34 +2,12 @@
   "collection_metadata": {
     "source_type": "PTT 批踢踢實業坊 — 飲料板 (Drink) 網頁端到端實測採集",
     "board_url": "https://www.ptt.cc/bbs/Drink/index.html",
-    "prev_page_url": null,
-    "executed_at": "2026-11-12T11:54:46+08:00",
-    "total_articles_collected": 14,
-    "total_pushes_collected": 79,
+    "prev_page_url": "https://www.ptt.cc/bbs/Drink/index852.html",
+    "executed_at": "2026-12-17T23:40:48+08:00",
+    "total_articles_collected": 22,
+    "total_pushes_collected": 158,
     "separation_rule": "每篇文章嚴格拆分為 raw_original（原文內容：標題、作者、發布時間、擷取時間、內文、推噓文）與 programmatic_analysis（程式分析結果：文章分類、品牌關鍵字命中），絕不混寫。",
     "search_logs": [
-      {
-        "keyword": "迷客夏",
-        "search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E8%BF%B7%E5%AE%A2%E5%A4%8F",
-        "total_entries_on_first_page": 20,
-        "top_3_Latest_titles_found": [
-          {
-            "title": "[贈送] 迷客夏 10元折價券五張（已送出）",
-            "date": "8/05",
-            "url": "https://www.ptt.cc/bbs/Drink/M.1785908962.A.C9D.html"
-          },
-          {
-            "title": "[討論] 迷客夏九折優惠",
-            "date": "4/29",
-            "url": "https://www.ptt.cc/bbs/Drink/M.1777394077.A.184.html"
-          },
-          {
-            "title": "[心得] 迷客夏台味海鹽檸檬可樂、可樂拿鐵",
-            "date": "6/06",
-            "url": "https://www.ptt.cc/bbs/Drink/M.1749188049.A.3C9.html"
-          }
-        ]
-      },
       {
         "keyword": "CoCo",
         "search_url": "https://www.ptt.cc/bbs/Drink/search?q=CoCo",
@@ -75,6 +53,50 @@
         ]
       },
       {
+        "keyword": "八曜和茶",
+        "search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6",
+        "total_entries_on_first_page": 6,
+        "top_3_Latest_titles_found": [
+          {
+            "title": "[討論] 八曜和茶好喝品項",
+            "date": "7/12",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1720766462.A.832.html"
+          },
+          {
+            "title": "[問題] 尋找平替茶包 八曜和茶 舞伎406紅茶",
+            "date": "5/30",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1717028136.A.D61.html"
+          },
+          {
+            "title": "[心得] 八曜和茶",
+            "date": "5/25",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1716636563.A.FE8.html"
+          }
+        ]
+      },
+      {
+        "keyword": "大苑子",
+        "search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E5%A4%A7%E8%8B%91%E5%AD%90",
+        "total_entries_on_first_page": 20,
+        "top_3_Latest_titles_found": [
+          {
+            "title": "[問題] 大苑子 許慶良珍珠鮮奶",
+            "date": "4/09",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1775702600.A.0D9.html"
+          },
+          {
+            "title": "[問題] 大苑子桑椹鮮奶",
+            "date": "6/19",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1687142178.A.B39.html"
+          },
+          {
+            "title": "[討論] 請注意你車廂的飲料 特別是大苑子 很痛",
+            "date": "3/21",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1679386836.A.C1D.html"
+          }
+        ]
+      },
+      {
         "keyword": "麻古",
         "search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E9%BA%BB%E5%8F%A4",
         "total_entries_on_first_page": 20,
@@ -97,24 +119,24 @@
         ]
       },
       {
-        "keyword": "大茗",
-        "search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E5%A4%A7%E8%8C%97",
-        "total_entries_on_first_page": 8,
+        "keyword": "迷客夏",
+        "search_url": "https://www.ptt.cc/bbs/Drink/search?q=%E8%BF%B7%E5%AE%A2%E5%A4%8F",
+        "total_entries_on_first_page": 20,
         "top_3_Latest_titles_found": [
           {
-            "title": "[討論] 大茗草莓系飲料喝過嗎",
-            "date": "1/08",
-            "url": "https://www.ptt.cc/bbs/Drink/M.1767852749.A.20C.html"
+            "title": "[贈送] 迷客夏 10元折價券五張（已送出）",
+            "date": "8/05",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1785908962.A.C9D.html"
           },
           {
-            "title": "[心得] 初韻/大茗/麻古酪梨品項評比",
-            "date": "8/20",
-            "url": "https://www.ptt.cc/bbs/Drink/M.1755674756.A.7AB.html"
+            "title": "[討論] 迷客夏九折優惠",
+            "date": "4/29",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1777394077.A.184.html"
           },
           {
-            "title": "[心得] 大茗酪梨奶蓋紅玉",
-            "date": "5/05",
-            "url": "https://www.ptt.cc/bbs/Drink/M.1746418300.A.559.html"
+            "title": "[心得] 迷客夏台味海鹽檸檬可樂、可樂拿鐵",
+            "date": "6/06",
+            "url": "https://www.ptt.cc/bbs/Drink/M.1749188049.A.3C9.html"
           }
         ]
       }
@@ -126,10 +148,11 @@
       "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
         "title": "[心得] 御私藏Cozy Tea 蜜奶粿鮮奶茶",
+        "list_title": "[心得] 御私藏Cozy Tea 蜜奶粿鮮奶茶",
         "author": "Carolcc (卡卡)",
         "board": "Drink",
         "published_at": "Wed Aug 19 17:24:03 2026",
-        "captured_at": "2026-11-12T11:54:38+08:00",
+        "captured_at": "2026-12-17T23:40:34+08:00",
         "body_text": "每次經過北車都看到很多人\n決定點點看他們的招牌蜜奶粿\n奶類品項蠻多的 原本想說直接點蜜奶粿奶茶\n結果店員有問要不要換鮮奶就換了\n甜度我是點無糖少冰 因為蜜奶粿本身就有加蜂蜜怕太甜\n份量加的很多 吸到後來飲料先沒了\n吃起來軟>Q的感覺 蜂蜜味不重淡淡香氣跟奶香\n覺得鮮奶茶無糖多少還是有點稀稀的 下次會點一分糖試試看",
         "push_counts": {
           "推": 2,
@@ -168,17 +191,18 @@
       "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
         "title": "[心得] 金茶伍 兩顆紅蘋 近期最好喝的蘋果茶",
+        "list_title": "[心得] 金茶伍 兩顆紅蘋 近期最好喝的蘋果茶",
         "author": "goodapple807 (阿齊)",
         "board": "Drink",
         "published_at": "Sun Aug 23 18:49:19 2026",
-        "captured_at": "2026-11-12T11:54:38+08:00",
+        "captured_at": "2026-12-17T23:40:34+08:00",
         "body_text": "各位好，因為喝起來實在太好喝心情大好，就上來分享一下\n\n本來路過的時候沒有打算買，但是後來發現店員直接拿兩顆蘋果\n\n去榨汁，引起我想嘗試的慾望，這次點的是無糖(還是有蘋果汁甜)\n\n一口下去，富士蘋果香甜的味道加上茶王香味真的是我近期喝過最頂的，\n\n喜歡蘋果茶類飲品的買就對了，絕對不唬爛。\n\n我以我ID好蘋果的名義掛保證，絕對好喝。(就是有點貴)",
         "push_counts": {
-          "推": 6,
+          "推": 7,
           "噓": 0,
-          "→": 4
+          "→": 5
         },
-        "total_push_entries": 10,
+        "total_push_entries": 12,
         "pushes": [
           {
             "tag": "→",
@@ -239,6 +263,18 @@
             "userid": "kittymay79",
             "content": "愛蘋果系列茶飲 想試試",
             "ipdatetime": "11/12 09:48"
+          },
+          {
+            "tag": "推",
+            "userid": "flowerC234",
+            "content": "想知道",
+            "ipdatetime": "11/18 15:51"
+          },
+          {
+            "tag": "→",
+            "userid": "goodapple807",
+            "content": "79元一杯喔",
+            "ipdatetime": "11/24 09:59"
           }
         ]
       },
@@ -250,7 +286,7 @@
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
       "ptt_evidence_id": "PTT-DRINK-002",
-      "list_nrec_badge": "6",
+      "list_nrec_badge": "7",
       "list_date_short": "8/23"
     },
     {
@@ -258,10 +294,11 @@
       "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
         "title": "[心得] 熟成紅茶 檸檬冷露紅烏龍",
+        "list_title": "[心得] 可不可 檸檬冷露紅烏龍",
         "author": "wild2012 (噹噹噹噹噹)",
         "board": "Drink",
         "published_at": "Sun Sep 20 19:14:03 2026",
-        "captured_at": "2026-11-12T11:54:39+08:00",
+        "captured_at": "2026-12-17T23:40:35+08:00",
         "body_text": "難喝死了\n一杯還65\n氣到我來PO文\n微冰微糖\n紅烏龍沒有味道\n檸檬味更是一點也沒有\n只剩下甜味\n到底在搞什麼東西?\n這麼難喝的東西到底是怎麼弄出來的\n試喝的人\n你的味覺是被肺炎還是流感破壞了嗎?\n我的天!\n難喝死了",
         "push_counts": {
           "推": 1,
@@ -306,10 +343,11 @@
       "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
         "title": "[討論] 星巴克袋子收費制度",
+        "list_title": "[討論] 星巴克袋子收費制度",
         "author": "look2509 (天空)",
         "board": "Drink",
         "published_at": "Tue Sep 22 11:10:34 2026",
-        "captured_at": "2026-11-12T11:54:39+08:00",
+        "captured_at": "2026-12-17T23:40:36+08:00",
         "body_text": "以往經驗\n先說我是習慣隨身帶杯袋的人\n偶爾臨時忘記帶提帶和星巴克店員拿綠色小提網袋是不收費\n今天買兩杯咖啡要送人\n和店員要了兩個小提袋被收4元\n想問問是每間星巴克的制度不同嗎\n還是每個店員作業模式不同",
         "push_counts": {
           "推": 2,
@@ -362,10 +400,11 @@
       "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
         "title": "[心得] 澳門 吃茶三千 國王珍珠奶茶",
+        "list_title": "[心得] 澳門 吃茶三千 國王珍珠奶茶",
         "author": "LoveFood (吟詩旅人)",
         "board": "Drink",
         "published_at": "Mon Oct 26 02:50:21 2026",
-        "captured_at": "2026-11-12T11:54:40+08:00",
+        "captured_at": "2026-12-17T23:40:36+08:00",
         "body_text": "圖文：https://www.lovefood.cc/2026/10/chicha-san-chen.html\n\n從澳門南灣大馬路步入歷史悠久的新八佰伴百貨，搭乘手扶梯徐徐登上商場一樓，右轉便\n能看見這座以波光粼粼水波紋銀飾牆面包覆的吃茶三千。這間來自台灣台中、享譽國際的\n精品茶飲品牌，將傳統茶道美學與現代科技萃茶技術融為一體。不同於一般手搖飲料店預\n先煮好大桶茶湯的方式，店內吧檯上一字排開閃耀著香檳金色澤的專屬專利萃茶機，現場\n瀰漫著沉穩優雅的高山茶香與焦糖甜韻，讓每位行經專櫃的旅客都不自覺駐足探看。\n\n來到店內指名度最高的第一名冠軍飲品，毫無懸念是這杯國王珍珠奶茶，單杯售價為48澳\n門幣（約折合新台幣190元）。基底選用帶有焙火香氣的鳳眉紅茶，搭配質地豐厚濃郁的\n皇家厚牛奶，再加入耗時慢火燉煮的大顆國王珍珠。\n\n店內的點餐體驗極具儀式感，櫃檯提供完整的風味圖譜導引，從基底茶品如松針綠茶、水\n仙桂花蜜、玉露青茶到凍頂烏龍，皆能依據個人偏好進行客製化調配。吧檯後方的專利萃\n茶機能針對不同茶種設定精準的高溫與高壓參數，利用瞬間萃取技術將茶葉的精華多酚釋\n出，同時阻絕苦澀感。\n\n許多旅客以為新八佰伴專櫃僅能外帶，其實沿著點餐吧檯往內深入，別有洞天地藏有一處\n極具設計感的內用休憩座位區。映入眼簾的是整面生機盎然的立體苔蘚綠植景觀牆，搭配\n純白霓虹山形燈飾與簡約的木質長桌矮凳，營造出宛如美術館般的寧靜氛圍。\n\n１．店名全稱：吃茶三千 新八佰伴店（CHICHA San Chen New Yaohan）\n２．詳細地址：澳門南灣大馬路新八佰伴百貨商場 1 樓（搭乘手扶梯上樓後右轉）\n３．營業時間：週一至週日 10:30 至 22:00（依新八佰伴百貨公告營業時間為準）\n４．消費預算：單杯飲品約 48 至 53 澳門幣",
         "push_counts": {
           "推": 0,
@@ -391,18 +430,26 @@
       "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
         "title": "[心得] 新北三重 李記紅茶冰(集美店)",
+        "list_title": "[心得] 新北三重 李記紅茶冰(集美店)",
         "author": "LoveFood (吟詩旅人)",
         "board": "Drink",
         "published_at": "Tue Nov  3 23:56:37 2026",
-        "captured_at": "2026-11-12T11:54:40+08:00",
+        "captured_at": "2026-12-17T23:40:37+08:00",
         "body_text": "圖文：https://www.lovefood.cc/2026/10/leeji-traditional-tea.html\n\n李記紅茶冰三重集美店以經典的溫潤橙色招牌迎接著過路食客。這間原先設立於中正南路\n的老牌據點，遷址至集美街126巷內後依然維持著高人氣。店面整潔溫馨，櫃檯擺設著討\n喜的金元寶彌勒佛與傳統招財飾品，瀰漫著濃厚的台灣在地市井人情味。點餐窗口前不時\n有熟門熟路的街坊鄰居前來購買，老闆娘親切誠懇的問候聲此起彼落，為這處社區轉角注\n入了滿滿的在地溫度。\n\n檢視店門口陳列的詳細飲品菜單，全品項分為原茶、奶茶、果茶、無咖啡因與特色佐茶等\n多種系列，價格帶極度平實，L大杯普遍落在新台幣30元左右，升級為XL特大杯亦僅需新\n台幣35元至65元之間。除了招牌李記紅茶冰外，台灣青茶、蘭香綠茶、麥茶與冬瓜茶皆為\n熱門基底，更貼心推出甘蔗青、紅心芭樂檸檬與招牌鮮奶茶等多元特調。\n\n單手接過這杯沉甸甸的特大杯李記紅茶冰，外層紙杯印製著充滿活力的人物插畫，杯身透\n出微涼水氣。撕開吸管封口啜飲，濃厚的古早味茶韻瞬間漫過舌尖。店家嚴選紅茶葉遵循\n古法熬煮，加入焙炒決明子增添麥香與沉穩焙度，並以砂糖調出圓潤甜感。即使選擇正常\n冰正常甜，在細碎小碎冰的激盪下甜度依然溫和不膩口，碎冰伴隨著茶湯一同滑入喉間，\n冰鎮透心、生津解膩。伴隨著茶香在口腔中緩緩回甘，童年廟口雜貨店那一匙沁涼紅茶的\n純粹感動，在此刻表露無遺。\n\n１．店名：李記紅茶冰（三重集美店，原中正南店）\n２．地址：新北市三重區光明里集美街126巷5號\n３．外送預約專線：0939-711269\n４．營業時間：週一至週日 10:00 至 21:30（特別公休日依現場及店家公告為主）\n５．招牌飲品：特大杯XL李記紅茶冰（新台幣35元）",
         "push_counts": {
           "推": 0,
-          "噓": 0,
+          "噓": 1,
           "→": 0
         },
-        "total_push_entries": 0,
-        "pushes": []
+        "total_push_entries": 1,
+        "pushes": [
+          {
+            "tag": "噓",
+            "userid": "fgh",
+            "content": "ai",
+            "ipdatetime": "11/15 00:58"
+          }
+        ]
       },
       "programmatic_analysis": {
         "post_category_tag": "心得",
@@ -416,15 +463,611 @@
       "list_date_short": "11/03"
     },
     {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1785908962.A.C9D.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=迷客夏",
+      "url": "https://www.ptt.cc/bbs/Drink/M.1795163970.A.96C.html",
+      "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
       "raw_original": {
-        "title": "[贈送] 迷客夏 10元折價券五張",
-        "author": "dollysheep24 (妃妃)",
+        "title": "[心得] 林香檸鴨屎香檸檬茶",
+        "list_title": "[心得] 林香檸鴨屎香檸檬茶",
+        "author": "cindysmiles (Cindy)",
         "board": "Drink",
-        "published_at": "Wed Aug  5 13:49:20 2026",
-        "captured_at": "2026-11-12T11:54:41+08:00",
-        "body_text": "https://i.imgur.com/Wsvo2Ew.jpeg\n\n到8/20，共有五張就送給推文第一人吧~\n\n推完站內，謝謝~",
+        "published_at": "Fri Nov 20 16:39:27 2026",
+        "captured_at": "2026-12-17T23:40:38+08:00",
+        "body_text": "https://i.verb.tw/QvRk8G5f.jpg\n香港來的茶飲品牌\n跑去基隆吃天一香滷肉飯跟營養三明治順帶外帶一杯回家\n還滿順口好喝的，如果開在家裡附近應該會常買\n\n我只有點三分糖，喝起來檸檬很香，尾韻有甘甜感\n裡面的鴨屎不是真的那個鴨屎味XD\n是帶有類似蘭花香氣，茶底偏厚重的烏龍茶\n整個茶的味道很飽滿，不是清淡類型的\n\n比較驚豔的是這種味道偏重的茶還有加檸檬的情況下\n三分糖還不會酸澀，意外喝起來完全不膩\n很特別",
+        "push_counts": {
+          "推": 5,
+          "噓": 0,
+          "→": 0
+        },
+        "total_push_entries": 5,
+        "pushes": [
+          {
+            "tag": "推",
+            "userid": "moyafan",
+            "content": "檸檬是用香水檸檬，味道會有差，成本應該不便宜",
+            "ipdatetime": "11/20 17:03"
+          },
+          {
+            "tag": "推",
+            "userid": "cutecindy",
+            "content": "想喝喝看",
+            "ipdatetime": "11/23 16:48"
+          },
+          {
+            "tag": "推",
+            "userid": "shuaiwei",
+            "content": "去香港玩喝過，原來台灣也有了嗎",
+            "ipdatetime": "11/25 18:58"
+          },
+          {
+            "tag": "推",
+            "userid": "h120968",
+            "content": "這跟西門那家比哪個好喝？ 都是鴨屎茶",
+            "ipdatetime": "11/25 22:06"
+          },
+          {
+            "tag": "推",
+            "userid": "meloMELI",
+            "content": "謝謝推薦",
+            "ipdatetime": "12/04 16:16"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "心得",
+        "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
+        "detected_brands_in_post": [],
+        "detected_brands_in_pushes": [],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-007",
+      "list_nrec_badge": "5",
+      "list_date_short": "11/20"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1795351004.A.0D1.html",
+      "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
+      "raw_original": {
+        "title": "[問題] 路易莎人多的時候都要等很久嗎？",
+        "list_title": "[問題] 路易莎人多的時候都要等很久嗎？",
+        "author": "qaz442002 (私の名前はにんじんです)",
+        "board": "Drink",
+        "published_at": "Sun Nov 22 20:36:42 2026",
+        "captured_at": "2026-12-17T23:40:38+08:00",
+        "body_text": "今天在某間路易莎點完一杯咖啡之後就找位子坐，然後開始滑手機\n\n大概等了2X分鐘左右想說是不是滑得太入魂沒聽到叫號\n\n於是到櫃檯詢問，店員看了我的單號之後說馬上幫我做\n\n如果我沒到櫃檯詢問肯定會超過30分鐘，我很常喝星巴克，人再多都沒有等那麼久\n\n為什麼路易莎點一杯咖啡要等半小時？有常喝路易莎的人也等過這麼久的嗎？",
+        "push_counts": {
+          "推": 0,
+          "噓": 0,
+          "→": 0
+        },
+        "total_push_entries": 0,
+        "pushes": []
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "問題",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [
+          "星巴克"
+        ],
+        "detected_brands_in_pushes": [],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-008",
+      "list_nrec_badge": "0",
+      "list_date_short": "11/22"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1796277901.A.78C.html",
+      "discovered_via": "PTT Drink 板最新列表頁 (index.html)",
+      "raw_original": {
+        "title": "Fw: [閒聊] 鶴茶樓×JOJO 黃金之風 聯名12/5開始",
+        "list_title": "Fw: [閒聊] 鶴茶樓×JOJO 黃金之風 聯名12/5開始",
+        "author": "s511320 (粉紅派大星)",
+        "board": "Drink",
+        "published_at": "Thu Dec  3 14:04:58 2026",
+        "captured_at": "2026-12-17T23:40:39+08:00",
+        "body_text": "※ [本文轉錄自 JOJO 看板 #1h4DD07m ]\n\n作者: s511320 (粉紅派大星) 看板: JOJO\n標題: Fw: [閒聊] 鶴茶樓×JOJO 黃金之風 聯名12/5開始\n時間: Thu Dec  3 10:26:05 2026\n\n※ [本文轉錄自 C_Chat 看板 #1h4D9Yld ]\n\n作者: s511320 (粉紅派大星) 看板: C_Chat\n標題: [閒聊] 鶴茶樓×JOJO 黃金之風 聯名12/5開始\n時間: Thu Dec  3 10:22:23 2026\n\n\n・第一波聯名：12月5日起，撲克牌、收納式飲料提袋．布加拉提、厚磅手提保溫袋、厚\n磅短TShirt。\n\n・第二波聯名：12月12日起，收納式飲料提袋．喬魯諾、收納式購物提袋。\n\n・周邊購買規則：消費滿NT.60可加購1件周邊，滿NT.120可加購2件。每人限購3個，欲購\n買第4件需重新排隊。\n\n鶴茶樓來店消費任一飲品，並拍照「聯名杯＋人形立牌」，上傳至個人Threads並且同步\n標記@hechaloutea、@museacg，即可獲得限定A3海報一張，數量有限，送完為止。\n\nhttps://i.meee.com.tw/AoopF4I.jpg\n\nhttps://i.meee.com.tw/5DP7po5.jpg\n\nhttps://i.meee.com.tw/OJgmNzJ.jpg\n\nhttps://i.meee.com.tw/JwMBrMs.jpg\n\nhttps://i.meee.com.tw/lqpFkkA.jpg\n\nhttps://i.meee.com.tw/bRVQ0Z0.jpg\n\nhttps://i.meee.com.tw/qhbvaZB.jpg\n\n想要喬滷肉的提袋 甲蟲可愛",
+        "push_counts": {
+          "推": 2,
+          "噓": 0,
+          "→": 2
+        },
+        "total_push_entries": 4,
+        "pushes": [
+          {
+            "tag": "→",
+            "userid": "AndyMAX",
+            "content": "哇哇哇 撲克牌好酷",
+            "ipdatetime": "12/03 10:24"
+          },
+          {
+            "tag": "推",
+            "userid": "super009",
+            "content": "這家好常聯名 有這麼賺",
+            "ipdatetime": "12/03 10:24"
+          },
+          {
+            "tag": "推",
+            "userid": "MrSherlock",
+            "content": "布加拉提的杯帶滿有創意的",
+            "ipdatetime": "12/03 10:25"
+          },
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "找不到店家...pass",
+            "ipdatetime": "12/12 09:50"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "閒聊",
+        "article_nature_note": "看板文章（分類：閒聊）",
+        "detected_brands_in_post": [
+          "鶴茶樓"
+        ],
+        "detected_brands_in_pushes": [],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-009",
+      "list_nrec_badge": "0",
+      "list_date_short": "12/03"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1778660943.A.20F.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[心得] 可不可 蘋果春芽厚乳",
+        "list_title": "[心得] 可不可 蘋果春芽厚乳",
+        "author": "jier1239 (jier1239)",
+        "board": "Drink",
+        "published_at": "Wed May 13 16:29:01 2026",
+        "captured_at": "2026-12-17T23:40:40+08:00",
+        "body_text": "聽到朋友分享說新品很好喝 剛好前天去買折扣十元\n就來嘗鮮 不過因為我沒喝過蘋果牛奶\n所以不太確定自己喜不喜歡\n可不可喝起來感覺蘋果味道蠻濃郁 不會都是甜味\n還會帶有一點小果粒跟酸甜感\n但跟牛奶搭配起來我個人是覺得還好 不會說到很好喝\n只是會想試試看搭配果茶的感覺",
+        "push_counts": {
+          "推": 2,
+          "噓": 0,
+          "→": 3
+        },
+        "total_push_entries": 5,
+        "pushes": [
+          {
+            "tag": "→",
+            "userid": "kejiaan98",
+            "content": "普+1會愛得很喜歡",
+            "ipdatetime": "05/14 16:19"
+          },
+          {
+            "tag": "推",
+            "userid": "chen20100930",
+            "content": "個人覺得有點太甜",
+            "ipdatetime": "05/14 23:38"
+          },
+          {
+            "tag": "→",
+            "userid": "mono1023",
+            "content": "頻果牛奶是邪教",
+            "ipdatetime": "05/18 02:21"
+          },
+          {
+            "tag": "推",
+            "userid": "Idalalla",
+            "content": "有點像便利商店蘋果調味乳",
+            "ipdatetime": "05/20 17:49"
+          },
+          {
+            "tag": "→",
+            "userid": "Carolcc",
+            "content": "喜歡蘋果茶花烏龍的",
+            "ipdatetime": "07/21 17:30"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "心得",
+        "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
+        "detected_brands_in_post": [
+          "可不可熟成紅茶"
+        ],
+        "detected_brands_in_pushes": [],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-010",
+      "list_nrec_badge": "2",
+      "list_date_short": "5/13"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1779188430.A.5A1.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[討論] 原來國道休息站的可不可比較貴",
+        "list_title": "[討論] 原來國道休息站的可不可比較貴",
+        "author": "jimmysunny01 (但願長醉不願醒)",
+        "board": "Drink",
+        "published_at": "Tue May 19 19:00:28 2026",
+        "captured_at": "2026-12-17T23:40:40+08:00",
+        "body_text": "最近很常開國道一\n\n發現新營服務區北上南下都有可不可\n\n紅茶綠茶類大杯要50（其他地方35）\n\n喝起來味道跟其他店差不多\n\n大家覺得這個價格如何\n\n我是覺得蠻方便的開車喝比較有精神\n\n之後還是會買",
+        "push_counts": {
+          "推": 9,
+          "噓": 0,
+          "→": 8
+        },
+        "total_push_entries": 17,
+        "pushes": [
+          {
+            "tag": "推",
+            "userid": "went37",
+            "content": "我記得有些飲料店北中南會是不同錢",
+            "ipdatetime": "05/20 09:22"
+          },
+          {
+            "tag": "推",
+            "userid": "meloMELI",
+            "content": "有些在百貨公司設櫃的也會比較貴",
+            "ipdatetime": "05/20 09:33"
+          },
+          {
+            "tag": "→",
+            "userid": "lovegogi",
+            "content": "那高鐵站呢？",
+            "ipdatetime": "05/20 11:59"
+          },
+          {
+            "tag": "推",
+            "userid": "jachnny",
+            "content": "我會先買了再上國道XD",
+            "ipdatetime": "05/20 20:56"
+          },
+          {
+            "tag": "推",
+            "userid": "h120968",
+            "content": "左營高鐵的迷客夏是高級版就是了",
+            "ipdatetime": "05/20 22:22"
+          },
+          {
+            "tag": "→",
+            "userid": "h120968",
+            "content": "台中高鐵的老虎堂是北部價",
+            "ipdatetime": "05/20 22:22"
+          },
+          {
+            "tag": "→",
+            "userid": "h120968",
+            "content": "但是新烏日站內的店是中部價",
+            "ipdatetime": "05/20 22:23"
+          },
+          {
+            "tag": "→",
+            "userid": "SPOT2525",
+            "content": "一般休息站便當比較貴，當然其他東西也會的。",
+            "ipdatetime": "05/23 14:34"
+          },
+          {
+            "tag": "推",
+            "userid": "p2685033",
+            "content": "印象中某些連鎖品牌的飲料北中南還會有不同價格",
+            "ipdatetime": "05/25 11:30"
+          },
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "coco/comebuy那種也是啊",
+            "ipdatetime": "05/26 19:09"
+          },
+          {
+            "tag": "推",
+            "userid": "Idalalla",
+            "content": "今天才知道有這種事...",
+            "ipdatetime": "05/29 17:37"
+          },
+          {
+            "tag": "推",
+            "userid": "pippen2002",
+            "content": "我上次看可不可 紅茶類好像40了?",
+            "ipdatetime": "06/09 14:03"
+          },
+          {
+            "tag": "→",
+            "userid": "pink7813",
+            "content": "南港citylink跟信義區百貨的龜記也比較貴哈哈",
+            "ipdatetime": "06/16 16:42"
+          },
+          {
+            "tag": "推",
+            "userid": "h120968",
+            "content": "comebuy 真正的百貨都用高級版 貴更多 一般的頂多美食街",
+            "ipdatetime": "06/17 03:26"
+          },
+          {
+            "tag": "→",
+            "userid": "h120968",
+            "content": "會有",
+            "ipdatetime": "06/17 03:26"
+          },
+          {
+            "tag": "→",
+            "userid": "h120968",
+            "content": "松山機場跟小巨蛋 還有榮總",
+            "ipdatetime": "06/17 03:27"
+          },
+          {
+            "tag": "推",
+            "userid": "pippen2002",
+            "content": "南部跟北部分店有的價格也+5",
+            "ipdatetime": "08/16 18:45"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "討論",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [
+          "可不可熟成紅茶"
+        ],
+        "detected_brands_in_pushes": [
+          "迷客夏",
+          "CoCo都可",
+          "龜記茗品",
+          "可不可熟成紅茶"
+        ],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-011",
+      "list_nrec_badge": "9",
+      "list_date_short": "5/19"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1779334043.A.200.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[討論] 水蜜桃手搖推薦?",
+        "list_title": "[討論] 水蜜桃手搖推薦?",
+        "author": "Cova (可亞)",
+        "board": "Drink",
+        "published_at": "Thu May 21 11:27:21 2026",
+        "captured_at": "2026-12-17T23:40:41+08:00",
+        "body_text": "本人是水蜜桃控\n想請問大家有無推薦好喝的水蜜桃手搖飲\n那種有天然桃香、清爽不會太甜的最好，如果有茶底搭配也很加分～\n先謝謝大家!",
+        "push_counts": {
+          "推": 19,
+          "噓": 0,
+          "→": 15
+        },
+        "total_push_entries": 34,
+        "pushes": [
+          {
+            "tag": "推",
+            "userid": "MBAR",
+            "content": "桃類的都很難天然啦，目前市場接受度最高的應該就是清心跟五",
+            "ipdatetime": "05/21 13:31"
+          },
+          {
+            "tag": "→",
+            "userid": "MBAR",
+            "content": "桐號兩支了吧，裡面甚至還有茶凍。其他不是太貴也不好喝就是",
+            "ipdatetime": "05/21 13:31"
+          },
+          {
+            "tag": "→",
+            "userid": "MBAR",
+            "content": "太甜。不過這兩家跟剛推出的時候比起來味道也差很多就是了…",
+            "ipdatetime": "05/21 13:31"
+          },
+          {
+            "tag": "推",
+            "userid": "rockincarrot",
+            "content": "季緣",
+            "ipdatetime": "05/21 23:48"
+          },
+          {
+            "tag": "推",
+            "userid": "scorpiobear",
+            "content": "季緣+1 一杯95不便宜但好喝",
+            "ipdatetime": "05/22 07:08"
+          },
+          {
+            "tag": "推",
+            "userid": "Unaana",
+            "content": "龜記有蜜桃烏龍",
+            "ipdatetime": "05/23 16:05"
+          },
+          {
+            "tag": "推",
+            "userid": "f87162",
+            "content": "蜜桃控經常回購的：龜記蜜桃烏龍、清心蜜桃凍紅茶、Mr. w",
+            "ipdatetime": "05/23 20:52"
+          },
+          {
+            "tag": "→",
+            "userid": "f87162",
+            "content": "ish蜜桃果粒茶（我會加愛玉）",
+            "ipdatetime": "05/23 20:52"
+          },
+          {
+            "tag": "→",
+            "userid": "hdd60311",
+            "content": "青山水蜜桃夏青",
+            "ipdatetime": "05/24 00:07"
+          },
+          {
+            "tag": "推",
+            "userid": "doen78325",
+            "content": "自從龜記爆出紅柚翡翠是用糖漿之後，就有說法是連蜜桃",
+            "ipdatetime": "05/24 20:06"
+          },
+          {
+            "tag": "→",
+            "userid": "doen78325",
+            "content": "也是，就再也不買了",
+            "ipdatetime": "05/24 20:06"
+          },
+          {
+            "tag": "推",
+            "userid": "djisjd4dv54",
+            "content": "清心蜜桃凍紅茶可以試蜜桃味算自然",
+            "ipdatetime": "05/29 21:05"
+          },
+          {
+            "tag": "→",
+            "userid": "djisjd4dv54",
+            "content": "不是很香精那種 而且那個凍滿加分的",
+            "ipdatetime": "05/29 21:05"
+          },
+          {
+            "tag": "推",
+            "userid": "MBAR",
+            "content": "蜜桃怎麼可能不是糖漿？難道有人期待蜜桃系列飲料裡面只有果",
+            "ipdatetime": "05/30 06:18"
+          },
+          {
+            "tag": "→",
+            "userid": "MBAR",
+            "content": "肉跟蔗糖？那會超級難喝……",
+            "ipdatetime": "05/30 06:18"
+          },
+          {
+            "tag": "推",
+            "userid": "kirika1927",
+            "content": "珍煮丹的蜜桃系列不錯",
+            "ipdatetime": "05/31 17:15"
+          },
+          {
+            "tag": "推",
+            "userid": "paomian1026",
+            "content": "水蜜桃都果漿吧…",
+            "ipdatetime": "06/01 04:35"
+          },
+          {
+            "tag": "→",
+            "userid": "fgh",
+            "content": "只有果肉跟蔗糖為什麼會超難喝? 看你糖加多少吧",
+            "ipdatetime": "06/01 16:32"
+          },
+          {
+            "tag": "推",
+            "userid": "MBAR",
+            "content": "只有果肉+蔗糖+茶會好喝就有鬼了",
+            "ipdatetime": "06/01 19:02"
+          },
+          {
+            "tag": "→",
+            "userid": "MBAR",
+            "content": "不要跟我說加半杯果肉跟半杯糖再加茶喔……",
+            "ipdatetime": "06/01 19:03"
+          },
+          {
+            "tag": "推",
+            "userid": "yamihonoo",
+            "content": "台北民生東路有間叫五川的蜜桃烏龍好喝",
+            "ipdatetime": "06/08 04:53"
+          },
+          {
+            "tag": "→",
+            "userid": "yamihonoo",
+            "content": "但通常只有老闆娘一人所以會比較慢",
+            "ipdatetime": "06/08 04:53"
+          },
+          {
+            "tag": "推",
+            "userid": "h120968",
+            "content": "五川有活動會變兩個人",
+            "ipdatetime": "06/10 19:46"
+          },
+          {
+            "tag": "→",
+            "userid": "h120968",
+            "content": "上次有買一送一 雖然我是買蘋果綠",
+            "ipdatetime": "06/10 19:46"
+          },
+          {
+            "tag": "→",
+            "userid": "freerui",
+            "content": "喝過青山跟龜記的水蜜桃系列都還不錯",
+            "ipdatetime": "06/16 15:16"
+          },
+          {
+            "tag": "推",
+            "userid": "pink7813",
+            "content": "青山也不錯",
+            "ipdatetime": "06/16 16:42"
+          },
+          {
+            "tag": "推",
+            "userid": "MBAR",
+            "content": "不夜侯的也好喝，果肉多，味道調的好",
+            "ipdatetime": "06/16 17:46"
+          },
+          {
+            "tag": "推",
+            "userid": "Rosall",
+            "content": "我覺得不要抱太大期待",
+            "ipdatetime": "07/08 17:33"
+          },
+          {
+            "tag": "推",
+            "userid": "Harionago",
+            "content": "迷客夏的蜜桃烏龍賣得還不錯",
+            "ipdatetime": "07/28 14:33"
+          },
+          {
+            "tag": "推",
+            "userid": "LisaPrincess",
+            "content": "推顏太煮的蜜桃系列",
+            "ipdatetime": "08/09 21:15"
+          },
+          {
+            "tag": "→",
+            "userid": "unio",
+            "content": "季緣 但真的貴",
+            "ipdatetime": "08/17 19:12"
+          },
+          {
+            "tag": "推",
+            "userid": "whyyeswhynot",
+            "content": "大苑子剛推出 我沒喝過就是了",
+            "ipdatetime": "08/23 12:58"
+          },
+          {
+            "tag": "→",
+            "userid": "joanna151",
+            "content": "茶聚之前有出一款 很好喝 不過是期間限定的 不知道什",
+            "ipdatetime": "09/11 14:40"
+          },
+          {
+            "tag": "→",
+            "userid": "joanna151",
+            "content": "麼時候會回歸",
+            "ipdatetime": "09/11 14:40"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "討論",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [],
+        "detected_brands_in_pushes": [
+          "迷客夏",
+          "龜記茗品",
+          "珍煮丹",
+          "青山",
+          "季緣",
+          "大苑子"
+        ],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-012",
+      "list_nrec_badge": "19",
+      "list_date_short": "5/21"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1780909789.A.C3F.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[問題] 魚池貳壹好喝的品項？",
+        "list_title": "[問題] 魚池貳壹好喝的品項？",
+        "author": "jnnfrF (jnnfr)",
+        "board": "Drink",
+        "published_at": "Mon Jun  8 17:09:47 2026",
+        "captured_at": "2026-12-17T23:40:42+08:00",
+        "body_text": "公司附近有一家魚池貳壹\n之前只有在這家點過無糖紅茶（因為附近飲料店選擇太多了）\n想知道他有其他好喝的推薦品項嗎？改天想來試試看\n好奇他的彩色珍珠好不好吃？",
         "push_counts": {
           "推": 1,
           "噓": 0,
@@ -434,55 +1077,41 @@
         "pushes": [
           {
             "tag": "推",
-            "userid": "owen13",
-            "content": "推一個",
-            "ipdatetime": "08/05 14:09"
+            "userid": "naughtych",
+            "content": "茶珍珠非常好吃！！！",
+            "ipdatetime": "06/29 22:16"
           }
         ]
       },
       "programmatic_analysis": {
-        "post_category_tag": "贈送",
-        "article_nature_note": "板友票券／折價券贈送交流文（非飲品口味評測）",
-        "detected_brands_in_post": [
-          "迷客夏"
-        ],
+        "post_category_tag": "問題",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [],
         "detected_brands_in_pushes": [],
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
-      "ptt_evidence_id": "PTT-DRINK-007",
+      "ptt_evidence_id": "PTT-DRINK-013",
       "list_nrec_badge": "1",
-      "list_date_short": "8/05"
+      "list_date_short": "6/08"
     },
     {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1777394077.A.184.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=迷客夏",
+      "url": "https://www.ptt.cc/bbs/Drink/M.1781156680.A.60A.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
       "raw_original": {
-        "title": "[討論] 迷客夏九折優惠",
-        "author": "hc726 (妞兒)",
+        "title": "Re: [討論] 好喝的仙草手搖選擇?",
+        "list_title": "Re: [討論] 好喝的仙草手搖選擇?",
+        "author": "tzuyuonce (once)",
         "board": "Drink",
-        "published_at": "Wed Apr 29 00:34:35 2026",
-        "captured_at": "2026-11-12T11:54:41+08:00",
-        "body_text": "請問有人需要購買迷客夏九折優惠可以站內信，我馬上給您會員截圖，不限店家使用\n希望到會員截止日之前可以累積到一定點數，謝謝～\n我只需要累積點數，九折給你！\n\n\n--\nSent from nPTT on my iPhone 11",
+        "published_at": "Thu Jun 11 13:44:38 2026",
+        "captured_at": "2026-12-17T23:40:42+08:00",
+        "body_text": "※ 引述《ciaa2891 (灰老大)》之銘言：\n: 很久以前都會在士林夜市買仙草奶茶\n: 會切成很細一條 然後吃起來口感嫩嫩軟軟的\n: 比較不像正方形Q感的 只知道迷客夏的仙草是這種類型的\n: 但家裡附近的倒了\n: 不知道還有哪間手搖店也是這種口感的仙草配料\n\n第一個想到的就是新竹城隍廟那邊的苗楊冬瓜仙草絲！\n他們家的仙草就是切成細細長長的仙草絲\n口感偏嫩、偏軟 不是那種方塊狀的仙草\n我朋友會點仙草撞奶 他說仙草絲搭配鮮奶還蠻順口的\n但我想喝清爽一點的 所以更常點招牌的冬瓜仙草絲\n冬瓜的微甜加上仙草本身帶一點甘味和微苦 喝起來很消暑\n而且又有仙草絲可以咬 非常滿足咀嚼控心願\n現在去新竹都會順手買一杯",
         "push_counts": {
-          "推": 1,
+          "推": 0,
           "噓": 0,
-          "→": 1
+          "→": 0
         },
-        "total_push_entries": 2,
-        "pushes": [
-          {
-            "tag": "推",
-            "userid": "adaphne",
-            "content": "店員會說內用要先找位置 怕你沒位置 那種沒消費的你可以",
-            "ipdatetime": "05/15 14:01"
-          },
-          {
-            "tag": "→",
-            "userid": "adaphne",
-            "content": "當下跟店員說呀",
-            "ipdatetime": "05/15 14:01"
-          }
-        ]
+        "total_push_entries": 0,
+        "pushes": []
       },
       "programmatic_analysis": {
         "post_category_tag": "討論",
@@ -493,76 +1122,530 @@
         "detected_brands_in_pushes": [],
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
-      "ptt_evidence_id": "PTT-DRINK-008",
-      "list_nrec_badge": "1",
-      "list_date_short": "4/29"
+      "ptt_evidence_id": "PTT-DRINK-014",
+      "list_nrec_badge": "0",
+      "list_date_short": "6/11"
     },
     {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1784535385.A.A41.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=CoCo",
+      "url": "https://www.ptt.cc/bbs/Drink/M.1781590799.A.C6D.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
       "raw_original": {
-        "title": "[心得] coco茉香凍奶綠",
-        "author": "starpipiuu (小新新)",
+        "title": "[心得] 天仁紅烏龍鮮奶茶!",
+        "list_title": "[心得] 天仁紅烏龍鮮奶茶!",
+        "author": "pink7813 (ppp)",
         "board": "Drink",
-        "published_at": "Mon Jul 20 16:16:23 2026",
-        "captured_at": "2026-11-12T11:54:42+08:00",
-        "body_text": "之前很喜歡coco的28茉輕乳茶，那陣子每次去都點這個\n我覺得茉莉茶香跟奶味比例很剛好，不會太甜\n茶也不會被奶味蓋過，喝起來很順\n結果他好像不是常駐商品，現在好像已經沒有賣了，哭\n\n剛好昨天跟朋友一起去買，他點了(應該是新的)茉香凍奶綠\n我喝一口發現有點像之前的28茉耶\n而且裡面還有茶凍可以咬，口感更豐富\n下次我也要自己點一杯來喝",
+        "published_at": "Tue Jun 16 14:19:57 2026",
+        "captured_at": "2026-12-17T23:40:43+08:00",
+        "body_text": "那天經過A8買了新的紅烏龍鮮奶茶\n老實說第一眼被價格愣住，天仁不是一杯都要快100嗎？\n雖然很喜歡，但偶爾喝還會捨不得咧\n大家可以趁現在新品買來試試看\nM-55元 我直接無痛升級大杯L-65元\n\n簡單講下口感，我每次都點無糖少冰\n跟過往喝過的鮮奶茶比，這杯奶味偏重，喜歡厚奶口感會愛喔\n紅烏龍的茶底不苦，有淡淡的糖香味道，螞蟻人點一分糖，甜味感非常OK\n\n是說能用55買到好喝鮮奶茶已經沒什麼好挑剔了，喝過後會去回購!\n\nhttps://i.mopix.cc/HnDX8p.jpg\nhttps://i.mopix.cc/zPb26v.jpg\nhttps://i.mopix.cc/27HpYe.jpg",
         "push_counts": {
-          "推": 2,
+          "推": 19,
           "噓": 0,
-          "→": 2
+          "→": 6
         },
-        "total_push_entries": 4,
+        "total_push_entries": 25,
         "pushes": [
+          {
+            "tag": "推",
+            "userid": "freerui",
+            "content": "點過~還可以另外加蜂蜜提味也好喝",
+            "ipdatetime": "06/16 15:16"
+          },
+          {
+            "tag": "推",
+            "userid": "Stanrie",
+            "content": "定價很可以耶",
+            "ipdatetime": "06/16 15:32"
+          },
+          {
+            "tag": "推",
+            "userid": "klmtt4",
+            "content": "之前都喝913下次買來喝看看",
+            "ipdatetime": "06/16 16:05"
+          },
+          {
+            "tag": "推",
+            "userid": "jkh26win",
+            "content": "朋友說3分糖好喝",
+            "ipdatetime": "06/16 16:18"
+          },
+          {
+            "tag": "推",
+            "userid": "Qiwen",
+            "content": "下班去買+++",
+            "ipdatetime": "06/16 16:34"
+          },
+          {
+            "tag": "推",
+            "userid": "zscsz",
+            "content": "我以為紅烏龍之前就有了？誤會了",
+            "ipdatetime": "06/16 17:00"
+          },
+          {
+            "tag": "推",
+            "userid": "hsuanhuang",
+            "content": "謝謝分享！之後回台灣喝！XD",
+            "ipdatetime": "06/16 17:02"
+          },
+          {
+            "tag": "推",
+            "userid": "gina050079",
+            "content": "鮮奶茶這價格很可以！等等下班去買",
+            "ipdatetime": "06/16 17:06"
+          },
+          {
+            "tag": "推",
+            "userid": "HYwahaha",
+            "content": "那我要來加蜂蜜試試看！",
+            "ipdatetime": "06/16 17:28"
+          },
+          {
+            "tag": "推",
+            "userid": "heyju",
+            "content": "還是最愛他們家珍奶～佛心價",
+            "ipdatetime": "06/16 19:40"
+          },
+          {
+            "tag": "推",
+            "userid": "deenya",
+            "content": "喜歡鮮奶茶 50嵐喝膩了 換換口味",
+            "ipdatetime": "06/16 21:44"
+          },
+          {
+            "tag": "推",
+            "userid": "XMAXHEAT",
+            "content": "真的有便宜到",
+            "ipdatetime": "06/16 22:44"
+          },
+          {
+            "tag": "推",
+            "userid": "lini8140",
+            "content": "推推他們家茶的味道很棒",
+            "ipdatetime": "06/17 13:49"
+          },
+          {
+            "tag": "推",
+            "userid": "imyiching",
+            "content": "又找到一家奶味多的鮮奶茶了",
+            "ipdatetime": "06/17 13:50"
+          },
+          {
+            "tag": "推",
+            "userid": "fmradioo",
+            "content": "今天點加了蜂蜜超級喜歡!!!",
+            "ipdatetime": "06/17 13:50"
+          },
+          {
+            "tag": "推",
+            "userid": "timilili88",
+            "content": "他們家的價格有那麼低嗎!?",
+            "ipdatetime": "06/17 16:14"
+          },
+          {
+            "tag": "推",
+            "userid": "GraceFi",
+            "content": "低於60又好喝的鮮奶茶我可以XD",
+            "ipdatetime": "06/17 21:56"
+          },
           {
             "tag": "→",
             "userid": "pippen2002",
-            "content": "ss93r奶精?? pass",
-            "ipdatetime": "07/23 20:02"
-          },
-          {
-            "tag": "推",
-            "userid": "shairg",
-            "content": "我也不愛奶精",
-            "ipdatetime": "08/16 00:33"
-          },
-          {
-            "tag": "推",
-            "userid": "punkmilk",
-            "content": "我也覺得好喝，有特價都會買",
-            "ipdatetime": "08/22 08:09"
+            "content": "913喝過+1",
+            "ipdatetime": "06/23 18:29"
           },
           {
             "tag": "→",
-            "userid": "lkdsa",
-            "content": "之前偶爾會買28 沒想到停售了",
-            "ipdatetime": "08/23 04:16"
+            "userid": "happyevereve",
+            "content": "反推一下茶味有夠淡超稀點一分糖只有滿滿水感",
+            "ipdatetime": "06/23 20:02"
+          },
+          {
+            "tag": "→",
+            "userid": "doen78325",
+            "content": "短時間這麼多人推，太葉了吧",
+            "ipdatetime": "06/25 23:02"
+          },
+          {
+            "tag": "→",
+            "userid": "IanLing",
+            "content": "葉到不行有夠好笑",
+            "ipdatetime": "06/27 23:51"
+          },
+          {
+            "tag": "推",
+            "userid": "xmasgangfox",
+            "content": "天仁原來有這價位的 下次試試",
+            "ipdatetime": "07/01 19:13"
+          },
+          {
+            "tag": "推",
+            "userid": "otosukisugi",
+            "content": "好水",
+            "ipdatetime": "07/07 17:29"
+          },
+          {
+            "tag": "→",
+            "userid": "jessicatu",
+            "content": "剛剛也點了一分糖，覺得水感好重，整個很稀",
+            "ipdatetime": "08/02 15:27"
+          },
+          {
+            "tag": "→",
+            "userid": "SekiAnn",
+            "content": "我點少冰無糖，奶味偏淡，但茶味還不錯",
+            "ipdatetime": "11/06 22:23"
           }
         ]
       },
       "programmatic_analysis": {
         "post_category_tag": "心得",
         "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
-        "detected_brands_in_post": [
-          "CoCo都可"
+        "detected_brands_in_post": [],
+        "detected_brands_in_pushes": [
+          "50嵐"
         ],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-015",
+      "list_nrec_badge": "19",
+      "list_date_short": "6/16"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1781701256.A.CDD.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[問題] 飲料店都是用濃縮汁做的嗎?",
+        "list_title": "[問題] 飲料店都是用濃縮汁做的嗎?",
+        "author": "Swartz (I_Am_Swatz)",
+        "board": "Drink",
+        "published_at": "Wed Jun 17 21:00:54 2026",
+        "captured_at": "2026-12-17T23:40:44+08:00",
+        "body_text": "單純討論\n\n請問飲料店 的果汁 比如\n\n冬瓜檸檬 芒果百香\n\n這一些都是用濃縮果汁下去做的嗎?\n\n那芒果,鳳梨 是否都是用果泥下去做的\n\n謝謝:)",
+        "push_counts": {
+          "推": 5,
+          "噓": 0,
+          "→": 10
+        },
+        "total_push_entries": 15,
+        "pushes": [
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "我喝Mr. wish 芒果是果肉下去榨",
+            "ipdatetime": "06/23 18:28"
+          },
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "一杯低於80的大多是濃縮汁吧/",
+            "ipdatetime": "06/23 18:29"
+          },
+          {
+            "tag": "→",
+            "userid": "lion1227",
+            "content": "清心的葡萄柚綠是現挖的 但要看季節 現在沒有",
+            "ipdatetime": "06/30 14:49"
+          },
+          {
+            "tag": "推",
+            "userid": "yao03911",
+            "content": "50嵐葡萄柚也是現挖的",
+            "ipdatetime": "07/03 09:36"
+          },
+          {
+            "tag": "推",
+            "userid": "meloMELI",
+            "content": "梅汁也是濃縮汁吧，不可能是自己熬煮的",
+            "ipdatetime": "07/09 14:42"
+          },
+          {
+            "tag": "→",
+            "userid": "meloMELI",
+            "content": "我們這有一家不是大品牌的連鎖茶飲，自家有賣茶葉的",
+            "ipdatetime": "07/09 14:43"
+          },
+          {
+            "tag": "→",
+            "userid": "meloMELI",
+            "content": "後來才開手搖，梅子系列很好喝，我問過粉專梅汁，他回",
+            "ipdatetime": "07/09 14:43"
+          },
+          {
+            "tag": "→",
+            "userid": "meloMELI",
+            "content": "是自己熬煮的，但後來去買有看到她拿出一瓶梅汁在倒，",
+            "ipdatetime": "07/09 14:44"
+          },
+          {
+            "tag": "→",
+            "userid": "meloMELI",
+            "content": "我google瓶子品牌，是化學濃縮汁，梅子原料超級少吧= =",
+            "ipdatetime": "07/09 14:44"
+          },
+          {
+            "tag": "推",
+            "userid": "funsky",
+            "content": "之前喝某家的「果茶」，問店員是不是真的果汁，他是跟我",
+            "ipdatetime": "07/19 17:36"
+          },
+          {
+            "tag": "→",
+            "userid": "funsky",
+            "content": "說這種是用果汁煮到濃縮的果醬，我就越聽越迷茫",
+            "ipdatetime": "07/19 17:36"
+          },
+          {
+            "tag": "推",
+            "userid": "SnowCelery",
+            "content": "五樓那間好雷",
+            "ipdatetime": "07/26 17:53"
+          },
+          {
+            "tag": "→",
+            "userid": "SPOT2525",
+            "content": "你怎麼知道？",
+            "ipdatetime": "10/20 18:22"
+          },
+          {
+            "tag": "推",
+            "userid": "eatmyduck",
+            "content": "我喝林香檸是打打檸檬，跟一般用濃縮檸檬汁做的有差，",
+            "ipdatetime": "10/23 20:17"
+          },
+          {
+            "tag": "→",
+            "userid": "eatmyduck",
+            "content": "口感比較滑順",
+            "ipdatetime": "10/23 20:17"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "問題",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [],
+        "detected_brands_in_pushes": [
+          "50嵐"
+        ],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-016",
+      "list_nrec_badge": "5",
+      "list_date_short": "6/17"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1782120909.A.80E.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[問題] 台北好喝的可可鮮乳？",
+        "list_title": "[問題] 台北好喝的可可鮮乳？",
+        "author": "gogoktv (想去日本玩)",
+        "board": "Drink",
+        "published_at": "Mon Jun 22 17:35:07 2026",
+        "captured_at": "2026-12-17T23:40:44+08:00",
+        "body_text": "請問台北那家手搖飲巧克力鮮乳有推薦的嗎？\n希望是濃的不能太水，\n巧克力味不能太苦，\n感謝~",
+        "push_counts": {
+          "推": 6,
+          "噓": 0,
+          "→": 5
+        },
+        "total_push_entries": 11,
+        "pushes": [
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "7-11",
+            "ipdatetime": "06/23 18:26"
+          },
+          {
+            "tag": "推",
+            "userid": "KKFOX",
+            "content": "推清心頂級可可 濃度苦度都剛剛好 喝起來滑順",
+            "ipdatetime": "06/28 19:46"
+          },
+          {
+            "tag": "→",
+            "userid": "gogoktv",
+            "content": "推樓上，昨天看推薦買清心可可微糖去冰，很滑順好喝，很",
+            "ipdatetime": "06/30 18:53"
+          },
+          {
+            "tag": "→",
+            "userid": "gogoktv",
+            "content": "高級的口感，非常喜歡",
+            "ipdatetime": "06/30 18:53"
+          },
+          {
+            "tag": "推",
+            "userid": "oddman",
+            "content": "推comebuy的可可鮮奶，微苦不甜，也不會喝起來有滑順濃稠",
+            "ipdatetime": "06/30 20:29"
+          },
+          {
+            "tag": "→",
+            "userid": "oddman",
+            "content": "的 不天然膠感~",
+            "ipdatetime": "06/30 20:29"
+          },
+          {
+            "tag": "推",
+            "userid": "yao03911",
+            "content": "養樂多的巧克力牛奶？",
+            "ipdatetime": "07/04 21:44"
+          },
+          {
+            "tag": "推",
+            "userid": "yao03911",
+            "content": "查了一下好像停產？",
+            "ipdatetime": "07/04 21:46"
+          },
+          {
+            "tag": "推",
+            "userid": "lynnsharon",
+            "content": "迷克夏的其實不錯 但只有冬天才有",
+            "ipdatetime": "07/19 10:28"
+          },
+          {
+            "tag": "推",
+            "userid": "joanna151",
+            "content": "Comebuy的好喝！",
+            "ipdatetime": "09/11 14:42"
+          },
+          {
+            "tag": "→",
+            "userid": "joanna151",
+            "content": "迷客夏的也不錯 更濃郁",
+            "ipdatetime": "09/11 14:42"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "問題",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [],
+        "detected_brands_in_pushes": [
+          "迷客夏"
+        ],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-017",
+      "list_nrec_badge": "6",
+      "list_date_short": "6/22"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1782294718.A.1EE.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[心得] 泰讚了芒果糯米飯凍飲",
+        "list_title": "[心得] 泰讚了芒果糯米飯凍飲",
+        "author": "Clareuu (由醬)",
+        "board": "Drink",
+        "published_at": "Wed Jun 24 17:51:56 2026",
+        "captured_at": "2026-12-17T23:40:45+08:00",
+        "body_text": "雖然沒吃過泰國的芒果糯米飯\n但剛好看到泰讚了有賣芒果糯米飯凍飲\n一杯110有點貴 想說嘗鮮還是買來喝喝看\n甜度冰塊都固定 喝起來有點像芒果椰奶口味的紫米粥\n味道其實還不錯\n缺點就是最後小碎冰融化如果還沒喝完會變很水沒味道\n吃不到芒果糯米飯可以點這杯來試試飲料的形式",
+        "push_counts": {
+          "推": 1,
+          "噓": 0,
+          "→": 2
+        },
+        "total_push_entries": 3,
+        "pushes": [
+          {
+            "tag": "推",
+            "userid": "Rosall",
+            "content": "居然還做成飲料 泰國人接受的了嗎XD",
+            "ipdatetime": "07/08 16:58"
+          },
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "....OOXX",
+            "ipdatetime": "07/09 11:50"
+          },
+          {
+            "tag": "→",
+            "userid": "yesyou1",
+            "content": "用喝的感覺小怪",
+            "ipdatetime": "08/16 10:35"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "心得",
+        "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
+        "detected_brands_in_post": [],
         "detected_brands_in_pushes": [],
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
-      "ptt_evidence_id": "PTT-DRINK-009",
-      "list_nrec_badge": "2",
-      "list_date_short": "7/20"
+      "ptt_evidence_id": "PTT-DRINK-018",
+      "list_nrec_badge": "1",
+      "list_date_short": "6/24"
     },
     {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1765240811.A.E5F.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=CoCo",
+      "url": "https://www.ptt.cc/bbs/Drink/M.1782850595.A.F26.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
       "raw_original": {
-        "title": "[心得] Coco/麻古/全家Let's Tea",
-        "author": "a5925457 (桌桌)",
+        "title": "[問題] 雀巢的奶茶怎麼消失了",
+        "list_title": "[問題] 雀巢的奶茶怎麼消失了",
+        "author": "nilmit (奧比利威隆)",
         "board": "Drink",
-        "published_at": "Tue Dec  9 08:40:08 2025",
-        "captured_at": "2026-11-12T11:54:42+08:00",
-        "body_text": "分享近期喝到的幾款新品\n全家只限定喝現煮門市有賣\n想買的可以先用app地圖趣查\nhttps://i.mopix.cc/Cl67ip.jpg\n\n1.CoCo酪梨奶昔杯杯, 週一買49$\n平常蠻難買到酪梨飲品的\nCoco出這個我還不喝爆\n裡面有加布丁去打\n雖然咬不到布丁口感\n喝起來的是有濃郁感有厚度的\n平常夜市賣的酪梨牛奶動輒就要7.80了, 這價格很ok\n\n2.麻古茶坊芋泥奶茶$75\n喝起來就是芋頭牛奶\n能喝得到芋泥&吃到細小芋頭顆粒\n口感還不錯 芋頭味也夠\n冬天就喜歡這種濃厚系的\n有機會想試米麻糬芋泥奶茶\n\n3.全家金焙蕎麥醇奶茶$55買一送一\n剛入口是蕎麥香氣\n慢慢才有個奶味上來\n蕎麥的穀味蠻香的\n配上鮮奶還蠻清爽的\n個人覺得不輸手搖店\n本來原價55就不貴了\n現在還特價兩杯55\n(但好像只到今天，想便宜嚐鮮的人要快",
+        "published_at": "Wed Jul  1 04:16:28 2026",
+        "captured_at": "2026-12-17T23:40:46+08:00",
+        "body_text": "最近想要買奶茶的時候才發現又買不到了。\n 之前很喜歡喝雀巢阿薩姆慢火奶茶(寶特瓶裝)，一開始全聯買的到，\n 後來在家樂福可以看到，最後我在酷澎上才看的到，\n 現在想訂也不知道哪邊可以訂了...\n\n 更之前是喜歡雀巢奶茶(藍底鋁箔包裝)，結果也是一下就沒得買了。\n\n 哪裡買的到雀巢的奶茶阿?",
+        "push_counts": {
+          "推": 1,
+          "噓": 0,
+          "→": 3
+        },
+        "total_push_entries": 4,
+        "pushes": [
+          {
+            "tag": "→",
+            "userid": "pippen2002",
+            "content": "販賣機／？",
+            "ipdatetime": "07/02 18:39"
+          },
+          {
+            "tag": "推",
+            "userid": "hyuwenh",
+            "content": "真假我以為全聯還有",
+            "ipdatetime": "07/07 14:08"
+          },
+          {
+            "tag": "→",
+            "userid": "unio",
+            "content": "之前滿喜歡買的",
+            "ipdatetime": "08/17 19:12"
+          },
+          {
+            "tag": "→",
+            "userid": "joanna151",
+            "content": "你這麼一說 我才發現很久沒看到了哈哈",
+            "ipdatetime": "09/11 14:38"
+          }
+        ]
+      },
+      "programmatic_analysis": {
+        "post_category_tag": "問題",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
+        "detected_brands_in_post": [],
+        "detected_brands_in_pushes": [],
+        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
+      },
+      "ptt_evidence_id": "PTT-DRINK-019",
+      "list_nrec_badge": "1",
+      "list_date_short": "7/01"
+    },
+    {
+      "url": "https://www.ptt.cc/bbs/Drink/M.1783404366.A.696.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
+      "raw_original": {
+        "title": "[問題] 有推薦的楊桃飲料嗎",
+        "list_title": "[問題] 有推薦的楊桃飲料嗎",
+        "author": "hyuwenh (溫溫)",
+        "board": "Drink",
+        "published_at": "Tue Jul  7 14:06:04 2026",
+        "captured_at": "2026-12-17T23:40:46+08:00",
+        "body_text": "夏天就是會很想喝楊桃系列\n目前喝到最喜歡的是龜記的阿源楊桃綠\n我都點無糖，楊桃本身就帶一點自然的甜味\n綠茶也沒有被蓋掉，喝起來很清爽、很解渴，夏天真的很適合\n\n另外也喝過西門的成都楊桃冰\n感覺是比較古早味的風格\n不過我喝起來有一股酸酸苦苦的尾韻，我自己比較沒有那麼喜歡\n\n目前喝下來還是龜記第一名，想問大家還有沒有推薦的楊桃飲料？\n想趁多收幾家口袋名單！！謝謝！",
         "push_counts": {
           "推": 0,
           "噓": 0,
@@ -572,28 +1655,28 @@
         "pushes": []
       },
       "programmatic_analysis": {
-        "post_category_tag": "心得",
-        "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
+        "post_category_tag": "問題",
+        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
         "detected_brands_in_post": [
-          "CoCo都可",
-          "麻古茶坊"
+          "龜記茗品"
         ],
         "detected_brands_in_pushes": [],
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
-      "ptt_evidence_id": "PTT-DRINK-010",
+      "ptt_evidence_id": "PTT-DRINK-020",
       "list_nrec_badge": "0",
-      "list_date_short": "12/09"
+      "list_date_short": "7/07"
     },
     {
       "url": "https://www.ptt.cc/bbs/Drink/M.1783503899.A.E08.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=龜記",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
       "raw_original": {
         "title": "[心得] 龜記 雷夢蘆薈蜜",
+        "list_title": "[心得] 龜記 雷夢蘆薈蜜",
         "author": "Ericajj (妏妏)",
         "board": "Drink",
         "published_at": "Wed Jul  8 17:44:57 2026",
-        "captured_at": "2026-11-12T11:54:43+08:00",
+        "captured_at": "2026-12-17T23:40:47+08:00",
         "body_text": "夏天喜歡喝有檸檬的飲料 第一次喝龜記的雷夢蘆薈蜜\n因為我喜歡喝酸一點而且這款本身就有加蜂蜜了 所以我是點不另外加糖\n這樣喝起來剛剛好 酸甜中和又解膩\n(但如果真的怕酸的人 建議還是要點一分糖到微糖)\n龜記的蘆薈算大顆 很有口感 只是喝到最後會有點吸不起來\n當消暑飲料還不錯 推薦",
         "push_counts": {
           "推": 0,
@@ -619,324 +1702,93 @@
         "detected_brands_in_pushes": [],
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
-      "ptt_evidence_id": "PTT-DRINK-011",
+      "ptt_evidence_id": "PTT-DRINK-021",
       "list_nrec_badge": "0",
       "list_date_short": "7/08"
     },
     {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1776673240.A.487.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=龜記",
+      "url": "https://www.ptt.cc/bbs/Drink/M.1784276561.A.058.html",
+      "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
       "raw_original": {
-        "title": "Re: [問題] 龜記 紅柚翡翠",
-        "author": "q2520q (理宮莎筱)",
+        "title": "[心得] 得正蜜蘋苦瓜綠",
+        "list_title": "[心得] 得正蜜蘋苦瓜綠",
+        "author": "Theakk (晴)",
         "board": "Drink",
-        "published_at": "Mon Apr 20 16:20:38 2026",
-        "captured_at": "2026-11-12T11:54:43+08:00",
-        "body_text": "多年後的今天，在脆上終於看到原料是什麼了\nhttp://i.imgur.com/GirwH2f.jpg\n\n然後這是龜記的回應\nhttp://i.imgur.com/AQwUBvQ.jpg\n\n算是解謎了不少人對於叫無糖還是有甜的疑問\n\n然後這是官網現在的介紹\nhttp://i.imgur.com/iPKUDwa.jpg\n這是剛發文被人截圖的介紹\nhttp://i.imgur.com/mWip7Y7.jpg\n\n沒有每日手挖了\n\n\n-----\nSent from JPTT on my Samsung SM-S9280.",
+        "published_at": "Fri Jul 17 16:22:39 2026",
+        "captured_at": "2026-12-17T23:40:48+08:00",
+        "body_text": "終於喝到得正的蜜蘋苦瓜綠\n點微微糖去冰\n平常沒有特別愛吃苦瓜\n只會喝鳳梨苦瓜雞湯\n用炒得就沒辦法\n因為有蘋果泥中和苦味\n喝起來比較像是茶那種淡淡的苦(青草茶或苦茶那種感覺)\n整體來說不難喝但也不會想再喝\n優點是真的可以吃到蘋果的果肉",
         "push_counts": {
-          "推": 8,
+          "推": 7,
           "噓": 0,
-          "→": 12
+          "→": 4
         },
-        "total_push_entries": 20,
+        "total_push_entries": 11,
         "pushes": [
           {
             "tag": "推",
-            "userid": "lanvendereed",
-            "content": "防腐劑 香料 甜味劑 添加物加好加滿的化工飲料賣75",
-            "ipdatetime": "04/20 17:20"
+            "userid": "monar",
+            "content": "蘋果感覺比較像comebuy蘋果冰茶的醬 苦味感覺是茶的苦澀",
+            "ipdatetime": "07/17 18:16"
           },
           {
             "tag": "→",
-            "userid": "lanvendereed",
-            "content": "元，拒買龜記",
-            "ipdatetime": "04/20 17:20"
+            "userid": "fgh",
+            "content": "原來是蘋果醬喔?  那算了",
+            "ipdatetime": "07/18 01:54"
+          },
+          {
+            "tag": "推",
+            "userid": "IanLing",
+            "content": "個人不會再回購 不喜歡甜膩的蘋果醬 可以還我上次的陳皮",
+            "ipdatetime": "07/19 14:17"
           },
           {
             "tag": "→",
-            "userid": "since2022",
-            "content": "所以從來沒有手挖跟新鮮水果？",
-            "ipdatetime": "04/20 18:01"
+            "userid": "IanLing",
+            "content": "奶茶嗎",
+            "ipdatetime": "07/19 14:17"
           },
           {
             "tag": "推",
             "userid": "MBAR",
-            "content": "一開始應該有吧",
-            "ipdatetime": "04/20 18:52"
+            "content": "就很普通的一款飲料",
+            "ipdatetime": "07/20 08:38"
           },
           {
             "tag": "推",
-            "userid": "h120968",
-            "content": "23年以後應該就沒了 再之前的明顯沒那麼甜",
-            "ipdatetime": "04/20 20:12"
+            "userid": "starpipiuu",
+            "content": "上次喝過，不喜歡",
+            "ipdatetime": "07/20 16:18"
           },
           {
             "tag": "→",
-            "userid": "h120968",
-            "content": "從果肉口感吃起來的感覺就不一樣了 非常有差",
-            "ipdatetime": "04/20 20:12"
+            "userid": "Carolcc",
+            "content": "我覺得還可以欸 喜歡無糖",
+            "ipdatetime": "07/21 17:29"
+          },
+          {
+            "tag": "推",
+            "userid": "felixsiu0604",
+            "content": "嘗鮮一次 不會再回購",
+            "ipdatetime": "07/28 13:44"
+          },
+          {
+            "tag": "推",
+            "userid": "lien0972",
+            "content": "我覺得好苦",
+            "ipdatetime": "07/28 17:41"
           },
           {
             "tag": "→",
+            "userid": "shairg",
+            "content": "居然有苦瓜的",
+            "ipdatetime": "08/16 00:34"
+          },
+          {
+            "tag": "推",
             "userid": "pippen2002",
-            "content": "笑死!!又一個有毒害可能?",
-            "ipdatetime": "04/20 21:53"
-          },
-          {
-            "tag": "→",
-            "userid": "tylerdurdenn",
-            "content": "幸好我家附近的倒了後就很少喝了 不然之前偶爾真的",
-            "ipdatetime": "04/20 23:01"
-          },
-          {
-            "tag": "→",
-            "userid": "tylerdurdenn",
-            "content": "會來一杯 還賣這麼貴",
-            "ipdatetime": "04/20 23:01"
-          },
-          {
-            "tag": "推",
-            "userid": "MBAR",
-            "content": "說實在的純加果肉跟有加糖泡過口感非常明顯不一樣，本來會相",
-            "ipdatetime": "04/21 07:59"
-          },
-          {
-            "tag": "→",
-            "userid": "MBAR",
-            "content": "信龜記完全沒加糖的本來就很奇怪吧？只是它這罐東西實在齁…",
-            "ipdatetime": "04/21 07:59"
-          },
-          {
-            "tag": "推",
-            "userid": "h120968",
-            "content": "你喝過剛開始沒幾家分店時候的版本就知道有差了",
-            "ipdatetime": "04/21 08:57"
-          },
-          {
-            "tag": "→",
-            "userid": "h120968",
-            "content": "本來是只有果肉泡一點蜂蜜而已 現在變成這罐就...",
-            "ipdatetime": "04/21 08:57"
-          },
-          {
-            "tag": "→",
-            "userid": "h120968",
-            "content": "以前停賣還會說葡萄柚進口不到 沒貨賣所以暫停",
-            "ipdatetime": "04/21 08:59"
-          },
-          {
-            "tag": "→",
-            "userid": "h120968",
-            "content": "不過真相是要改成這罐所以停賣改配方 誠信就很差",
-            "ipdatetime": "04/21 08:59"
-          },
-          {
-            "tag": "推",
-            "userid": "SekiAnn",
-            "content": "他聲明的第2點真的很搞笑，普通消費者哪會知道他家水果",
-            "ipdatetime": "04/22 08:56"
-          },
-          {
-            "tag": "→",
-            "userid": "SekiAnn",
-            "content": "茶的無糖是指不再另外加糖，早就應該寫清楚了",
-            "ipdatetime": "04/22 08:56"
-          },
-          {
-            "tag": "推",
-            "userid": "ikok92819",
-            "content": "賣那麼貴真的傻眼",
-            "ipdatetime": "04/22 17:08"
-          },
-          {
-            "tag": "→",
-            "userid": "miniUU",
-            "content": "還額外加糖，當然貴",
-            "ipdatetime": "04/25 07:02"
-          },
-          {
-            "tag": "推",
-            "userid": "Yoimiya",
-            "content": "哭 以後不會再點了",
-            "ipdatetime": "05/05 16:17"
-          }
-        ]
-      },
-      "programmatic_analysis": {
-        "post_category_tag": "問題",
-        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
-        "detected_brands_in_post": [
-          "龜記茗品"
-        ],
-        "detected_brands_in_pushes": [
-          "龜記茗品"
-        ],
-        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
-      },
-      "ptt_evidence_id": "PTT-DRINK-012",
-      "list_nrec_badge": "8",
-      "list_date_short": "4/20"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1755674756.A.7AB.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=麻古",
-      "raw_original": {
-        "title": "[心得] 初韻/大茗/麻古酪梨品項評比",
-        "author": "asd3404 ()",
-        "board": "Drink",
-        "published_at": "Wed Aug 20 15:25:54 2025",
-        "captured_at": "2026-11-12T11:54:45+08:00",
-        "body_text": "身為酪梨控，實在很樂見各家手搖推出不同的酪梨飲料\n所以，這邊直接跟大家分享幾間完全不同Level的酪梨手搖\n酪梨們全都～納命來吧！\n（以下口感味道都是個人口味僅供參考）\n\n1.初韻 酪布是你\n酪梨跟雞蛋布丁的組合\n最傳統的酪梨飲料\n奶昔口感，酪梨味蠻濃厚的\n怕酪梨味道的人可能不能輕易嘗試\n布丁對我來說蠻甜的\n但對螞蟻人來說應該剛好\n\n2.大茗 酪梨奶蓋紅玉\n微糖微冰剛剛好\n存在感沒有太強的酪梨\n想要初體驗酪梨的人可以試\n奶蓋本身有一點點酪梨香，直接對口喝才喝的出來\n如果是搖勻我覺得酪梨味會不見\n紅茶中規中矩，建議一口奶蓋一口紅茶\n不然到最後剩誰都會很無聊\n\n3.麻古 酪梨甘露\n冰沙口感的酪梨牛奶\n有芒果丁跟綠茶凍\n蠻喜歡這個很有咀嚼感的組合，芒果的甜跟綠茶凍的茶香\n雖然甜度冰量是固定的，但喝起來完全不膩\n酪梨味我覺得很剛好不會太淡\n是可以喝到酪梨香的程度\n還有!料很多不用怕喝到最後只剩酪梨本人\n\n以上是以我口味評比的三家酪梨手搖\n如果怕酪梨的人想要漸進嘗試可以麻古>初韻\n大茗我自己不太推 因為基本沒有甚麼酪梨味 喝了有點無感哈哈哈\n希望各位酪梨人也可以分享自己的酪梨口袋名單給我XDD",
-        "push_counts": {
-          "推": 17,
-          "噓": 0,
-          "→": 7
-        },
-        "total_push_entries": 24,
-        "pushes": [
-          {
-            "tag": "推",
-            "userid": "CCahNan",
-            "content": "大茗的酪梨奶蓋還不錯 我喜歡攪勻但這樣酪梨香會直接不",
-            "ipdatetime": "08/20 16:29"
-          },
-          {
-            "tag": "→",
-            "userid": "CCahNan",
-            "content": "見QQ",
-            "ipdatetime": "08/20 16:29"
-          },
-          {
-            "tag": "推",
-            "userid": "ss3617586",
-            "content": "麻古酪梨甘露前幾天才喝，我覺得加芒果跟茶凍更特別",
-            "ipdatetime": "08/20 17:34"
-          },
-          {
-            "tag": "→",
-            "userid": "ss3617586",
-            "content": "不會像加布丁一樣會膩",
-            "ipdatetime": "08/20 17:34"
-          },
-          {
-            "tag": "推",
-            "userid": "MiHua",
-            "content": "終於有酪梨飲料不是加布丁了嗎",
-            "ipdatetime": "08/20 18:19"
-          },
-          {
-            "tag": "推",
-            "userid": "ciaoliang",
-            "content": "麻古料真的很多 我都點拿鐵然後料加爆 不用加價！(歪",
-            "ipdatetime": "08/21 11:59"
-          },
-          {
-            "tag": "推",
-            "userid": "catalina0919",
-            "content": "初韻的酪梨加布丁真的久久喝就好，熱量爆炸",
-            "ipdatetime": "08/21 14:14"
-          },
-          {
-            "tag": "推",
-            "userid": "t813900",
-            "content": "不知道麻古能不能讓酪梨變成每年季節限定 希望會><",
-            "ipdatetime": "08/21 15:12"
-          },
-          {
-            "tag": "推",
-            "userid": "qaz91222",
-            "content": "+1樓上 感覺可以跟楊枝甘露一樣變主打哈哈哈",
-            "ipdatetime": "08/21 15:55"
-          },
-          {
-            "tag": "推",
-            "userid": "taco52012",
-            "content": "一杯酪梨甘露感覺可以直接當午餐欸哈哈",
-            "ipdatetime": "08/21 16:54"
-          },
-          {
-            "tag": "推",
-            "userid": "unicorn1222",
-            "content": "好多酪梨飲料 一直很想嘗試看看但有點害怕",
-            "ipdatetime": "08/21 17:31"
-          },
-          {
-            "tag": "推",
-            "userid": "abcdef434",
-            "content": "每次麻古出的季節限定都是喝完會飽到天靈蓋",
-            "ipdatetime": "08/21 18:56"
-          },
-          {
-            "tag": "推",
-            "userid": "SekiAnn",
-            "content": "麻古那個酪梨好像被歸在芒果系列裡，如果賣很好就有機會",
-            "ipdatetime": "08/21 20:42"
-          },
-          {
-            "tag": "→",
-            "userid": "SekiAnn",
-            "content": "每年回歸",
-            "ipdatetime": "08/21 20:42"
-          },
-          {
-            "tag": "推",
-            "userid": "kfcvc",
-            "content": "愛大茗的酪梨奶蓋！",
-            "ipdatetime": "08/28 08:10"
-          },
-          {
-            "tag": "推",
-            "userid": "nng7baby",
-            "content": "大茗酪梨奶蓋再+蓋 濃到不要不要",
-            "ipdatetime": "09/01 17:45"
-          },
-          {
-            "tag": "推",
-            "userid": "jaundice68",
-            "content": "麻古的好喝",
-            "ipdatetime": "09/02 13:43"
-          },
-          {
-            "tag": "→",
-            "userid": "samuelzx",
-            "content": "大茗酪梨頂",
-            "ipdatetime": "09/17 22:02"
-          },
-          {
-            "tag": "→",
-            "userid": "tob860324",
-            "content": "原來這麼多飲料店都有出酪梨的品項!",
-            "ipdatetime": "09/18 11:49"
-          },
-          {
-            "tag": "推",
-            "userid": "oddman",
-            "content": "謝謝分享~想來試試麻古的~",
-            "ipdatetime": "09/21 13:33"
-          },
-          {
-            "tag": "→",
-            "userid": "oddman",
-            "content": "不怕單純酪梨味，只怕加太多糖或太甜~",
-            "ipdatetime": "09/21 13:34"
-          },
-          {
-            "tag": "推",
-            "userid": "daffodil2",
-            "content": "大茗昨天才喝～很喜歡+1",
-            "ipdatetime": "10/08 11:52"
-          },
-          {
-            "tag": "推",
-            "userid": "pkmu8426",
-            "content": "大茗的玉露青 終於找到順口有喉韻的口感了",
-            "ipdatetime": "11/07 23:27"
-          },
-          {
-            "tag": "→",
-            "userid": "pkmu8426",
-            "content": "根本就是一沐日沒換茶葉時的水準",
-            "ipdatetime": "11/07 23:28"
+            "content": "得正越來越黑了...",
+            "ipdatetime": "12/09 14:46"
           }
         ]
       },
@@ -944,99 +1796,16 @@
         "post_category_tag": "心得",
         "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
         "detected_brands_in_post": [
-          "麻古茶坊",
-          "大茗本位製茶堂"
+          "得正"
         ],
         "detected_brands_in_pushes": [
-          "麻古茶坊",
-          "大茗本位製茶堂",
-          "一沐日"
+          "得正"
         ],
         "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
       },
-      "ptt_evidence_id": "PTT-DRINK-013",
-      "list_nrec_badge": "17",
-      "list_date_short": "8/20"
-    },
-    {
-      "url": "https://www.ptt.cc/bbs/Drink/M.1767852749.A.20C.html",
-      "discovered_via": "PTT Drink 板關鍵字搜尋：q=大茗",
-      "raw_original": {
-        "title": "[討論] 大茗草莓系飲料喝過嗎",
-        "author": "timilili88 (timi瓜)",
-        "board": "Drink",
-        "published_at": "Thu Jan  8 14:12:27 2026",
-        "captured_at": "2026-11-12T11:54:45+08:00",
-        "body_text": "前幾天去大茗飲料店，忍不住點了招牌草莓優格飲和翡翠莓香，雖然價格不斐但兩杯都讓\n我驚豔！\n\n草莓優格飲，新鮮草莓果泥混入滑順優格，一喝下去就是滿滿草莓爆香，酸甜比例掌握得\n恰到好處。優格的奶味濃郁卻不膩，搭配細緻氣泡，草莓丁散布其中，咬勁十足，喝完\n嘴巴裡還殘留果香，我自己給他88分！\n\n翡翠莓香則是綠茶與莓果的夢幻CP，茶湯清澈翠綠，入口茶香味道先出來，隨即莓果酸\n甜湧現，苦甘平衡，喝起來比優格飲更清爽，自己喝完一杯絕對沒問題!",
-        "push_counts": {
-          "推": 4,
-          "噓": 0,
-          "→": 4
-        },
-        "total_push_entries": 8,
-        "pushes": [
-          {
-            "tag": "推",
-            "userid": "MBAR",
-            "content": "有夠貴……",
-            "ipdatetime": "01/08 22:30"
-          },
-          {
-            "tag": "推",
-            "userid": "jeanwstour",
-            "content": "現在飲料好貴，我都好猶豫@@",
-            "ipdatetime": "01/16 12:51"
-          },
-          {
-            "tag": "→",
-            "userid": "uniwu",
-            "content": "草莓優格很像ab優酪乳",
-            "ipdatetime": "01/19 09:29"
-          },
-          {
-            "tag": "→",
-            "userid": "pippen2002",
-            "content": "趁機減肥省錢啊!!",
-            "ipdatetime": "01/19 16:01"
-          },
-          {
-            "tag": "推",
-            "userid": "LisaPrincess",
-            "content": "有喝過...真心覺得貴，而且也小小杯的",
-            "ipdatetime": "01/22 22:30"
-          },
-          {
-            "tag": "推",
-            "userid": "otosukisugi",
-            "content": "翡翠莓香蠻特別的",
-            "ipdatetime": "01/30 20:52"
-          },
-          {
-            "tag": "→",
-            "userid": "philipa",
-            "content": "還沒",
-            "ipdatetime": "02/08 10:19"
-          },
-          {
-            "tag": "→",
-            "userid": "jing213",
-            "content": "只喝過酪梨奶蓋",
-            "ipdatetime": "02/22 14:28"
-          }
-        ]
-      },
-      "programmatic_analysis": {
-        "post_category_tag": "討論",
-        "article_nature_note": "消費者提問／口味與品項討論（板友於推噓文提供實際喝過的經驗與意見）",
-        "detected_brands_in_post": [
-          "大茗本位製茶堂"
-        ],
-        "detected_brands_in_pushes": [],
-        "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
-      },
-      "ptt_evidence_id": "PTT-DRINK-014",
-      "list_nrec_badge": "4",
-      "list_date_short": "1/08"
+      "ptt_evidence_id": "PTT-DRINK-022",
+      "list_nrec_badge": "7",
+      "list_date_short": "7/17"
     }
   ]
 }

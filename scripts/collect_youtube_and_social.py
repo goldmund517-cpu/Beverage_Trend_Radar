@@ -195,15 +195,56 @@ def search_public_site_index(site_domain, platform_label, keyword_str, max_resul
     }
 
 
+def build_dynamic_queries():
+    """從最新的 news_events_data.json 動態提取前幾個焦點品牌與主題，產生 YouTube 與社群搜尋字詞。"""
+    events_path = DATA_DIR / "news_events_data.json"
+    focused_brands = []
+    if events_path.exists():
+        try:
+            with open(events_path, "r", encoding="utf-8") as f:
+                ev_data = json.load(f)
+            for ev in ev_data.get("events", []):
+                eid = ev.get("event_id", "")
+                if eid.startswith("EVT-ROUNDUP-") or eid.startswith("EVT-INDEPENDENT-"):
+                    continue
+                b = (ev.get("brand_label") or "").split(" ")[0].strip()
+                title = ev.get("event_title", "")
+                m_q = re.search(r"[「『]([^」』]{2,12})[」』]", title)
+                topic = m_q.group(1) if m_q else "新品"
+                if b and b not in [x[0] for x in focused_brands]:
+                    focused_brands.append((b, topic, eid))
+                if len(focused_brands) >= 4:
+                    break
+        except Exception:
+            pass
+
+    if not focused_brands:
+        focused_brands = [
+            ("迷客夏", "新品", "EVT-DEFAULT-1"),
+            ("麻古茶坊", "新品", "EVT-DEFAULT-2"),
+            ("CoCo", "新品", "EVT-DEFAULT-3"),
+            ("大茗", "新品", "EVT-DEFAULT-4"),
+        ]
+
+    cur_year = datetime.now().strftime("%Y")
+    yt_queries = []
+    for i, (b, topic, eid) in enumerate(focused_brands, 1):
+        yt_queries.append((f"YT-Q{i}", f"{b} {topic} 開箱", [eid]))
+    yt_queries.append((f"YT-Q{len(yt_queries)+1}", f"台灣 手搖飲 新品 開箱 {cur_year}", ["GENERAL"]))
+
+    social_queries = []
+    for i, (b, topic, eid) in enumerate(focused_brands[:3], 1):
+        social_queries.append((f"SOC-IG-{i}", "instagram.com", "Instagram 公開貼文索引", f"{b} {topic}", [eid]))
+    for i, (b, topic, eid) in enumerate(focused_brands[:2], 1):
+        social_queries.append((f"SOC-FB-{i}", "facebook.com", "Facebook 粉專貼文索引", f"{b} {topic}", [eid]))
+    social_queries.append(("SOC-DCARD-1", "dcard.tw", "Dcard 美食/手搖板公開索引", f"{focused_brands[0][0]} 手搖飲 推薦", [focused_brands[0][2]]))
+    social_queries.append(("SOC-THREADS-1", "threads.net", "Threads 公開貼文索引", f"{focused_brands[0][0]} 飲料", [focused_brands[0][2]]))
+    return yt_queries, social_queries
+
+
 def main():
-    print("=== 1. 測試線路二：YouTube 手搖飲新品開箱與實測影片採集 ===")
-    yt_queries = [
-        ("YT-Q1", "迷客夏 新品 開箱", ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]),
-        ("YT-Q2", "大茗 榴槤 手搖飲", ["PROD-DAMING-DURIAN", "PROD-DAMING-AVOCADO"]),
-        ("YT-Q3", "麻古茶坊 芋泥 葡萄 新品", ["PROD-MACU-TARO-2026", "PROD-MACU-GRAPE"]),
-        ("YT-Q4", "CoCo 皮克敏 茉香凍奶綠", ["PROD-COCO-PIKMIN-MOLI", "PROD-COCO-CHOCO"]),
-        ("YT-Q5", "台灣 手搖飲 新品 開箱 2026", ["PROD-ROUNDUP-1111", "PROD-GUIJI-OATLY", "PROD-TRUEDAN-BUCKWHEAT"])
-    ]
+    print("=== 1. 執行線路二：YouTube 手搖飲新品開箱與實測影片動態採集 ===")
+    yt_queries, social_queries = build_dynamic_queries()
     yt_records = []
     yt_logs = []
     seen_vids = set()
@@ -230,17 +271,7 @@ def main():
 
     print(f"[YouTube] 共取得 {len(yt_records)} 部不重複公開影片")
 
-    print("=== 2. 測試線路三：搜尋引擎公開索引擷取 IG / FB / Dcard / Threads 貼文 ===")
-    social_queries = [
-        ("SOC-IG-1", "instagram.com", "Instagram 公開貼文索引", "迷客夏 新品", ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]),
-        ("SOC-IG-2", "instagram.com", "Instagram 公開貼文索引", "麻古茶坊 芋泥", ["PROD-MACU-TARO-2026", "PROD-MACU-GRAPE"]),
-        ("SOC-IG-3", "instagram.com", "Instagram 公開貼文索引", "大茗 酪梨 榴槤", ["PROD-DAMING-DURIAN", "PROD-DAMING-AVOCADO"]),
-        ("SOC-FB-1", "facebook.com", "Facebook 粉專貼文索引", "迷客夏 娜杯", ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]),
-        ("SOC-FB-2", "facebook.com", "Facebook 粉專貼文索引", "CoCo都可 麻古茶坊", ["PROD-COCO-PIKMIN-MOLI", "PROD-MACU-TARO-2026"]),
-        ("SOC-DCARD-1", "dcard.tw", "Dcard 美食/手搖板公開索引", "迷客夏 推薦", ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]),
-        ("SOC-DCARD-2", "dcard.tw", "Dcard 美食/手搖板公開索引", "大茗 麻古 飲料", ["PROD-DAMING-AVOCADO", "PROD-MACU-TARO-2026"]),
-        ("SOC-THREADS-1", "threads.net", "Threads 公開貼文索引", "迷客夏", ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"])
-    ]
+    print("=== 2. 執行線路三：搜尋引擎公開索引動態擷取 IG / FB / Dcard / Threads 貼文 ===")
 
     social_records = []
     social_logs = []

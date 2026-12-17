@@ -74,9 +74,9 @@
 
       <div class="flex flex-wrap items-center gap-2.5 text-sm sm:text-base whitespace-nowrap shrink-0">
         <div class="bg-emerald-800/90 border border-emerald-600 px-3.5 py-1.5 rounded-lg font-bold text-emerald-100 flex items-center gap-2">
-          <span>⏰ 實測採集：2026-11-13</span>
+          <span id="header-captured-at">⏰ 實測採集：最新自動滾動</span>
           <span class="text-emerald-400">|</span>
-          <span>💾 證據庫：95新聞 + 14篇PTT + 23部YT + 12筆IG/FB索引</span>
+          <span id="header-evidence-summary">💾 證據庫：載入中...</span>
         </div>
         <button onclick="openHistoryModal()" class="px-3.5 py-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold rounded-lg shadow-sm transition">
           🕒 查看爬蟲更新歷程表
@@ -122,9 +122,9 @@
           <div class="flex flex-wrap items-center gap-2">
             <span class="text-base font-extrabold text-slate-800 mr-1">🎯 對象分層：</span>
             <button onclick="setEntityTypeFilter('ALL')" id="entity-btn-ALL" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-emerald-800 text-white shadow-sm">全部對象</button>
-            <button onclick="setEntityTypeFilter('單品')" id="entity-btn-單品" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-slate-100 text-slate-700 hover:bg-blue-50">📦 單品 (11 款)</button>
-            <button onclick="setEntityTypeFilter('系列')" id="entity-btn-系列" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-slate-100 text-slate-700 hover:bg-indigo-50">🗂️ 系列 (4 組)</button>
-            <button onclick="setEntityTypeFilter('活動')" id="entity-btn-活動" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-slate-100 text-slate-700 hover:bg-amber-50">🎪 聯名活動 (2 檔)</button>
+            <button onclick="setEntityTypeFilter('單品')" id="entity-btn-單品" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-slate-100 text-slate-700 hover:bg-blue-50">📦 單品</button>
+            <button onclick="setEntityTypeFilter('系列')" id="entity-btn-系列" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-slate-100 text-slate-700 hover:bg-indigo-50">🗂️ 系列</button>
+            <button onclick="setEntityTypeFilter('活動')" id="entity-btn-活動" class="entity-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-extrabold bg-slate-100 text-slate-700 hover:bg-amber-50">🎪 聯名活動</button>
           </div>
           <span id="product-filter-count-badge" class="px-3 py-1 bg-emerald-50 border border-emerald-300 text-emerald-900 font-extrabold text-sm rounded-lg">目前顯示：18 / 18 項對象</span>
         </div>
@@ -472,6 +472,6 @@
     </div>
   </footer>
 
-  <script src="js/app.js?v=stage3_v6_20261113"></script>
+  <script src="js/app.js?v=rolling_v7_20261217"></script>
 </body>
 </html>

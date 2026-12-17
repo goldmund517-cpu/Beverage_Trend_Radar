@@ -1,15 +1,15 @@
 {
   "collection_metadata": {
-    "source_name": "公開搜尋引擎社群索引 (DuckDuckGo HTML site:instagram.com / site:facebook.com 實測採集)",
-    "executed_at": "2026-11-13 00:09:08",
+    "source_name": "公開搜尋引擎社群索引 (Yahoo TW Search site:instagram.com / facebook.com / dcard.tw / threads.net)",
+    "executed_at": "2026-12-17 23:41:15",
     "total_unique_posts": 15,
     "queries_executed": [
       {
         "query_id": "SOC-IG-1",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
-        "query_string": "site:instagram.com 迷客夏 新品",
-        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20%E6%96%B0%E5%93%81",
+        "query_string": "site:instagram.com CoCo都可 聖誕",
+        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95",
         "http_status": 200,
         "items_found": 5
       },
@@ -17,8 +17,17 @@
         "query_id": "SOC-IG-2",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
-        "query_string": "site:instagram.com 麻古茶坊 芋泥 大茗",
-        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A%20%E8%8A%8B%E6%B3%A5%20%E5%A4%A7%E8%8C%97",
+        "query_string": "site:instagram.com 龜記茗品 聯名",
+        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D",
+        "http_status": 200,
+        "items_found": 5
+      },
+      {
+        "query_id": "SOC-IG-3",
+        "platform": "Instagram 公開貼文索引",
+        "site_domain": "instagram.com",
+        "query_string": "site:instagram.com 八曜和茶 草莓",
+        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6%20%E8%8D%89%E8%8E%93",
         "http_status": 200,
         "items_found": 5
       },
@@ -26,10 +35,37 @@
         "query_id": "SOC-FB-1",
         "platform": "Facebook 粉專貼文索引",
         "site_domain": "facebook.com",
-        "query_string": "site:facebook.com 迷客夏 CoCo 麻古茶坊",
-        "search_url": "https://html.duckduckgo.com/html/?q=site%3Afacebook.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20CoCo%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A",
+        "query_string": "site:facebook.com CoCo都可 聖誕",
+        "search_url": "https://www.bing.com/search?q=site%3Afacebook.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95&setlang=zh-Hant&cc=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 0
+      },
+      {
+        "query_id": "SOC-FB-2",
+        "platform": "Facebook 粉專貼文索引",
+        "site_domain": "facebook.com",
+        "query_string": "site:facebook.com 龜記茗品 聯名",
+        "search_url": "https://www.bing.com/search?q=site%3Afacebook.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D&setlang=zh-Hant&cc=TW",
+        "http_status": 200,
+        "items_found": 0
+      },
+      {
+        "query_id": "SOC-DCARD-1",
+        "platform": "Dcard 美食/手搖板公開索引",
+        "site_domain": "dcard.tw",
+        "query_string": "site:dcard.tw CoCo都可 手搖飲 推薦",
+        "search_url": "https://www.bing.com/search?q=site%3Adcard.tw%20CoCo%E9%83%BD%E5%8F%AF%20%E6%89%8B%E6%90%96%E9%A3%B2%20%E6%8E%A8%E8%96%A6&setlang=zh-Hant&cc=TW",
+        "http_status": 200,
+        "items_found": 0
+      },
+      {
+        "query_id": "SOC-THREADS-1",
+        "platform": "Threads 公開貼文索引",
+        "site_domain": "threads.net",
+        "query_string": "site:threads.net CoCo都可 飲料",
+        "search_url": "https://www.bing.com/search?q=site%3Athreads.net%20CoCo%E9%83%BD%E5%8F%AF%20%E9%A3%B2%E6%96%99&setlang=zh-Hant&cc=TW",
+        "http_status": 200,
+        "items_found": 0
       }
     ]
   },
@@ -37,158 +73,227 @@
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/popular/%E8%BF%B7%E5%AE%A2%E5%A4%8F%E6%96%B0%E5%93%812026/",
-      "title": "迷客夏新品2026 - instagram.com",
-      "snippet": "Watch short videos about 迷客夏新品2026 from people around the world.",
-      "query_used": "site:instagram.com 迷客夏 新品",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20%E6%96%B0%E5%93%81",
-      "captured_at": "2026-11-13 00:09:02",
+      "url": "https://www.instagram.com/p/DgXWrxziZNw/",
+      "title": "CoCo都可 | 美好聖誕月 * ☆ﾟ #第二杯只要 ... - Instagram",
+      "snippet": "美好聖誕月 * 🌲☆ﾟ #第二杯只要10元 好友禮特別加入莓好雙果茶💕 還有近期網友最愛的☕生椰職人拿鐵 ! 🎁12月好友禮 12/1~12/31 天天都能用 莓好雙果茶 (L)/百香雙響炮 (L)/生椰職人拿鐵 (14oz) ️憑券任選兩杯85元 每個人有6張券 ️活動糖度溫度任選 #LINE官方好友聊天室底部的選單可以領券喔 💡 ...",
+      "query_used": "site:instagram.com CoCo都可 聖誕",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95",
+      "captured_at": "2026-12-17 23:41:08",
       "social_evidence_id": "SOC-001",
       "query_id": "SOC-IG-1",
-      "linked_product_ids": ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]
+      "linked_product_ids": [
+        "EVT-BRAND-DC8C8331"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/milksha_tw/",
-      "title": "迷客夏milksha (@milksha_tw) • Instagram photos and videos",
-      "snippet": "33K Followers, 103 Following, 102 Posts - 迷客夏milksha (@milksha_tw) on Instagram: \"Only The Best For You. 為了你，嚴選每一杯。 / 迷客夏官網｜線上菜單點餐｜成為小迷人\"",
-      "query_used": "site:instagram.com 迷客夏 新品",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20%E6%96%B0%E5%93%81",
-      "captured_at": "2026-11-13 00:09:02",
+      "url": "https://www.instagram.com/p/DgYxsc-Ekdm/",
+      "title": "CoCo都可 | 這個月就該在歡慶中度過，為明年的自己好好打氣!聖誕月一起感受酷洛米的酷力量吧! @marieclairetw 一起分享歡樂 ...",
+      "snippet": "這個月就該在歡慶中度過，為明年的自己好好打氣!聖誕月一起感受酷洛米的酷力量吧! @marieclairetw 一起分享歡樂分享愛#CoCo都可 #聖誕節 - @cocotea.tw on November 30, 2026",
+      "query_used": "site:instagram.com CoCo都可 聖誕",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95",
+      "captured_at": "2026-12-17 23:41:08",
       "social_evidence_id": "SOC-002",
       "query_id": "SOC-IG-1",
-      "linked_product_ids": ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]
+      "linked_product_ids": [
+        "EVT-BRAND-DC8C8331"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/reel/DZE-fQuJAWJ/",
-      "title": "小陳 | 迷客夏這次夏季限定回歸的果茶四杯我都很愛，不管是茶香與酸甜蜜桃搭配的蜜桃烏龍跟蜜桃茉莉...",
-      "snippet": "迷客夏 2,463 likes 1.st_chen 迷客夏這次夏季限定回歸的果茶四杯我都很愛，不管是茶香與酸甜蜜桃搭配的蜜桃烏龍跟蜜桃茉莉，還是芒果與檸檬、香柚搭配的海鹽芒果綠跟夏嶼果茶，每一杯都非常消暑！",
-      "query_used": "site:instagram.com 迷客夏 新品",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20%E6%96%B0%E5%93%81",
-      "captured_at": "2026-11-13 00:09:02",
+      "url": "https://www.instagram.com/p/DgL3_FvDZk6/",
+      "title": "CoCo都可 | 揭曉啦!甜酷反差萌代表 #酷洛米 和他的夥伴 #巴庫 來CoCo啦 這個冬天，酷洛米要陪大家一起「莓」好過聖誕 ...",
+      "snippet": "／CoCo都可攜手酷洛米與巴庫推出聖誕限定聯名，除了酸甜的「莓好雙果」系列飲品，還有4款限定紙杯、保溫杯、針織袋等可愛周邊，全台更有8家主題門市同步登場! 酷洛米粉絲別錯過，快揪朋友一起過聖誕!",
+      "query_used": "site:instagram.com CoCo都可 聖誕",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95",
+      "captured_at": "2026-12-17 23:41:08",
       "social_evidence_id": "SOC-003",
       "query_id": "SOC-IG-1",
-      "linked_product_ids": ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]
+      "linked_product_ids": [
+        "EVT-BRAND-DC8C8331"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/Deyt9YIiW62/",
-      "title": "迷客夏milksha | 「迷客夏全球示範店」光影、空間、現代美學與品味的全新交會",
-      "snippet": "「迷客夏全球示範店」光影、空間、現代美學與品味的全新交會。邀請國際設計團隊 Bito 操刀演繹全新識別，從看見品牌、走進門市、到拿到一杯飲品，對原料與品質的堅持，延伸至每一處空間細節。#迷客夏 #milksha #品牌全新升級",
-      "query_used": "site:instagram.com 迷客夏 新品",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20%E6%96%B0%E5%93%81",
-      "captured_at": "2026-11-13 00:09:02",
+      "url": "https://www.instagram.com/p/Dg7VGyoGI1O/",
+      "title": "喬安 | 最愛的聖誕月 聖誕照開啟 ⛄️ 好漂亮的聖誕咖啡廳 ️ coco.Brownies 可可布朗 | Instagram",
+      "snippet": "最愛的聖誕月 聖誕照開啟🎄⛄️ 好漂亮的聖誕咖啡廳🍽️ 📍coco.Brownies 可可布朗 - @chiao_02.03 on December 14, 2026",
+      "query_used": "site:instagram.com CoCo都可 聖誕",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95",
+      "captured_at": "2026-12-17 23:41:08",
       "social_evidence_id": "SOC-004",
       "query_id": "SOC-IG-1",
-      "linked_product_ids": ["PROD-MILKSHA-SMOKE-BLACK"]
+      "linked_product_ids": [
+        "EVT-BRAND-DC8C8331"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DSggkm5gIU3/",
-      "title": "迷客夏Milksha | 回顧大家最愛的迷客夏飲料有哪些?! 一起看年度必喝推薦",
-      "snippet": "今天就喝這杯🧋 迷客夏經典必喝都在這! 以自家牧場綠光鮮奶系列飲品深受喜愛的迷客夏可說是台灣最具人氣的一間在地手搖飲品牌，從紅茶拿鐵、柳丁綠茶到青檸綠茶、芋頭鮮奶...",
-      "query_used": "site:instagram.com 迷客夏 新品",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20%E6%96%B0%E5%93%81",
-      "captured_at": "2026-11-13 00:09:02",
+      "url": "https://www.instagram.com/p/DgMf61Dn4gE/",
+      "title": "嘴饞速報｜全球吃喝玩樂情報 | #嘴饞速報｜CoCo都可 × 酷洛米聖誕聯名 \\ 跟酷洛米一起過聖誕! ／ CoCo都可攜手酷洛米與巴庫 ...",
+      "snippet": "#嘴饞速報｜CoCo都可 × 酷洛米聖誕聯名 🎄 \\ 跟酷洛米一起過聖誕! ／ CoCo都可攜手酷洛米與巴庫推出聖誕限定聯名，除了酸甜的「莓好雙果」系列飲品，還有4款限定紙杯、保溫杯、針織袋等可愛周邊，全台更有8家主題門市同步登場!",
+      "query_used": "site:instagram.com CoCo都可 聖誕",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95",
+      "captured_at": "2026-12-17 23:41:08",
       "social_evidence_id": "SOC-005",
       "query_id": "SOC-IG-1",
-      "linked_product_ids": ["PROD-MILKSHA-WINTER-1111", "PROD-MILKSHA-SMOKE-BLACK"]
+      "linked_product_ids": [
+        "EVT-BRAND-DC8C8331"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/reel/DST2XHqj_qb/",
-      "title": "麻古茶坊macu Tea | // 療芋系雙主角・人氣回歸 // #濃厚芋泥鮮奶 #芋泥波波鮮奶2.0",
-      "snippet": "74 likes, 0 comments - macu2008tw: \"// 療芋系雙主角・人氣回歸 // 一個極致濃厚 一個是嚼感十足 你今天會選哪一杯？ 純芋系代表｜ #濃厚芋泥鮮奶 大甲芋泥蒸到鬆香綿密 與鮮奶交疊出厚實甜香 口感系霸主｜ #芋泥波波鮮奶2.0\"",
-      "query_used": "site:instagram.com 麻古茶坊 芋泥 大茗",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A%20%E8%8A%8B%E6%B3%A5%20%E5%A4%A7%E8%8C%97",
-      "captured_at": "2026-11-13 00:09:04",
+      "url": "https://www.instagram.com/reel/DgM6m0cq3dI/",
+      "title": "跟著星晴小步Ayumi吃喝玩樂 | 龜記XZO&FRIENDS聯名 第一波週邊商品加價購價格 ZO&FRIENDS單杯飲料提袋 加購價$350 ...",
+      "snippet": "龜記XZO&FRIENDS聯名第一波週邊商品加價購價格ZO&FRIENDS單杯飲料提袋加購價$350ZO&FRIENDS 矽膠杯墊（2入一組）加購價$250ZO&FRIENDS 輕巧環保杯組加購價$950#龜記#龜記茗品#GUIJI#ZONFRIENDS#ZOA",
+      "query_used": "site:instagram.com 龜記茗品 聯名",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D",
+      "captured_at": "2026-12-17 23:41:09",
       "social_evidence_id": "SOC-006",
       "query_id": "SOC-IG-2",
-      "linked_product_ids": ["PROD-MACU-TARO-2026"]
+      "linked_product_ids": [
+        "EVT-BRAND-793FD6A9"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/reel/DS1UuQlCfcj/",
-      "title": "麻古茶坊MACU TEA | 好滋味一把抓進日常 #金絨芋泥玉米圓 - Instagram",
-      "snippet": "30 likes, 0 comments - macu2008tw: \"🕹️ 好滋味一把抓進日常 🎯 這夢幻搭配，你試過了嗎？ 夾爪直接命中 #金絨芋泥玉米圓! 金絨芝芝 × 大甲芋泥 × 玉米圓 三種靈魂配料同時到位 🧀 金絨芝芝｜加入現磨玉米汁\"",
-      "query_used": "site:instagram.com 麻古茶坊 芋泥 大茗",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A%20%E8%8A%8B%E6%B3%A5%20%E5%A4%A7%E8%8C%97",
-      "captured_at": "2026-11-13 00:09:04",
+      "url": "https://www.instagram.com/p/DgFTWUTkk6X/",
+      "title": "開新點 | 龜記xZO&FRIENDS 聯名 12/1 開喝 | Instagram",
+      "snippet": "即將悄悄出沒龜記! 猜猜他們是誰呢？ 2026. 12. 01 Coming soon🌼 #龜記 #龜記茗品 #GUIJI View all 53 comments yi4nia ZOA? ️ kyhugzb Zoa?????🔥🔥 3 days ago haosharp_ • Follow More options Like Comment Share Save 2,203 likes haosharp_ ⏭︎ 7-ELEVEN ZOA 聯名系列 ⏮︎ 限定聯名系列再度回歸 🖤",
+      "query_used": "site:instagram.com 龜記茗品 聯名",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D",
+      "captured_at": "2026-12-17 23:41:09",
       "social_evidence_id": "SOC-007",
       "query_id": "SOC-IG-2",
-      "linked_product_ids": ["PROD-MACU-TARO-2026"]
+      "linked_product_ids": [
+        "EVT-BRAND-793FD6A9"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/macu2008tw/",
-      "title": "麻古茶坊MACU TEA (@macu2008tw) • Instagram photos and videos",
-      "snippet": "Verified 麻古茶坊MACU TEA 1,259 posts 23K followers 11 following Fresh Fruit × Drinking Dessert 果粒茶創始品牌 喝見鮮果新想像 Now in Season｜ #巨峰葡萄系列",
-      "query_used": "site:instagram.com 麻古茶坊 芋泥 大茗",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A%20%E8%8A%8B%E6%B3%A5%20%E5%A4%A7%E8%8C%97",
-      "captured_at": "2026-11-13 00:09:04",
+      "url": "https://www.instagram.com/p/DgFAh-so3iW/",
+      "title": "龜記 Guiji | ZO&FRIENDS 降臨龜記! 因不完美 ... - Instagram",
+      "snippet": "ZO&FRIENDS 降臨龜記! 因不完美而更完美的朋友們 陪你活出小人物的大生活⭐ 更多驚喜即將揭曉 2026. 12. 1 Coming soon #龜記 #龜記茗品 #GUIJI #ZONFRIENDS #ZOA - @guiji_official on November 22, 2026",
+      "query_used": "site:instagram.com 龜記茗品 聯名",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D",
+      "captured_at": "2026-12-17 23:41:09",
       "social_evidence_id": "SOC-008",
       "query_id": "SOC-IG-2",
-      "linked_product_ids": ["PROD-MACU-GRAPE", "PROD-MACU-TARO-2026"]
+      "linked_product_ids": [
+        "EVT-BRAND-793FD6A9"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DFCIAu4t8Hp/",
-      "title": "麻古茶坊macu Tea | 芋頭天然魔法-濃芋乳香大爆發 濃厚芋泥鮮奶",
-      "snippet": "29 likes, 0 comments - macu2008tw: \"芋頭天然魔法-濃芋乳香大爆發 ⭐純鮮奶 ⭐無奶精 ⭐無奶油 這個冬天，暖心的芋香藏在麻古的杯子裡! 濃厚芋泥鮮奶 手工壓製成滑順芋泥保留 Q 軟顆粒口感\"",
-      "query_used": "site:instagram.com 麻古茶坊 芋泥 大茗",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A%20%E8%8A%8B%E6%B3%A5%20%E5%A4%A7%E8%8C%97",
-      "captured_at": "2026-11-13 00:09:04",
+      "url": "https://www.instagram.com/p/DgW0U1yD3Y9/",
+      "title": "Foody 吃貨 | ZO&FRIENDS攻佔龜記!聯名杯+療 ... - Instagram",
+      "snippet": "工作狂愛吃｜第十八集📍龜記 x ZO&FRIENDSZOA來龜記啦! ☁️🌼龜記這次攜手人氣角色O&FRIENDS推出聯名活動12/1 今天正式登場! 不只有可愛的聯名飲料杯身還有三款限定周邊可以滿額加價購🎁 第一波聯名周邊矽膠杯墊（2入一組）｜$250單杯飲料提袋｜$350輕巧環保杯組｜$950📅 活動期間第一波預購 ...",
+      "query_used": "site:instagram.com 龜記茗品 聯名",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D",
+      "captured_at": "2026-12-17 23:41:09",
       "social_evidence_id": "SOC-009",
       "query_id": "SOC-IG-2",
-      "linked_product_ids": ["PROD-MACU-TARO-2026"]
+      "linked_product_ids": [
+        "EVT-BRAND-793FD6A9"
+      ]
     },
     {
       "platform": "Instagram 公開貼文索引",
       "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/CzIUDMvP8yI/",
-      "title": "麻古茶坊MACU TEA on Instagram: 在麻古芋見美好滋味 嚴選台中大甲新鮮芋頭",
-      "snippet": "181 likes, 1 comments - macu2008tw: \"在麻古芋見美好滋味 每一口都喝得到幸福 麻古的芋泥系列 嚴選台中大甲新鮮芋頭 💜 每一杯都富含膳食纖維 700 CC 超高飽足感，一杯就過癮!\"",
-      "query_used": "site:instagram.com 麻古茶坊 芋泥 大茗",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A%20%E8%8A%8B%E6%B3%A5%20%E5%A4%A7%E8%8C%97",
-      "captured_at": "2026-11-13 00:09:04",
+      "url": "https://www.instagram.com/p/DgMu9BECSYL/",
+      "title": "龜記 Guiji | ZO&FRIENDS 第一波周邊登場 快來 ... - Instagram",
+      "snippet": "ZO&FRIENDS 第一波周邊登場 快來和ZO&FRIENDS一起玩耍吧 左滑來看周邊介紹! 2026/12/1即將開賣 追蹤＠guiji_official 不錯過活動消息^⦁⩊⦁^ ੭ #龜記 #龜記茗品 #GUIJI #ZONFRIENDS #ZOA ZO&FRIENDS 矽膠杯墊（2入一組） 防滑防水守護你的飲料 兩款顏色與ZO&FRIENDS圖樣一次收藏! 繽紛到沒有飲料也想放在桌上當裝飾 2026 ...",
+      "query_used": "site:instagram.com 龜記茗品 聯名",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D",
+      "captured_at": "2026-12-17 23:41:09",
       "social_evidence_id": "SOC-010",
       "query_id": "SOC-IG-2",
-      "linked_product_ids": ["PROD-MACU-TARO-2026"]
+      "linked_product_ids": [
+        "EVT-BRAND-793FD6A9"
+      ]
     },
     {
-      "platform": "Facebook 粉專貼文索引",
-      "site_domain": "facebook.com",
-      "url": "https://www.facebook.com/milkshatw/",
-      "title": "迷客夏milksha - 全新概念店開幕 ＆ 娜杯系列全台門市現折$10",
-      "snippet": "迷客夏全新概念店 開幕! ／ 號召全台門市一同熱烈響應🧡 10/28-11/01 現場點餐優惠 娜杯系列 全台門市現折$10 娜杯系列飲品 : 娜杯紅茶、娜杯紅茶拿鐵、娜杯糖燻奶霜 #迷客夏 #Milksha",
-      "query_used": "site:facebook.com 迷客夏 CoCo 麻古茶坊",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Afacebook.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20CoCo%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A",
-      "captured_at": "2026-11-13 00:09:05",
+      "platform": "Instagram 公開貼文索引",
+      "site_domain": "instagram.com",
+      "url": "https://www.instagram.com/reel/DgUACoAtbIF/",
+      "title": "Peggy | [全台•手搖飲]八曜和茶 @8yotea 這活動是不是太佛了？! 八曜和茶竟然直接祭出「整單免費」挑戰! 12/4 八曜和茶 ...",
+      "snippet": "Peggy | [全台•手搖飲]八曜和茶 @8yotea 這活動是不是太佛了？!😳 八曜和茶竟然直接祭出「整單免費」挑戰! 12/4 八曜和茶草莓季新品上市🍓 這次與 SoGood 燕麥奶合作，推出冬季限定「莓幻馬戲團」! 兩款新品直接走不同路線，草莓控準備開喝啦🤣",
+      "query_used": "site:instagram.com 八曜和茶 草莓",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6%20%E8%8D%89%E8%8E%93",
+      "captured_at": "2026-12-17 23:41:11",
       "social_evidence_id": "SOC-011",
-      "query_id": "SOC-FB-1",
-      "linked_product_ids": ["PROD-MILKSHA-SMOKE-BLACK", "PROD-MILKSHA-WINTER-1111"]
+      "query_id": "SOC-IG-3",
+      "linked_product_ids": [
+        "EVT-BRAND-5DB4B9C0"
+      ]
     },
     {
-      "platform": "Facebook 粉專貼文索引",
-      "site_domain": "facebook.com",
-      "url": "https://www.facebook.com/milkshopTanZi/",
-      "title": "迷客夏milkshop 潭子店 | Taichung - Facebook",
-      "snippet": "迷客夏milkshop 潭子店, Taichung. 580 followers · 6 talking about this · 85 were here. 潭子市區一杯即可外送，鄰近地區滿百就送",
-      "query_used": "site:facebook.com 迷客夏 CoCo 麻古茶坊",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Afacebook.com%20%E8%BF%B7%E5%AE%A2%E5%A4%8F%20CoCo%20%E9%BA%BB%E5%8F%A4%E8%8C%B6%E5%9D%8A",
-      "captured_at": "2026-11-13 00:09:05",
+      "platform": "Instagram 公開貼文索引",
+      "site_domain": "instagram.com",
+      "url": "https://www.instagram.com/reel/Dgb2ZgNnXqK/",
+      "title": "八曜和茶Hachiyo Tea | 這杯草莓 So G D! 八 ... - Instagram",
+      "snippet": "這杯草莓 So G🍓🍓D! 八曜 x So Good | 莓幻馬戲團 🎪 STRAWBERRY SHOWTIME· 2026 12. 04. - 一口接一口，爽到莓辦法! 🍓 ① 香濃系｜草莓 So Good 香濃雪泡 奶類的直接融為一體 - ② 清爽系｜草莓 So Cool 酷爽啵啵子 感覺真的在吃水果 - 📅 12/4 全台八曜門市精彩演出!",
+      "query_used": "site:instagram.com 八曜和茶 草莓",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6%20%E8%8D%89%E8%8E%93",
+      "captured_at": "2026-12-17 23:41:11",
       "social_evidence_id": "SOC-012",
-      "query_id": "SOC-FB-1",
-      "linked_product_ids": ["PROD-MILKSHA-WINTER-1111"]
+      "query_id": "SOC-IG-3",
+      "linked_product_ids": [
+        "EVT-BRAND-5DB4B9C0"
+      ]
+    },
+    {
+      "platform": "Instagram 公開貼文索引",
+      "site_domain": "instagram.com",
+      "url": "https://www.instagram.com/reel/Dghd9tqldVT/",
+      "title": "八曜和茶Hachiyo Tea | 大湖草莓，起床 ... - Instagram",
+      "snippet": "八曜 × So Good 攜手喚醒台灣大湖草莓， 把酸甜果香帶進全台八曜和茶門市， 為大家的味蕾獻上一場精彩絕倫的莓幻大秀! - 四大風味要角，準備登台! ① 100% 嚴選台灣大湖草莓 🍓 酸甜交織，綻放迷人的草莓果香。",
+      "query_used": "site:instagram.com 八曜和茶 草莓",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6%20%E8%8D%89%E8%8E%93",
+      "captured_at": "2026-12-17 23:41:11",
+      "social_evidence_id": "SOC-013",
+      "query_id": "SOC-IG-3",
+      "linked_product_ids": [
+        "EVT-BRAND-5DB4B9C0"
+      ]
+    },
+    {
+      "platform": "Instagram 公開貼文索引",
+      "site_domain": "instagram.com",
+      "url": "https://www.instagram.com/reel/Dg_pULLTrKQ/",
+      "title": "八曜和茶Hachiyo Tea | 喝草莓雪泡，又可以拿獎金～ 拜託老闆多辦這種比賽 ️ - #八曜和茶 #手搖飲 #有趣 #搞笑 #飲料 ...",
+      "snippet": "喝草莓雪泡，又可以拿獎金～ 拜託老闆多辦這種比賽 ️ - #八曜和茶 #手搖飲 #有趣 #搞笑 #飲料 - @8yotea on December 15, 2026",
+      "query_used": "site:instagram.com 八曜和茶 草莓",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6%20%E8%8D%89%E8%8E%93",
+      "captured_at": "2026-12-17 23:41:11",
+      "social_evidence_id": "SOC-014",
+      "query_id": "SOC-IG-3",
+      "linked_product_ids": [
+        "EVT-BRAND-5DB4B9C0"
+      ]
+    },
+    {
+      "platform": "Instagram 公開貼文索引",
+      "site_domain": "instagram.com",
+      "url": "https://www.instagram.com/reel/DgRqzd8JwLm/",
+      "title": "𝕗𝕣𝕖𝕖𝕕𝕠𝕞貪吃慧 桃園 台北 台中 出國 | #草莓控 注意 #八曜和茶12/4推出 #新品 啦 草莓 So Good ...",
+      "snippet": "𝕗𝕣𝕖𝕖𝕕𝕠𝕞貪吃慧🌹桃園 台北 台中 出國🌹 | 🍓 #草莓控 注意🎉 #八曜和茶12/4推出 #新品 啦😍😍😍 🍓 草莓 So Good 香濃雪泡 大湖草莓+輕焙烏龍+煉乳+燕麥奶+厚奶 「獨家三奶合一」奶香很濃郁🤩 帶著草莓酸甜的香氣好迷人～ 🍓 草莓 So Cool 酷爽 ...",
+      "query_used": "site:instagram.com 八曜和茶 草莓",
+      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%85%AB%E6%9B%9C%E5%92%8C%E8%8C%B6%20%E8%8D%89%E8%8E%93",
+      "captured_at": "2026-12-17 23:41:11",
+      "social_evidence_id": "SOC-015",
+      "query_id": "SOC-IG-3",
+      "linked_product_ids": [
+        "EVT-BRAND-5DB4B9C0"
+      ]
     }
   ]
 }

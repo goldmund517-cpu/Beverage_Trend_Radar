@@ -167,6 +167,30 @@ function initPeriodAndProductFilters() {
     flavorSelect.innerHTML = `<option value="ALL">全部品類與風味 (${flavors.length} 類)</option>` +
       flavors.map(f => `<option value="${f}">${f}</option>`).join('');
   }
+
+  // 動態更新對象分層按鈕數量與頂部實測採集日期
+  const singleCnt = products.filter(p => p.entity_type === "單品").length;
+  const seriesCnt = products.filter(p => p.entity_type === "系列").length;
+  const eventCnt = products.filter(p => p.entity_type === "活動").length;
+  const btnSingle = document.getElementById('entity-btn-單品');
+  const btnSeries = document.getElementById('entity-btn-系列');
+  const btnEvent = document.getElementById('entity-btn-活動');
+  if (btnSingle) btnSingle.innerText = `📦 單品 (${singleCnt} 款)`;
+  if (btnSeries) btnSeries.innerText = `🗂️ 系列 (${seriesCnt} 組)`;
+  if (btnEvent) btnEvent.innerText = `🎪 聯名活動 (${eventCnt} 檔)`;
+
+  const headerCapEl = document.getElementById('header-captured-at');
+  if (headerCapEl) {
+    const genDate = (verifiedProductsPayload.generated_at || "").slice(0, 10) || "最新";
+    headerCapEl.innerText = `⏰ 實測採集：${genDate}`;
+  }
+  const headerEvEl = document.getElementById('header-evidence-summary');
+  if (headerEvEl) {
+    const newsCnt = (verifiedNewsData.records || []).length;
+    const pttCnt = (verifiedPttData.articles || []).length;
+    const ytCnt = new Set(products.flatMap(p => (p.resolved_youtube_videos || []).map(v => v.video_id))).size;
+    headerEvEl.innerText = `💾 證據庫：${newsCnt}新聞 + ${pttCnt}篇PTT + ${ytCnt}部關聯YT`;
+  }
 }
 
 function getPeriodLabel(periodId) {
@@ -178,7 +202,6 @@ function getPeriodLabel(periodId) {
 function matchDateToPeriod(dateStr, periodId) {
   if (!periodId || periodId === "ALL") return true;
   if (!dateStr) return false;
-  // Normalize YYYY-MM-DD from "2026-11-11 13:30:33" or "Mon Nov 9 16:40:28 2026"
   let isoDate = "";
   if (/^\d{4}-\d{2}-\d{2}/.test(dateStr)) {
     isoDate = dateStr.slice(0, 10);
@@ -192,10 +215,11 @@ function matchDateToPeriod(dateStr, periodId) {
     }
   }
   if (!isoDate) return false;
-  if (periodId === "2026-W46") return isoDate >= "2026-11-09" && isoDate <= "2026-11-15";
-  if (periodId === "2026-W45") return isoDate >= "2026-11-02" && isoDate <= "2026-11-08";
-  if (periodId === "2026-W44") return isoDate >= "2026-10-26" && isoDate <= "2026-11-01";
-  if (periodId === "2026-W43") return isoDate >= "2026-10-13" && isoDate <= "2026-10-25";
+  const periods = verifiedProductsPayload.observation_periods || [];
+  const target = periods.find(p => p.period_id === periodId);
+  if (target && target.start_date && target.end_date) {
+    return isoDate >= target.start_date && isoDate <= target.end_date;
+  }
   return true;
 }
 
@@ -206,13 +230,15 @@ function getPeriodFilteredProducts() {
       period_metrics: p.metrics
     }));
   }
+  const periods = verifiedProductsPayload.observation_periods || [];
+  const latestWeekId = periods.length > 1 ? periods[1].period_id : "";
   return allProducts
     .filter(p => (p.observation_weeks || []).includes(currentPeriodId))
     .map(p => {
       const pFocused = (p.resolved_focused_news || []).filter(r => matchDateToPeriod(r.published_at, currentPeriodId));
       const pRoundup = (p.resolved_roundup_news || []).filter(r => matchDateToPeriod(r.published_at, currentPeriodId));
       const pCurPtt = (p.resolved_current_ptt || []).filter(a => matchDateToPeriod((a.raw_original || {}).published_at, currentPeriodId));
-      const pRecPtt = currentPeriodId === "2026-W46" ? (p.resolved_recent_push_ptt || []) : [];
+      const pRecPtt = currentPeriodId === latestWeekId ? (p.resolved_recent_push_ptt || []) : [];
       const pTotalNews = pFocused.length + pRoundup.length;
       const pTotalPtt = pCurPtt.length + pRecPtt.length;
       const pPushes = [...pCurPtt, ...pRecPtt].reduce((acc, a) => acc + ((a.raw_original || {}).total_push_entries || 0), 0);
@@ -914,14 +940,16 @@ function renderWordCloudChart(forceReinit) {
   const allProductsCount = (verifiedProductsPayload.products || []).length;
   const periodNewsTotal = (verifiedNewsData.records || []).filter(r => matchDateToPeriod(r.published_at, currentPeriodId)).length;
 
+  const rollingRange = (verifiedProductsPayload.model_metadata || {}).rolling_window_range || "近30天";
+  const allNewsTotal = (verifiedNewsData.records || []).length;
   const bannerEl = document.getElementById('tab1-scope-banner');
   if (bannerEl) {
     bannerEl.innerHTML = `
       <div class="flex flex-wrap items-center gap-2 text-base font-extrabold">
-        <span class="px-2.5 py-0.5 bg-amber-400 text-slate-950 rounded font-black">📅 目前統計區間：${currentPeriodId === "ALL" ? "全部已採集期間 (10/13~11/12)" : currentPeriodId}</span>
-        <span>➔ 當期涵蓋商品：<strong>${products.length} / ${allProductsCount} 款</strong></span>
+        <span class="px-2.5 py-0.5 bg-amber-400 text-slate-950 rounded font-black">📅 目前統計區間：${currentPeriodId === "ALL" ? `滾動 30 天 (${rollingRange})` : currentPeriodId}</span>
+        <span>➔ 當期涵蓋對象：<strong>${products.length} / ${allProductsCount} 項</strong></span>
         <span>｜</span>
-        <span>當期發布新聞：<strong>${periodNewsTotal} / 95 筆</strong></span>
+        <span>當期發布新聞：<strong>${periodNewsTotal} / ${allNewsTotal} 筆</strong></span>
       </div>
       <span class="text-xs font-bold text-emerald-200">切換頂部「觀察期間」下拉選單即可即時重繪下方詞雲與品牌圖表</span>
     `;
@@ -1241,14 +1269,20 @@ function updateTab2ScopeBanner() {
   const periodProducts = getPeriodFilteredProducts();
   const periodPtt = getPeriodPttArticles();
 
+  const rollingRange = (verifiedProductsPayload.model_metadata || {}).rolling_window_range || "近30天";
+  const allEvTotal = (newsEventsData.events || []).length;
+  const allNewsTotal = (verifiedNewsData.records || []).length;
+  const allProdTotal = (verifiedProductsPayload.products || []).length;
+  const allPttTotal = (verifiedPttData.articles || []).length;
+
   banner.innerHTML = `
     <div class="flex flex-wrap items-center gap-2 text-base font-extrabold">
-      <span class="px-2.5 py-0.5 bg-amber-400 text-slate-950 rounded font-black">📅 當前查證區間：${currentPeriodId === "ALL" ? "全部期間 (10/13~11/12)" : currentPeriodId}</span>
-      <span>➔ 當期新聞事件：<strong>${periodEvents.length} / 20 個（${periodNewsCount} / 95 筆新聞）</strong></span>
+      <span class="px-2.5 py-0.5 bg-amber-400 text-slate-950 rounded font-black">📅 當前查證區間：${currentPeriodId === "ALL" ? `滾動 30 天 (${rollingRange})` : currentPeriodId}</span>
+      <span>➔ 當期新聞事件：<strong>${periodEvents.length} / ${allEvTotal} 個（${periodNewsCount} / ${allNewsTotal} 筆新聞）</strong></span>
       <span>｜</span>
-      <span>當期對照商品：<strong>${periodProducts.length} / 16 款</strong></span>
+      <span>當期對照對象：<strong>${periodProducts.length} / ${allProdTotal} 項</strong></span>
       <span>｜</span>
-      <span>當期 PTT 發文／新推文：<strong>${periodPtt.length} / 14 篇</strong></span>
+      <span>當期 PTT 發文／新推文：<strong>${periodPtt.length} / ${allPttTotal} 篇</strong></span>
     </div>
     <span class="text-xs font-bold text-emerald-200">切換上方「觀察期間」即可縮小或擴大本頁查證範圍</span>
   `;

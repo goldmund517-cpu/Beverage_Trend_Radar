@@ -2,9 +2,9 @@ name: Weekly Beverage Trend Radar Update & Deploy
 
 on:
   schedule:
-    # 每週一台灣時間早上 09:00 (UTC 01:00) 自動執行
-    - cron: '0 1 * * 1'
-  workflow_dispatch: # 允許在 GitHub Actions 網頁上手動點擊 Run workflow 立即測試驗證
+    # 每週一、週四台灣時間早上 09:00 (UTC 01:00) 自動滾動更新
+    - cron: '0 1 * * 1,4'
+  workflow_dispatch: # 允許在 GitHub Actions 網頁上手動點擊 Run workflow 立即執行
 
 permissions:
   contents: write
@@ -23,10 +23,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 3. 執行每週飲品新品爬蟲、五維度算分、前端同步與自我驗證
+      - name: 3. 執行滾動 30 天全自動採集（新聞 RSS + PTT 飲料板 + YouTube/社群 + 算分與前端同步）
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
+          python scripts/collect_news_rss.py
+          python scripts/collect_ptt_and_events.py --force-ptt
+          python scripts/collect_youtube_and_social.py
           python scripts/weekly_updater.py
 
       - name: 4. 自動提交最新週期資料庫與前端數據至 main 分支 (自動觸發 GitHub Pages 部署)
