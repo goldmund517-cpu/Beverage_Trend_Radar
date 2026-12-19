@@ -7,11 +7,11 @@
 // ============================================================================
 
 const verifiedProductsPayload = {
-  "generated_at": "2026-12-17T23:44:47+08:00",
+  "generated_at": "2026-12-19T09:54:21+08:00",
   "model_metadata": {
     "model_version": "v0.1-trial",
     "rolling_window_days": 30,
-    "rolling_window_range": "2026-11-17 ~ 2026-12-17",
+    "rolling_window_range": "2026-11-19 ~ 2026-12-19",
     "media_cap": 40.0,
     "focused_publisher_unit": 3.5,
     "focused_publisher_cap": 28.0,
@@ -39,19 +39,19 @@ const verifiedProductsPayload = {
   "observation_periods": [
     {
       "period_id": "ALL",
-      "label": "全部滾動 30 天 (2026/11/17~2026/12/17 — 共 24 項)",
-      "date_range": "2026/11/17 - 2026/12/17",
-      "start_date": "2026-11-17",
-      "end_date": "2026-12-17",
+      "label": "全部滾動 30 天 (2026/11/19~2026/12/19 — 共 24 項)",
+      "date_range": "2026/11/19 - 2026/12/19",
+      "start_date": "2026-11-19",
+      "end_date": "2026-12-19",
       "description": "當期榜明訂滾動 30 天觀察窗，保存每次分數、來源快照與模型版本 (v0.1-trial)"
     },
     {
       "period_id": "2026-W51",
-      "label": "2026-W51 (12/14~12/17 當期最新) — CoCo・聖誕檔期、CoCo・買一送一、八曜和茶・草莓系列",
-      "date_range": "2026/12/14 - 2026/12/17",
+      "label": "2026-W51 (12/14~12/19 當期最新) — CoCo・聖誕檔期、CoCo・買一送一、八曜和茶・草莓系列",
+      "date_range": "2026/12/14 - 2026/12/19",
       "start_date": "2026-12-14",
-      "end_date": "2026-12-17",
-      "description": "依實際發布日歸屬 12/14~12/17 之商品／系列／活動"
+      "end_date": "2026-12-19",
+      "description": "依實際發布日歸屬 12/14~12/19 之商品／系列／活動"
     },
     {
       "period_id": "2026-W50",
@@ -79,24 +79,24 @@ const verifiedProductsPayload = {
     },
     {
       "period_id": "2026-W47",
-      "label": "2026-W47 (11/17~11/22) — CoCo・聖誕檔期、CoCo・聯名活動、CoCo・買一送一",
-      "date_range": "2026/11/17 - 2026/11/22",
-      "start_date": "2026-11-17",
+      "label": "2026-W47 (11/19~11/22) — CoCo・聖誕檔期、CoCo・聯名活動、CoCo・買一送一",
+      "date_range": "2026/11/19 - 2026/11/22",
+      "start_date": "2026-11-19",
       "end_date": "2026-11-22",
-      "description": "依實際發布日歸屬 11/17~11/22 之商品／系列／活動"
+      "description": "依實際發布日歸屬 11/19~11/22 之商品／系列／活動"
     }
   ],
   "crawl_batches": [
     {
-      "batch_id": "BATCH-20261217-SCORE",
-      "executed_at": "2026-12-17 23:44:47",
+      "batch_id": "BATCH-20261219-SCORE",
+      "executed_at": "2026-12-19 09:54:21",
       "source_pipeline": "動態滾動 30 天計分引擎 (v0.1-trial)",
-      "query_scope": "滾動觀察窗 2026-11-17 ~ 2026-12-17 + 敏感度測試",
+      "query_scope": "滾動觀察窗 2026-11-19 ~ 2026-12-19 + 敏感度測試",
       "records_collected": "自動歸納 24 項單品／系列／活動並產出分數與快照",
       "status": "✅ 動態滾動更新完成"
     },
     {
-      "batch_id": "BATCH-20261217-YT-SOC",
+      "batch_id": "BATCH-20261219-YT-SOC",
       "executed_at": "2026-12-17 23:41:15",
       "source_pipeline": "線路二 YouTube 公開搜尋 + 線路三 IG/FB 公開索引",
       "query_scope": "依最新新聞事件動態產生關鍵字查詢",
@@ -104,7 +104,7 @@ const verifiedProductsPayload = {
       "status": "✅ 已同步最新採集"
     },
     {
-      "batch_id": "BATCH-20261217-PTT",
+      "batch_id": "BATCH-20261219-PTT",
       "executed_at": "2026-12-17T23:40:48+08:00",
       "source_pipeline": "PTT 飲料板 (bbs/Drink) 最新列表與熱門品牌搜尋",
       "query_scope": "Drink 板最新 2 頁 + 焦點品牌檢索",
@@ -112,8 +112,8 @@ const verifiedProductsPayload = {
       "status": "✅ 實測成功 (HTTP 200)"
     },
     {
-      "batch_id": "BATCH-20261217-GNEWS",
-      "executed_at": "2026-12-17 23:44:47",
+      "batch_id": "BATCH-20261219-GNEWS",
+      "executed_at": "2026-12-19 09:54:21",
       "source_pipeline": "Google News RSS 台灣手搖飲新品與品牌檢索 (when:30d)",
       "query_scope": "Q1 (手搖飲新品/聯名/買一送一 30d) + Q2 (連鎖品牌新品 30d)",
       "records_collected": "依連結去重保存 136 筆新聞紀錄",
@@ -124,7 +124,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-A4545226",
       "entity_type": "單品",
-      "launch_stage": "📌 延續觀察期（上市 28 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 30 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "CoCo都可",
       "brand_short": "CoCo",
@@ -1527,7 +1527,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-5E48A76E",
       "entity_type": "活動",
-      "launch_stage": "📌 延續觀察期（上市 27 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 29 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "CoCo都可",
       "brand_short": "CoCo",
@@ -2787,7 +2787,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-EC1FC3FC",
       "entity_type": "單品",
-      "launch_stage": "📌 延續觀察期（上市 25 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 27 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "CoCo都可",
       "brand_short": "CoCo",
@@ -4045,7 +4045,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-884FBFC9",
       "entity_type": "活動",
-      "launch_stage": "📌 延續觀察期（上市 23 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 25 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "龜記茗品",
       "brand_short": "龜記",
@@ -5177,7 +5177,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-7A229923",
       "entity_type": "系列",
-      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 14 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 16 天）",
       "region": "台灣",
       "brand": "CoCo都可",
       "brand_short": "CoCo",
@@ -6262,7 +6262,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-A507C5B3",
       "entity_type": "系列",
-      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 17 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 19 天）",
       "region": "台灣",
       "brand": "CoCo都可",
       "brand_short": "CoCo",
@@ -7346,7 +7346,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-PTT-PTT-DRINK-007",
       "entity_type": "單品",
-      "launch_stage": "💬 社群實測發聲（發文距今 27 天）",
+      "launch_stage": "💬 社群實測發聲（發文距今 29 天）",
       "region": "台灣",
       "brand": "林香檸鴨屎香檸檬茶",
       "brand_short": "林香檸鴨屎香檸檬茶",
@@ -7526,7 +7526,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-26F639D3",
       "entity_type": "系列",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 4 天）",
+      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 6 天）",
       "region": "台灣",
       "brand": "八曜和茶",
       "brand_short": "八曜和茶",
@@ -8011,7 +8011,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-362D9B09",
       "entity_type": "活動",
-      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 15 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 17 天）",
       "region": "台灣",
       "brand": "鶴茶樓",
       "brand_short": "鶴茶樓",
@@ -8279,7 +8279,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-B19BABD1",
       "entity_type": "系列",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 1 天）",
+      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 3 天）",
       "region": "台灣",
       "brand": "五桐號",
       "brand_short": "五桐號",
@@ -8567,7 +8567,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-F50A7F2E",
       "entity_type": "活動",
-      "launch_stage": "📌 延續觀察期（上市 22 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 24 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "日出茶太",
       "brand_short": "日出茶太",
@@ -8855,7 +8855,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-64F0CDEC",
       "entity_type": "活動",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 4 天）",
+      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 6 天）",
       "region": "台灣",
       "brand": "大苑子",
       "brand_short": "大苑子",
@@ -9434,7 +9434,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-7156CF26",
       "entity_type": "單品",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 7 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 9 天）",
       "region": "台灣",
       "brand": "麻古茶坊",
       "brand_short": "麻古",
@@ -9872,7 +9872,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-D35DE953",
       "entity_type": "活動",
-      "launch_stage": "📌 延續觀察期（上市 28 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 30 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "可不可熟成紅茶",
       "brand_short": "可不可",
@@ -10530,7 +10530,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-2D1CA1AB",
       "entity_type": "單品",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 6 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 8 天）",
       "region": "台灣",
       "brand": "大苑子",
       "brand_short": "大苑子",
@@ -11080,7 +11080,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-9C223E85",
       "entity_type": "單品",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 0 天）",
+      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 2 天）",
       "region": "台灣",
       "brand": "麻古茶坊",
       "brand_short": "麻古",
@@ -11490,7 +11490,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-PTT-PTT-DRINK-008",
       "entity_type": "單品",
-      "launch_stage": "💬 社群實測發聲（發文距今 25 天）",
+      "launch_stage": "💬 社群實測發聲（發文距今 27 天）",
       "region": "台灣",
       "brand": "星巴克",
       "brand_short": "星巴克",
@@ -11834,7 +11834,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-DC7D711B",
       "entity_type": "系列",
-      "launch_stage": "📌 延續觀察期（上市 26 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 28 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "迷客夏",
       "brand_short": "迷客夏",
@@ -12199,7 +12199,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-72DA8114",
       "entity_type": "系列",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 3 天）",
+      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 5 天）",
       "region": "台灣",
       "brand": "萬波島嶼紅茶",
       "brand_short": "萬波",
@@ -12496,7 +12496,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-A7754415",
       "entity_type": "單品",
-      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 9 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 11 天）",
       "region": "台灣",
       "brand": "青山",
       "brand_short": "青山",
@@ -12697,7 +12697,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-5D3538E2",
       "entity_type": "單品",
-      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 15 天）",
+      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 17 天）",
       "region": "台灣",
       "brand": "再睡5分鐘",
       "brand_short": "再睡5分鐘",
@@ -12898,7 +12898,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-69723109",
       "entity_type": "系列",
-      "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 20 天）",
+      "launch_stage": "📌 延續觀察期（上市 22 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "清心福全",
       "brand_short": "清心福全",
@@ -13067,258 +13067,9 @@ const verifiedProductsPayload = {
       "resolved_social_posts": []
     },
     {
-      "product_id": "PROD-EVT-BRAND-DEC8C80E",
-      "entity_type": "系列",
-      "launch_stage": "📌 延續觀察期（上市 29 天，仍在 30 天窗內）",
-      "region": "台灣",
-      "brand": "得正",
-      "brand_short": "得正",
-      "product_name": "得正 — 「奶茶系列」相關新品／活動報導",
-      "short_word": "得正・奶茶系列",
-      "item_types": [
-        "新品"
-      ],
-      "info_status": "⏳ 單杯原價待內文核對（已採集新聞證據）",
-      "is_pending_confirm": true,
-      "flavor_category": "濃厚奶茶／抹茶／可可",
-      "price_promo": "詳見關聯新聞報導（Google News RSS 僅含標題與摘要，單杯原價待核對門市菜單）",
-      "observation_weeks": [
-        "2026-W47"
-      ],
-      "primary_week": "2026-W47",
-      "latest_published_at": "2026-11-18 16:00:00",
-      "captured_at": "2026-12-17 23:39:13",
-      "focused_news_ids": [
-        "GNEWS-135"
-      ],
-      "roundup_news_ids": [],
-      "current_period_ptt_ids": [],
-      "recent_push_old_post_ids": [],
-      "historical_ref_ptt_ids": [
-        "PTT-DRINK-022"
-      ],
-      "current_official_social_ids": [],
-      "current_official_social_posts": [],
-      "annotated_ptt_evidence": [
-        {
-          "ptt_evidence_id": "PTT-DRINK-022",
-          "relevance_class": "HISTORICAL_REF",
-          "signal_subtype": "超過30天之同品牌歷史參考 (2026/07/17)"
-        }
-      ],
-      "annotated_yt_evidence": [],
-      "coverage_badges": [
-        "新聞RSS ✅",
-        "PTT ✅",
-        "YouTube ✅",
-        "IG/FB索引 ⚠️部分",
-        "Dcard/Threads 🚫未涵蓋"
-      ],
-      "media_summary": "當期共有 1 筆專文（涵蓋 1 家獨立媒體）＋ 0 筆跨品牌合集提及：得正 — 「奶茶系列」相關新品／活動報導。",
-      "consumer_summary": "當期 30 天內未檢出新討論；僅找到 1 篇超過 30 天之同品牌歷史文章（列為歷史參考，計 0 分）。",
-      "unknowns": [
-        "完整門市單杯定價與實際銷售杯數尚無公開量化數據。",
-        "Dcard、Threads 等尚未涵蓋之社群平台討論目前未知（缺漏不視為確認零討論）。"
-      ],
-      "metrics": {
-        "focused_news_count": 1,
-        "unique_focused_publisher_count": 1,
-        "roundup_news_count": 0,
-        "total_news_count": 1,
-        "unique_publisher_count": 1,
-        "unique_publishers": [
-          "食尚玩家"
-        ],
-        "current_period_ptt_count": 0,
-        "recent_push_old_post_count": 0,
-        "historical_ref_ptt_count": 1,
-        "total_ptt_count": 1,
-        "total_ptt_pushes": 11,
-        "youtube_video_count": 0,
-        "current_youtube_count": 0,
-        "social_index_count": 0,
-        "current_official_social_count": 0,
-        "media_score": 3.5,
-        "discussion_score": 0.0,
-        "video_score": 0.0,
-        "priority_score": 3.5,
-        "composite_score_status": "3.5 分（優先關注分｜試行版 v0.1）",
-        "raw_news_rank": 22
-      },
-      "score_breakdown": [
-        "[媒體] 當期單品/專題獨立媒體 1 家 × 3.5 = 3.5 分",
-        "[討論] PTT-DRINK-022 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/17)），依規不計入當期分 = 0.0 分",
-        "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 3.5 ＋ 討論 0.0 ＋ 影音 0.0 = 3.5 分"
-      ],
-      "sensitivity_scores": {
-        "Scheme_A_Baseline": {
-          "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 3.5,
-          "media_score": 3.5,
-          "discussion_score": 0.0,
-          "video_score": 0.0,
-          "rank": 23
-        },
-        "Scheme_B_Discussion_Up": {
-          "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 2.8,
-          "media_score": 2.8,
-          "discussion_score": 0.0,
-          "video_score": 0.0,
-          "rank": 23
-        },
-        "Scheme_C_Strict_Roundup": {
-          "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 3.5,
-          "media_score": 3.5,
-          "discussion_score": 0.0,
-          "video_score": 0.0,
-          "rank": 23
-        }
-      },
-      "resolved_focused_news": [
-        {
-          "evidence_id": "GNEWS-135",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "query_string": "(手搖飲 OR 手搖杯) (新品 OR 新上市 OR 聯名 OR 買一送一) when:30d",
-          "captured_at": "2026-12-17 23:39:13",
-          "published_at": "2026-11-18 16:00:00",
-          "published_at_raw": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "食尚玩家",
-          "source_media_home": "https://supertaste.tvbs.com.tw",
-          "rss_title": "咀嚼系奶茶又有新花樣！得正推栗子糰子新飲、Mr.WISH限時49元，冬季手搖開喝 - 食尚玩家",
-          "clean_title": "咀嚼系奶茶又有新花樣！得正推栗子糰子新飲、Mr.WISH限時49元，冬季手搖開喝",
-          "rss_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yLUtjMkZhY2VCR1J5VC1MNVJqR2QteDFMR1NjMFRHUERjZUJWRTdSSnpVRFk5RENfa0R3WERzRnB4SGFpMDlZVEVfdElUb0MwVHA0bQ?oc=5",
-          "rss_description_text": "咀嚼系奶茶又有新花樣！得正推栗子糰子新飲、Mr.WISH限時49元，冬季手搖開喝 食尚玩家",
-          "brand_detected": "得正",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "食尚玩家",
-          "title_clean": "咀嚼系奶茶又有新花樣！得正推栗子糰子新飲、Mr.WISH限時49元，冬季手搖開喝"
-        }
-      ],
-      "resolved_roundup_news": [],
-      "resolved_current_ptt": [],
-      "resolved_recent_push_ptt": [],
-      "resolved_historical_ptt": [
-        {
-          "url": "https://www.ptt.cc/bbs/Drink/M.1784276561.A.058.html",
-          "discovered_via": "PTT Drink 板上頁列表 (/bbs/Drink/index852.html)",
-          "raw_original": {
-            "title": "[心得] 得正蜜蘋苦瓜綠",
-            "list_title": "[心得] 得正蜜蘋苦瓜綠",
-            "author": "Theakk (晴)",
-            "board": "Drink",
-            "published_at": "Fri Jul 17 16:22:39 2026",
-            "captured_at": "2026-12-17T23:40:48+08:00",
-            "body_text": "終於喝到得正的蜜蘋苦瓜綠\n點微微糖去冰\n平常沒有特別愛吃苦瓜\n只會喝鳳梨苦瓜雞湯\n用炒得就沒辦法\n因為有蘋果泥中和苦味\n喝起來比較像是茶那種淡淡的苦(青草茶或苦茶那種感覺)\n整體來說不難喝但也不會想再喝\n優點是真的可以吃到蘋果的果肉",
-            "push_counts": {
-              "推": 7,
-              "噓": 0,
-              "→": 4
-            },
-            "total_push_entries": 11,
-            "pushes": [
-              {
-                "tag": "推",
-                "userid": "monar",
-                "content": "蘋果感覺比較像comebuy蘋果冰茶的醬 苦味感覺是茶的苦澀",
-                "ipdatetime": "07/17 18:16"
-              },
-              {
-                "tag": "→",
-                "userid": "fgh",
-                "content": "原來是蘋果醬喔?  那算了",
-                "ipdatetime": "07/18 01:54"
-              },
-              {
-                "tag": "推",
-                "userid": "IanLing",
-                "content": "個人不會再回購 不喜歡甜膩的蘋果醬 可以還我上次的陳皮",
-                "ipdatetime": "07/19 14:17"
-              },
-              {
-                "tag": "→",
-                "userid": "IanLing",
-                "content": "奶茶嗎",
-                "ipdatetime": "07/19 14:17"
-              },
-              {
-                "tag": "推",
-                "userid": "MBAR",
-                "content": "就很普通的一款飲料",
-                "ipdatetime": "07/20 08:38"
-              },
-              {
-                "tag": "推",
-                "userid": "starpipiuu",
-                "content": "上次喝過，不喜歡",
-                "ipdatetime": "07/20 16:18"
-              },
-              {
-                "tag": "→",
-                "userid": "Carolcc",
-                "content": "我覺得還可以欸 喜歡無糖",
-                "ipdatetime": "07/21 17:29"
-              },
-              {
-                "tag": "推",
-                "userid": "felixsiu0604",
-                "content": "嘗鮮一次 不會再回購",
-                "ipdatetime": "07/28 13:44"
-              },
-              {
-                "tag": "推",
-                "userid": "lien0972",
-                "content": "我覺得好苦",
-                "ipdatetime": "07/28 17:41"
-              },
-              {
-                "tag": "→",
-                "userid": "shairg",
-                "content": "居然有苦瓜的",
-                "ipdatetime": "08/16 00:34"
-              },
-              {
-                "tag": "推",
-                "userid": "pippen2002",
-                "content": "得正越來越黑了...",
-                "ipdatetime": "12/09 14:46"
-              }
-            ]
-          },
-          "programmatic_analysis": {
-            "post_category_tag": "心得",
-            "article_nature_note": "消費者實際試喝心得（含作者個人購買經驗與口味評價，以及推噓文板友回饋）",
-            "detected_brands_in_post": [
-              "得正"
-            ],
-            "detected_brands_in_pushes": [
-              "得正"
-            ],
-            "analysis_disclaimer": "此欄位為程式依關鍵字與標題分類自動判讀之輔助標籤，僅供檢索對照；實際語意請以左側「原文內容 (raw_original)」與原始 PTT 網址為準。"
-          },
-          "ptt_evidence_id": "PTT-DRINK-022",
-          "list_nrec_badge": "7",
-          "list_date_short": "7/17"
-        }
-      ],
-      "resolved_youtube_videos": [],
-      "resolved_social_posts": []
-    },
-    {
       "product_id": "PROD-EVT-BRAND-39AD666F",
       "entity_type": "系列",
-      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 0 天）",
+      "launch_stage": "🚀 首發觀察期（上市 ≤ 7 天，已觀察 2 天）",
       "region": "台灣",
       "brand": "一沐日",
       "brand_short": "一沐日",
@@ -13384,6 +13135,145 @@ const verifiedProductsPayload = {
         "video_score": 0.0,
         "priority_score": 3.5,
         "composite_score_status": "3.5 分（優先關注分｜試行版 v0.1）",
+        "raw_news_rank": 22
+      },
+      "score_breakdown": [
+        "[媒體] 當期單品/專題獨立媒體 1 家 × 3.5 = 3.5 分",
+        "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
+        "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+        "👉 合計【優先關注分｜試行版】= 媒體 3.5 ＋ 討論 0.0 ＋ 影音 0.0 = 3.5 分"
+      ],
+      "sensitivity_scores": {
+        "Scheme_A_Baseline": {
+          "label": "方案 A（基準試行版 40/40/20）",
+          "priority_score": 3.5,
+          "media_score": 3.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "rank": 23
+        },
+        "Scheme_B_Discussion_Up": {
+          "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+          "priority_score": 2.8,
+          "media_score": 2.8,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "rank": 23
+        },
+        "Scheme_C_Strict_Roundup": {
+          "label": "方案 C（合集新聞與跨界攻略權重減半）",
+          "priority_score": 3.5,
+          "media_score": 3.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "rank": 23
+        }
+      },
+      "resolved_focused_news": [
+        {
+          "evidence_id": "GNEWS-004",
+          "query_id": "Q2_TW_BRANDS",
+          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
+          "captured_at": "2026-12-17 23:39:13",
+          "published_at": "2026-12-17 07:30:00",
+          "published_at_raw": "Wed, 16 Dec 2026 23:30:00 GMT",
+          "source_platform": "Google News RSS",
+          "source_role": "media",
+          "source_media": "WalkerLand 窩客島",
+          "source_media_home": "https://www.walkerland.com.tw",
+          "rss_title": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食 - WalkerLand 窩客島",
+          "clean_title": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食",
+          "rss_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13Szd5LWxQSFhicEZtQnhqTlRqOS15TWVMS2tXc1gwR0ZJelJZa2ItNjhlNVNuVlZkTjdMRWZQS2hiSXFZcXlOMTU1aFJpVmFWUFlFTFhzNERwYzUtNEE?oc=5",
+          "rss_description_text": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食 WalkerLand 窩客島",
+          "brand_detected": "一沐日",
+          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
+          "parse_status": "品名未明",
+          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
+          "article_body_fetched": false,
+          "price_from_article": "未取得（RSS 不含內文價格）",
+          "social_engagement": "未取得（新聞來源無社群互動數）",
+          "sentiment_and_intent": "未取得（未爬取消費者留言）",
+          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
+          "publisher_name": "WalkerLand 窩客島",
+          "title_clean": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食"
+        }
+      ],
+      "resolved_roundup_news": [],
+      "resolved_current_ptt": [],
+      "resolved_recent_push_ptt": [],
+      "resolved_historical_ptt": [],
+      "resolved_youtube_videos": [],
+      "resolved_social_posts": []
+    },
+    {
+      "product_id": "PROD-EVT-BRAND-D2791767",
+      "entity_type": "活動",
+      "launch_stage": "📌 延續觀察期（上市 28 天，仍在 30 天窗內）",
+      "region": "台灣",
+      "brand": "大茗本位製茶堂",
+      "brand_short": "大茗",
+      "product_name": "大茗本位製茶堂 — 「聯名活動」相關新品／活動報導",
+      "short_word": "大茗・聯名活動",
+      "item_types": [
+        "促銷"
+      ],
+      "info_status": "✅ 活動／促銷資訊已取得",
+      "is_pending_confirm": false,
+      "flavor_category": "聯名／綜合手搖飲",
+      "price_promo": "詳見關聯新聞報導（Google News RSS 僅含標題與摘要，單杯原價待核對門市菜單）",
+      "observation_weeks": [
+        "2026-W47"
+      ],
+      "primary_week": "2026-W47",
+      "latest_published_at": "2026-11-21 16:00:00",
+      "captured_at": "2026-12-17 23:39:13",
+      "focused_news_ids": [
+        "GNEWS-125"
+      ],
+      "roundup_news_ids": [],
+      "current_period_ptt_ids": [],
+      "recent_push_old_post_ids": [],
+      "historical_ref_ptt_ids": [],
+      "current_official_social_ids": [],
+      "current_official_social_posts": [],
+      "annotated_ptt_evidence": [],
+      "annotated_yt_evidence": [],
+      "coverage_badges": [
+        "新聞RSS ✅",
+        "PTT ✅",
+        "YouTube ✅",
+        "IG/FB索引 ⚠️部分",
+        "Dcard/Threads 🚫未涵蓋"
+      ],
+      "media_summary": "當期共有 1 筆專文（涵蓋 1 家獨立媒體）＋ 0 筆跨品牌合集提及：大茗本位製茶堂 — 「聯名活動」相關新品／活動報導。",
+      "consumer_summary": "【當期 PTT 飲料板採集範圍內未找到】未檢出不倒扣分；Dcard、Threads 等平台目前未納入自動化採集。",
+      "unknowns": [
+        "完整門市單杯定價與實際銷售杯數尚無公開量化數據。",
+        "Dcard、Threads 等尚未涵蓋之社群平台討論目前未知（缺漏不視為確認零討論）。"
+      ],
+      "metrics": {
+        "focused_news_count": 1,
+        "unique_focused_publisher_count": 1,
+        "roundup_news_count": 0,
+        "total_news_count": 1,
+        "unique_publisher_count": 1,
+        "unique_publishers": [
+          "壹蘋新聞網"
+        ],
+        "current_period_ptt_count": 0,
+        "recent_push_old_post_count": 0,
+        "historical_ref_ptt_count": 0,
+        "total_ptt_count": 0,
+        "total_ptt_pushes": 0,
+        "youtube_video_count": 0,
+        "current_youtube_count": 0,
+        "social_index_count": 0,
+        "current_official_social_count": 0,
+        "media_score": 3.5,
+        "discussion_score": 0.0,
+        "video_score": 0.0,
+        "priority_score": 3.5,
+        "composite_score_status": "3.5 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 23
       },
       "score_breakdown": [
@@ -13420,21 +13310,21 @@ const verifiedProductsPayload = {
       },
       "resolved_focused_news": [
         {
-          "evidence_id": "GNEWS-004",
+          "evidence_id": "GNEWS-125",
           "query_id": "Q2_TW_BRANDS",
           "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
           "captured_at": "2026-12-17 23:39:13",
-          "published_at": "2026-12-17 07:30:00",
-          "published_at_raw": "Wed, 16 Dec 2026 23:30:00 GMT",
+          "published_at": "2026-11-21 16:00:00",
+          "published_at_raw": "Sat, 21 Nov 2026 08:00:00 GMT",
           "source_platform": "Google News RSS",
           "source_role": "media",
-          "source_media": "WalkerLand 窩客島",
-          "source_media_home": "https://www.walkerland.com.tw",
-          "rss_title": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食 - WalkerLand 窩客島",
-          "clean_title": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食",
-          "rss_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13Szd5LWxQSFhicEZtQnhqTlRqOS15TWVMS2tXc1gwR0ZJelJZa2ItNjhlNVNuVlZkTjdMRWZQS2hiSXFZcXlOMTU1aFJpVmFWUFlFTFhzNERwYzUtNEE?oc=5",
-          "rss_description_text": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食 WalkerLand 窩客島",
-          "brand_detected": "一沐日",
+          "source_media": "壹蘋新聞網",
+          "source_media_home": "https://news.nextapple.com",
+          "rss_title": "契爾氏護唇膏又有甜點新滋味 再聯名大茗喝可可還送護手霜 - 壹蘋新聞網",
+          "clean_title": "契爾氏護唇膏又有甜點新滋味 再聯名大茗喝可可還送護手霜",
+          "rss_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ1dERWxWazJwR2hXQUlvV1pkbEluVm5wRkJyRF9kc2FEcFMwMUF5YWdMaVBoU3IwdEZ0bEE4ME1pbTNEV3pMZWtHaHVpWUNhVDF2U0JPWGY1enhUMmxIVEFpQ1Z2MURUbDFhRDBXc25LYnNmUXFEaF9jM1F0SW1iajJjbG4?oc=5",
+          "rss_description_text": "契爾氏護唇膏又有甜點新滋味 再聯名大茗喝可可還送護手霜 壹蘋新聞網",
+          "brand_detected": "大茗",
           "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
           "parse_status": "品名未明",
           "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
@@ -13443,8 +13333,8 @@ const verifiedProductsPayload = {
           "social_engagement": "未取得（新聞來源無社群互動數）",
           "sentiment_and_intent": "未取得（未爬取消費者留言）",
           "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "WalkerLand 窩客島",
-          "title_clean": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到|美食"
+          "publisher_name": "壹蘋新聞網",
+          "title_clean": "契爾氏護唇膏又有甜點新滋味 再聯名大茗喝可可還送護手霜"
         }
       ],
       "resolved_roundup_news": [],
@@ -22258,6 +22148,73 @@ function renderHomepageKpis(filteredProducts) {
   }
 }
 
+function getBeverageSvgIcon(p) {
+  const txt = `${p.product_name || ""} ${p.flavor_category || ""} ${p.brand || ""}`;
+  if (p.entity_type === "活動" || /聯名|皮克敏|JOJO|ZO&FRIENDS|聖誕|耶誕/i.test(txt)) {
+    return `
+      <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0" title="聯名／活動檔期">
+        <svg viewBox="0 0 48 48" class="w-9 h-9 sm:w-10 sm:h-10" fill="none">
+          <path d="M15 16h18l-2 23a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3l-2-23z" fill="#FDE68A" stroke="#D97706" stroke-width="2.2"/>
+          <path d="M13 16h22" stroke="#B45309" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M27 7l-3 9" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M35 9l1.5 3.5L40 14l-3.5 1.5L35 19l-1.5-3.5L30 14l3.5-1.5L35 9z" fill="#F59E0B"/>
+          <circle cx="24" cy="27" r="4" fill="#F59E0B" opacity="0.85"/>
+        </svg>
+      </div>`;
+  }
+  if (/可可|巧克力|咖啡|美式|拿鐵|摩卡/i.test(txt)) {
+    return `
+      <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-orange-50 border border-orange-200 flex items-center justify-center shrink-0" title="咖啡／可可飲品">
+        <svg viewBox="0 0 48 48" class="w-9 h-9 sm:w-10 sm:h-10" fill="none">
+          <path d="M18 9c0-2 2-3 2-5M24 9c0-2 2-3 2-5M30 9c0-2 2-3 2-5" stroke="#9A3412" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+          <path d="M13 16h20v14a10 10 0 0 1-20 0V16z" fill="#7C2D12" stroke="#431407" stroke-width="2.2"/>
+          <path d="M33 19h4a4 4 0 0 1 0 8h-4" stroke="#431407" stroke-width="2.2" stroke-linecap="round"/>
+          <ellipse cx="23" cy="16" rx="10" ry="3" fill="#FDBA74" stroke="#7C2D12" stroke-width="1.8"/>
+          <path d="M11 40h24" stroke="#78350F" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>`;
+  }
+  if (/草莓|果茶|水果|柚|蘋果|紅蘋|葡萄|芒果|芭樂|釋迦|檸檬|柳橙/i.test(txt)) {
+    return `
+      <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-center shrink-0" title="季節鮮果茶">
+        <svg viewBox="0 0 48 48" class="w-9 h-9 sm:w-10 sm:h-10" fill="none">
+          <path d="M15 15h18l-2.2 24a3 3 0 0 1-3 2.8h-7.6a3 3 0 0 1-3-2.8L15 15z" fill="#FECDD3" stroke="#E11D48" stroke-width="2.2"/>
+          <path d="M16.5 24h15l-1.3 14.5a2 2 0 0 1-2 1.8h-8.4a2 2 0 0 1-2-1.8L16.5 24z" fill="#FB7185" opacity="0.75"/>
+          <path d="M27 6l-2.5 9" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="21" cy="30" r="3" fill="#E11D48"/>
+          <circle cx="27" cy="34" r="2.5" fill="#F59E0B"/>
+          <path d="M13 15h22" stroke="#BE123C" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </div>`;
+  }
+  if (/奶茶|奶蓋|芋泥|珍珠|波波|厚乳|鮮奶|太妃|布丁/i.test(txt)) {
+    return `
+      <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-amber-50/90 border border-amber-300 flex items-center justify-center shrink-0" title="珍珠奶茶／奶蓋系列">
+        <svg viewBox="0 0 48 48" class="w-9 h-9 sm:w-10 sm:h-10" fill="none">
+          <path d="M15 16h18l-2 23a3 3 0 0 1-3 2.8h-8a3 3 0 0 1-3-2.8L15 16z" fill="#FDE68A" stroke="#92400E" stroke-width="2.2"/>
+          <path d="M15.4 20h17.2l-.4 4.5c-2.5 1.5-5 0-8.2 1.2-3 1.2-5.8-.5-8.2.8L15.4 20z" fill="#FFFBEB"/>
+          <path d="M25 6l-1.5 10" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="20" cy="36" r="2.2" fill="#451A03"/>
+          <circle cx="25" cy="37" r="2.2" fill="#451A03"/>
+          <circle cx="28.5" cy="35" r="2" fill="#451A03"/>
+          <circle cx="22.5" cy="32.5" r="2" fill="#451A03"/>
+          <path d="M13 16h22" stroke="#78350F" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      </div>`;
+  }
+  return `
+    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center shrink-0" title="原葉純茶／抹茶系列">
+      <svg viewBox="0 0 48 48" class="w-9 h-9 sm:w-10 sm:h-10" fill="none">
+        <path d="M15 15h18l-2 24a3 3 0 0 1-3 2.8h-8a3 3 0 0 1-3-2.8L15 15z" fill="#A7F3D0" stroke="#047857" stroke-width="2.2"/>
+        <rect x="19" y="21" width="6" height="6" rx="1.2" transform="rotate(15 22 24)" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+        <rect x="24" y="28" width="5.5" height="5.5" rx="1.2" transform="rotate(-12 26 30)" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+        <path d="M27 6l-2 9" stroke="#065F46" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M33 12c3-2 6-1 6 2-2 2-5 1-6-2z" fill="#10B981"/>
+        <path d="M13 15h22" stroke="#065F46" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </div>`;
+}
+
 function renderProductCardList(filteredProducts) {
   const container = document.getElementById('product-card-list');
   if (!container) return;
@@ -22270,120 +22227,94 @@ function renderProductCardList(filteredProducts) {
     return;
   }
 
+  container.className = "space-y-2.5";
+
   container.innerHTML = filteredProducts.map((p, idx) => {
-    let entityBadgeClass = "bg-blue-100 text-blue-900 border-blue-400";
+    const rankNum = idx + 1;
+    let rankBadgeClass = "bg-slate-800 text-white";
+    if (rankNum === 1) rankBadgeClass = "bg-amber-500 text-slate-950 ring-2 ring-amber-200";
+    else if (rankNum === 2) rankBadgeClass = "bg-slate-400 text-slate-950";
+    else if (rankNum === 3) rankBadgeClass = "bg-orange-400 text-slate-950";
+
+    let entityBadgeClass = "bg-blue-50 text-blue-800 border-blue-200";
     let entityIcon = "📦 單品";
     if (p.entity_type === "系列") {
-      entityBadgeClass = "bg-indigo-100 text-indigo-900 border-indigo-400";
+      entityBadgeClass = "bg-indigo-50 text-indigo-800 border-indigo-200";
       entityIcon = "🗂️ 系列";
     } else if (p.entity_type === "活動") {
-      entityBadgeClass = "bg-amber-100 text-amber-900 border-amber-400";
+      entityBadgeClass = "bg-amber-50 text-amber-800 border-amber-200";
       entityIcon = "🎪 活動";
     }
-    const entityBadge = `<span class="px-2.5 py-0.5 text-xs sm:text-sm font-black rounded-full border ${entityBadgeClass}">${entityIcon}</span>`;
 
-    const typeBadges = (p.item_types || []).map(getCategoryBadgeHtml).join(' ');
-    const confirmBadge = p.is_pending_confirm
-      ? `<span class="px-2.5 py-0.5 text-xs font-extrabold rounded-full bg-amber-50 text-amber-900 border border-amber-400">${p.info_status}</span>`
-      : `<span class="px-2.5 py-0.5 text-xs font-extrabold rounded-full bg-emerald-50 text-emerald-900 border border-emerald-400">${p.info_status}</span>`;
-
-    const stageBadge = `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-slate-100 text-slate-700 border border-slate-300">${p.launch_stage || "🚀 首發觀察期"}</span>`;
-
-    const pttBadgeText = p.metrics.current_period_ptt_count > 0
-      ? `當期新發文 ${p.metrics.current_period_ptt_count} 篇`
-      : (p.metrics.recent_push_old_post_count > 0
-          ? `當期新發文 0 篇｜舊文當期新增推文 ${p.metrics.recent_push_old_post_count} 篇（共 ${p.metrics.total_ptt_pushes} 則推文）`
-          : (p.metrics.historical_ref_ptt_count > 0
-              ? `當期新發文 0 篇｜歷史同品項/同牌參考 ${p.metrics.historical_ref_ptt_count} 篇（共 ${p.metrics.total_ptt_pushes} 則推文）`
-              : `本次 PTT 採集範圍內未找到`));
-
-    const coverageHtml = (p.coverage_badges || []).map(b => {
-      let bClass = "bg-white text-slate-700 border-slate-300";
-      if (b.includes("✅")) bClass = "bg-emerald-50 text-emerald-900 border-emerald-300 font-black";
-      else if (b.includes("⚠️")) bClass = "bg-amber-50 text-amber-900 border-amber-300 font-bold";
-      else if (b.includes("🚫")) bClass = "bg-slate-100 text-slate-500 border-slate-300";
-      return `<span class="px-2 py-0.5 rounded border ${bClass}">${b}</span>`;
+    const typeBadges = (p.item_types || []).slice(0, 2).map(cat => {
+      if (cat === "新品") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-emerald-100 text-emerald-900">新品</span>`;
+      if (cat === "舊品回歸") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-purple-100 text-purple-900">回歸</span>`;
+      if (cat === "促銷") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-amber-100 text-amber-900">促銷</span>`;
+      return `<span class="px-2 py-0.5 text-xs font-bold rounded bg-slate-100 text-slate-700">${cat}</span>`;
     }).join(' ');
 
+    const pttShort = p.metrics.current_period_ptt_count > 0
+      ? `<span class="text-indigo-700 font-black">${p.metrics.current_period_ptt_count} 篇</span>`
+      : (p.metrics.historical_ref_ptt_count > 0
+          ? `<span class="text-slate-500">歷史 ${p.metrics.historical_ref_ptt_count}</span>`
+          : `<span class="text-slate-400">0</span>`);
+
+    const coverageText = (p.coverage_badges || []).join(' ｜ ');
+
     return `
-      <div class="bg-white/95 backdrop-blur-sm rounded-2xl border-2 border-slate-200 hover:border-emerald-400 shadow-sm transition p-6">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <!-- 左欄 (6 cols)：對象規格、評分條、涵蓋範圍與客觀數據 -->
-          <div class="lg:col-span-6 flex flex-col justify-between space-y-4 border-b lg:border-b-0 lg:border-r border-slate-200 pb-4 lg:pb-0 lg:pr-6">
-            <div class="space-y-3">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="px-2.5 py-0.5 bg-slate-900 text-white font-mono font-extrabold text-xs rounded">#${idx + 1}</span>
-                <span class="px-2.5 py-0.5 bg-emerald-50 text-emerald-900 border border-emerald-300 font-extrabold text-xs rounded">${p.region}</span>
-                <span class="text-lg font-black text-emerald-800">${p.brand}</span>
-                ${entityBadge}
+      <div onclick="openProductDetailModal('${p.product_id}')"
+        class="bg-white/95 backdrop-blur-sm rounded-xl border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/30 shadow-sm transition px-4 py-3 cursor-pointer">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0 flex-1">
+            <span class="w-8 h-8 rounded-lg ${rankBadgeClass} font-mono font-black text-sm flex items-center justify-center shrink-0">#${rankNum}</span>
+            ${getBeverageSvgIcon(p)}
+            <div class="min-w-0 flex-1 space-y-1">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-sm sm:text-base font-black text-emerald-800">${p.brand}</span>
+                <span class="px-2 py-0.5 text-xs font-extrabold rounded border ${entityBadgeClass}">${entityIcon}</span>
                 ${typeBadges}
+                <span class="hidden sm:inline text-xs font-mono text-slate-400">${(p.latest_published_at || "").slice(0, 10)}</span>
               </div>
-
-              <div class="flex flex-wrap items-center gap-2">
-                <h3 class="text-xl font-black text-slate-900 leading-snug">${p.product_name}</h3>
-                ${stageBadge}
-              </div>
-
-              <div>${confirmBadge}</div>
-
-              <!-- 優先關注分與涵蓋標籤儀表板 -->
-              <div class="bg-gradient-to-r from-emerald-50 via-teal-50 to-indigo-50 p-3 rounded-xl border border-emerald-300 space-y-2">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-baseline gap-2">
-                    <span class="text-xs font-black text-slate-700">優先關注分 (試行)：</span>
-                    <span class="text-3xl font-black text-emerald-800">${(p.metrics.priority_score || 0).toFixed(1)}</span>
-                    <span class="text-xs text-slate-500 font-bold">/ 100</span>
-                    <span class="text-slate-300">|</span>
-                    <span class="text-xs font-extrabold text-emerald-900 px-2 py-0.5 rounded bg-white border border-emerald-300">📰 媒體 ${(p.metrics.media_score || 0).toFixed(1)}/40</span>
-                    <span class="text-xs font-extrabold text-indigo-900 px-2 py-0.5 rounded bg-white border border-indigo-300">💬 討論 ${(p.metrics.discussion_score || 0).toFixed(1)}/40</span>
-                    <span class="text-xs font-extrabold text-rose-900 px-2 py-0.5 rounded bg-white border border-rose-300">🎬 影音 ${(p.metrics.video_score || 0).toFixed(1)}/20</span>
-                  </div>
-                </div>
-                <div class="flex flex-wrap items-center justify-between gap-1.5 pt-1 border-t border-emerald-200/60">
-                  <div class="flex flex-wrap items-center gap-1.5 text-xs font-bold">
-                    ${coverageHtml}
-                  </div>
-                  <span class="text-xs text-slate-500 font-medium">💡 依現有證據之研究優先序；缺漏不視為確認零討論</span>
-                </div>
-              </div>
-
-              <div class="space-y-1.5 pt-1 text-base text-slate-700">
-                <div>💰 <strong class="text-slate-900">定價與優惠：</strong>${p.price_promo}</div>
-                <div>🍵 <strong class="text-slate-900">風味與品類：</strong>${p.flavor_category} ｜ <strong class="text-slate-900">歸屬期間：</strong><span class="font-mono font-bold text-emerald-800">${(p.observation_weeks || []).join(', ')}</span></div>
-                <div>📰 <strong class="text-slate-900">新聞曝光證據：</strong>共 <strong class="text-emerald-700 text-lg">${p.metrics.total_news_count}</strong> 筆（專文 <strong>${p.metrics.focused_news_count}</strong> 筆 ＋ 合集提及 <strong>${p.metrics.roundup_news_count}</strong> 筆，涵蓋 ${p.metrics.unique_publisher_count} 家媒體）➔ 媒體分 <strong class="text-emerald-800">${(p.metrics.media_score || 0).toFixed(1)}/40</strong></div>
-                <div>💬 <strong class="text-slate-900">PTT 飲料板討論：</strong><span class="font-bold text-indigo-800">${pttBadgeText}</span> ➔ 討論分 <strong class="text-indigo-800">${(p.metrics.discussion_score || 0).toFixed(1)}/40</strong></div>
-                <div>🎬 <strong class="text-slate-900">影音／社群索引：</strong>YouTube 當期 <strong>${p.metrics.current_youtube_count || 0}</strong> 部（全期 ${p.metrics.youtube_video_count || 0} 部）｜ IG/FB 索引 <strong>${p.metrics.social_index_count || 0}</strong> 筆 ➔ 影音分 <strong class="text-rose-800">${(p.metrics.video_score || 0).toFixed(1)}/20</strong></div>
-              </div>
-            </div>
-
-            <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-600">
-              <span>📅 最新證據發布日：<strong class="font-mono text-slate-900">${p.latest_published_at}</strong></span>
-              <span>🕒 採集時間：<strong class="font-mono text-slate-900">${p.captured_at}</strong></span>
-              <span class="px-2.5 py-1 bg-slate-100 text-slate-700 rounded border border-slate-300 font-bold">${p.metrics.composite_score_status}</span>
+              <h3 class="text-base sm:text-lg font-black text-slate-900 truncate" title="${p.product_name}">${p.product_name}</h3>
             </div>
           </div>
 
-          <!-- 右欄 (6 cols)：媒體報導重點 vs 消費者實際反應 + 查看證據按鈕 -->
-          <div class="lg:col-span-6 flex flex-col justify-between bg-emerald-50/50 rounded-xl border border-emerald-200 p-4 space-y-4">
-            <div class="space-y-3">
-              <div class="bg-white/90 p-3.5 rounded-lg border border-emerald-200">
-                <div class="text-sm font-black text-emerald-900 mb-1">📢 媒體報導了什麼（宣傳與曝光摘要）</div>
-                <p class="text-sm sm:text-base text-slate-800 leading-relaxed">${p.media_summary}</p>
-              </div>
+          <div class="flex flex-wrap sm:flex-nowrap items-center justify-between lg:justify-end gap-3 sm:gap-4 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100 shrink-0">
+            <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-slate-700 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200">
+              <span title="新聞曝光總筆數">📰 <strong class="text-emerald-800">${p.metrics.total_news_count}</strong></span>
+              <span class="text-slate-300">|</span>
+              <span title="PTT 飲料板討論">💬 ${pttShort}</span>
+              <span class="text-slate-300">|</span>
+              <span title="YouTube 當期開箱/報導">🎬 <strong class="text-rose-700">${p.metrics.current_youtube_count || 0}</strong></span>
+              <span class="text-slate-300">|</span>
+              <span title="IG/FB 公開索引">📸 <strong class="text-sky-700">${p.metrics.social_index_count || 0}</strong></span>
 
-              <div class="bg-white/90 p-3.5 rounded-lg border border-indigo-200">
-                <div class="text-sm font-black text-indigo-900 mb-1">💬 消費者實際說了什麼（PTT 飲料板核對）</div>
-                <p class="text-sm sm:text-base text-slate-800 leading-relaxed">${p.consumer_summary}</p>
-              </div>
+              <span class="info-tooltip-wrap ml-1" onclick="event.stopPropagation()">
+                <span class="w-5 h-5 rounded-full bg-slate-200 hover:bg-emerald-600 hover:text-white text-slate-700 text-xs font-black flex items-center justify-center cursor-help transition">?</span>
+                <div class="info-tooltip-box">
+                  <div class="font-black text-emerald-300 mb-1">📌 備註與資料涵蓋範圍</div>
+                  <div class="text-slate-200 mb-1.5">${coverageText}</div>
+                  <div class="text-amber-300 mb-1">${p.launch_stage || ""}</div>
+                  <div class="text-slate-300 border-t border-slate-700 pt-1">💡 ${p.info_status}（未取得不視為零討論）</div>
+                </div>
+              </span>
             </div>
 
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
-              <span class="text-xs font-bold text-amber-900 bg-amber-100/80 px-2.5 py-1 rounded border border-amber-300">
-                ❓ 待查證／未知項目：${(p.unknowns || []).length} 項
-              </span>
-              <button onclick="openProductDetailModal('${p.product_id}')"
-                class="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-sm sm:text-base rounded-lg shadow-sm transition flex items-center gap-1.5">
-                <span>🔍 查看關聯證據明細 ＆ 評分試算（優先關注分 ${(p.metrics.priority_score || 0).toFixed(1)} 分）</span>
+            <div class="flex items-center gap-3">
+              <div class="hidden xl:flex items-center gap-1.5 text-xs font-extrabold">
+                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-900 border border-emerald-200">媒 ${(p.metrics.media_score || 0).toFixed(1)}</span>
+                <span class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-900 border border-indigo-200">討 ${(p.metrics.discussion_score || 0).toFixed(1)}</span>
+                <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-900 border border-rose-200">影 ${(p.metrics.video_score || 0).toFixed(1)}</span>
+              </div>
+
+              <div class="flex items-baseline gap-1 min-w-[76px] justify-end">
+                <span class="text-2xl sm:text-3xl font-black text-emerald-700">${(p.metrics.priority_score || 0).toFixed(1)}</span>
+                <span class="text-xs text-slate-400 font-bold">分</span>
+              </div>
+
+              <button onclick="event.stopPropagation(); openProductDetailModal('${p.product_id}')"
+                class="px-3 py-1.5 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs sm:text-sm rounded-lg shadow-sm transition whitespace-nowrap">
+                查看明細 ▸
               </button>
             </div>
           </div>

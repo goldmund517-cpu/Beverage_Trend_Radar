@@ -22,3 +22,29 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #64748b;
 }
+
+/* 滑鼠懸停備註提示框 (桌面版快速檢視查證細節，不佔主版面空間) */
+.info-tooltip-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.info-tooltip-box {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+  width: 300px;
+  z-index: 45;
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+  pointer-events: none;
+}
+.info-tooltip-wrap:hover .info-tooltip-box {
+  display: block;
+}
