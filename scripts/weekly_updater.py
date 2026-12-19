@@ -496,6 +496,36 @@ function getBeverageSvgIcon(p) {
     </div>`;
 }
 
+function getHeatTierInfo(score) {
+  const s = Number(score || 0);
+  if (s >= 80) {
+    return {
+      boxClass: "bg-rose-600 text-white border-rose-700",
+      rowBorder: "border-rose-200 hover:border-rose-500",
+      label: "🔥 爆紅"
+    };
+  }
+  if (s >= 60) {
+    return {
+      boxClass: "bg-amber-500 text-slate-950 border-amber-600",
+      rowBorder: "border-amber-200 hover:border-amber-500",
+      label: "🟠 熱門"
+    };
+  }
+  if (s >= 40) {
+    return {
+      boxClass: "bg-emerald-600 text-white border-emerald-700",
+      rowBorder: "border-emerald-200 hover:border-emerald-500",
+      label: "🟢 升溫"
+    };
+  }
+  return {
+    boxClass: "bg-sky-600 text-white border-sky-700",
+    rowBorder: "border-slate-200 hover:border-sky-500",
+    label: "🔵 觀察"
+  };
+}
+
 function renderProductCardList(filteredProducts) {
   const container = document.getElementById('product-card-list');
   if (!container) return;
@@ -508,60 +538,71 @@ function renderProductCardList(filteredProducts) {
     return;
   }
 
-  container.className = "space-y-2.5";
+  container.className = "space-y-3";
 
   container.innerHTML = filteredProducts.map((p, idx) => {
     const rankNum = idx + 1;
     let rankBadgeClass = "bg-slate-800 text-white";
-    if (rankNum === 1) rankBadgeClass = "bg-amber-500 text-slate-950 ring-2 ring-amber-200";
-    else if (rankNum === 2) rankBadgeClass = "bg-slate-400 text-slate-950";
-    else if (rankNum === 3) rankBadgeClass = "bg-orange-400 text-slate-950";
+    if (rankNum === 1) rankBadgeClass = "bg-amber-400 text-slate-950 ring-2 ring-amber-200";
+    else if (rankNum === 2) rankBadgeClass = "bg-slate-300 text-slate-950";
+    else if (rankNum === 3) rankBadgeClass = "bg-orange-300 text-slate-950";
 
-    let entityBadgeClass = "bg-blue-50 text-blue-800 border-blue-200";
+    const scoreVal = (p.metrics.priority_score || 0).toFixed(1);
+    const tier = getHeatTierInfo(p.metrics.priority_score);
+
+    let entityBadgeClass = "bg-blue-50 text-blue-900 border-blue-300";
     let entityIcon = "📦 單品";
     if (p.entity_type === "系列") {
-      entityBadgeClass = "bg-indigo-50 text-indigo-800 border-indigo-200";
+      entityBadgeClass = "bg-indigo-50 text-indigo-900 border-indigo-300";
       entityIcon = "🗂️ 系列";
     } else if (p.entity_type === "活動") {
-      entityBadgeClass = "bg-amber-50 text-amber-800 border-amber-200";
+      entityBadgeClass = "bg-amber-50 text-amber-900 border-amber-300";
       entityIcon = "🎪 活動";
     }
 
     const typeBadges = (p.item_types || []).slice(0, 2).map(cat => {
-      if (cat === "新品") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-emerald-100 text-emerald-900">新品</span>`;
-      if (cat === "舊品回歸") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-purple-100 text-purple-900">回歸</span>`;
-      if (cat === "促銷") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-amber-100 text-amber-900">促銷</span>`;
-      return `<span class="px-2 py-0.5 text-xs font-bold rounded bg-slate-100 text-slate-700">${cat}</span>`;
+      if (cat === "新品") return `<span class="px-2.5 py-0.5 text-base font-extrabold rounded bg-emerald-100 text-emerald-900">新品</span>`;
+      if (cat === "舊品回歸") return `<span class="px-2.5 py-0.5 text-base font-extrabold rounded bg-purple-100 text-purple-900">回歸</span>`;
+      if (cat === "促銷") return `<span class="px-2.5 py-0.5 text-base font-extrabold rounded bg-amber-100 text-amber-900">促銷</span>`;
+      return `<span class="px-2.5 py-0.5 text-base font-bold rounded bg-slate-100 text-slate-800">${cat}</span>`;
     }).join(' ');
 
     const pttShort = p.metrics.current_period_ptt_count > 0
-      ? `<span class="text-indigo-700 font-black">${p.metrics.current_period_ptt_count} 篇</span>`
+      ? `<span class="text-indigo-800 font-black">${p.metrics.current_period_ptt_count} 篇</span>`
       : (p.metrics.historical_ref_ptt_count > 0
-          ? `<span class="text-slate-500">歷史 ${p.metrics.historical_ref_ptt_count}</span>`
-          : `<span class="text-slate-400">0</span>`);
+          ? `<span class="text-slate-600">歷史 ${p.metrics.historical_ref_ptt_count}</span>`
+          : `<span class="text-slate-500">0</span>`);
 
     const coverageText = (p.coverage_badges || []).join(' ｜ ');
 
     return `
       <div onclick="openProductDetailModal('${p.product_id}')"
-        class="bg-white/95 backdrop-blur-sm rounded-xl border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/30 shadow-sm transition px-4 py-3 cursor-pointer">
-        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
-          <div class="flex items-center gap-3 min-w-0 flex-1">
-            <span class="w-8 h-8 rounded-lg ${rankBadgeClass} font-mono font-black text-sm flex items-center justify-center shrink-0">#${rankNum}</span>
+        class="bg-white/95 backdrop-blur-sm rounded-xl border-2 ${tier.rowBorder} hover:bg-emerald-50/30 shadow-sm transition px-4 py-3.5 cursor-pointer">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+          <!-- 左側：名次 + 大字分數區間色塊（分數在左）+ 飲品專屬插畫 + 品牌與品名 -->
+          <div class="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
+            <span class="w-9 h-9 rounded-lg ${rankBadgeClass} font-mono font-black text-base flex items-center justify-center shrink-0">#${rankNum}</span>
+
+            <div class="px-3 py-1.5 rounded-xl border ${tier.boxClass} flex flex-col items-center justify-center shrink-0 min-w-[88px] shadow-sm">
+              <div class="text-2xl font-black leading-none">${scoreVal}</div>
+              <div class="text-base font-extrabold leading-tight mt-1">${tier.label}</div>
+            </div>
+
             ${getBeverageSvgIcon(p)}
+
             <div class="min-w-0 flex-1 space-y-1">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="text-sm sm:text-base font-black text-emerald-800">${p.brand}</span>
-                <span class="px-2 py-0.5 text-xs font-extrabold rounded border ${entityBadgeClass}">${entityIcon}</span>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-base sm:text-lg font-black text-emerald-900">${p.brand}</span>
+                <span class="px-2.5 py-0.5 text-base font-extrabold rounded border ${entityBadgeClass}">${entityIcon}</span>
                 ${typeBadges}
-                <span class="hidden sm:inline text-xs font-mono text-slate-400">${(p.latest_published_at || "").slice(0, 10)}</span>
               </div>
-              <h3 class="text-base sm:text-lg font-black text-slate-900 truncate" title="${p.product_name}">${p.product_name}</h3>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 truncate" title="${p.product_name}">${p.product_name}</h3>
             </div>
           </div>
 
-          <div class="flex flex-wrap sm:flex-nowrap items-center justify-between lg:justify-end gap-3 sm:gap-4 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100 shrink-0">
-            <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-slate-700 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200">
+          <!-- 右側：精簡管道筆數 + 子分數 + 備註懸停提示 + 查看明細 -->
+          <div class="flex flex-wrap sm:flex-nowrap items-center justify-between lg:justify-end gap-3 pt-2.5 lg:pt-0 border-t lg:border-t-0 border-slate-100 shrink-0">
+            <div class="flex items-center gap-3 text-base font-bold text-slate-700 bg-slate-50 px-3.5 py-2 rounded-lg border border-slate-200">
               <span title="新聞曝光總筆數">📰 <strong class="text-emerald-800">${p.metrics.total_news_count}</strong></span>
               <span class="text-slate-300">|</span>
               <span title="PTT 飲料板討論">💬 ${pttShort}</span>
@@ -571,33 +612,26 @@ function renderProductCardList(filteredProducts) {
               <span title="IG/FB 公開索引">📸 <strong class="text-sky-700">${p.metrics.social_index_count || 0}</strong></span>
 
               <span class="info-tooltip-wrap ml-1" onclick="event.stopPropagation()">
-                <span class="w-5 h-5 rounded-full bg-slate-200 hover:bg-emerald-600 hover:text-white text-slate-700 text-xs font-black flex items-center justify-center cursor-help transition">?</span>
+                <span class="w-6 h-6 rounded-full bg-slate-200 hover:bg-emerald-700 hover:text-white text-slate-800 text-base font-black flex items-center justify-center cursor-help transition">?</span>
                 <div class="info-tooltip-box">
                   <div class="font-black text-emerald-300 mb-1">📌 備註與資料涵蓋範圍</div>
-                  <div class="text-slate-200 mb-1.5">${coverageText}</div>
-                  <div class="text-amber-300 mb-1">${p.launch_stage || ""}</div>
-                  <div class="text-slate-300 border-t border-slate-700 pt-1">💡 ${p.info_status}（未取得不視為零討論）</div>
+                  <div class="text-slate-100 mb-1.5">${coverageText}</div>
+                  <div class="text-amber-300 mb-1">📅 最新發布：${(p.latest_published_at || "").slice(0, 10)} ｜ ${p.launch_stage || ""}</div>
+                  <div class="text-slate-200 border-t border-slate-700 pt-1">💡 ${p.info_status}（未取得不視為零討論）</div>
                 </div>
               </span>
             </div>
 
-            <div class="flex items-center gap-3">
-              <div class="hidden xl:flex items-center gap-1.5 text-xs font-extrabold">
-                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-900 border border-emerald-200">媒 ${(p.metrics.media_score || 0).toFixed(1)}</span>
-                <span class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-900 border border-indigo-200">討 ${(p.metrics.discussion_score || 0).toFixed(1)}</span>
-                <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-900 border border-rose-200">影 ${(p.metrics.video_score || 0).toFixed(1)}</span>
-              </div>
-
-              <div class="flex items-baseline gap-1 min-w-[76px] justify-end">
-                <span class="text-2xl sm:text-3xl font-black text-emerald-700">${(p.metrics.priority_score || 0).toFixed(1)}</span>
-                <span class="text-xs text-slate-400 font-bold">分</span>
-              </div>
-
-              <button onclick="event.stopPropagation(); openProductDetailModal('${p.product_id}')"
-                class="px-3 py-1.5 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs sm:text-sm rounded-lg shadow-sm transition whitespace-nowrap">
-                查看明細 ▸
-              </button>
+            <div class="hidden xl:flex items-center gap-1.5 text-base font-extrabold">
+              <span class="px-2.5 py-1 rounded bg-emerald-50 text-emerald-900 border border-emerald-200">媒 ${(p.metrics.media_score || 0).toFixed(0)}</span>
+              <span class="px-2.5 py-1 rounded bg-indigo-50 text-indigo-900 border border-indigo-200">討 ${(p.metrics.discussion_score || 0).toFixed(0)}</span>
+              <span class="px-2.5 py-1 rounded bg-rose-50 text-rose-900 border border-rose-200">影 ${(p.metrics.video_score || 0).toFixed(0)}</span>
             </div>
+
+            <button onclick="event.stopPropagation(); openProductDetailModal('${p.product_id}')"
+              class="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-base rounded-lg shadow-sm transition whitespace-nowrap">
+              查看明細 ▸
+            </button>
           </div>
         </div>
       </div>
@@ -757,21 +791,21 @@ function openProductDetailModal(productId) {
       </div>
 
       <!-- 敏感度分析對照表 -->
-      <div class="bg-white/90 p-3.5 rounded-xl border border-slate-200 space-y-2">
-        <div class="flex justify-between items-center">
-          <div class="text-xs font-black text-slate-800">⚖️ 權重敏感度驗證（測試不同權重方案下之名次穩定性）：</div>
-          <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">本次測試組合下排名穩定</span>
+      <div class="bg-white/90 p-4 rounded-xl border border-slate-200 space-y-2.5 text-base">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div class="text-base font-black text-slate-800">⚖️ 權重敏感度驗證（測試不同權重方案下之名次穩定性）：</div>
+          <span class="text-base font-bold text-emerald-700 bg-emerald-50 px-3 py-0.5 rounded border border-emerald-200">本次測試組合下排名穩定</span>
         </div>
         <div class="overflow-x-auto">
-          <table class="min-w-full text-xs text-left border border-slate-200 rounded">
+          <table class="min-w-full text-base text-left border border-slate-200 rounded">
             <thead class="bg-slate-100 font-extrabold text-slate-700">
               <tr>
-                <th class="p-2 border-r border-b">測試方案與權重結構</th>
-                <th class="p-2 border-r border-b">媒體曝光得分 (/40)</th>
-                <th class="p-2 border-r border-b">消費者討論得分 (/40)</th>
-                <th class="p-2 border-r border-b">影音曝光得分 (/20)</th>
-                <th class="p-2 border-r border-b">優先關注總分</th>
-                <th class="p-2 border-b">測試排序名次表現</th>
+                <th class="p-2.5 border-r border-b">測試方案與權重結構</th>
+                <th class="p-2.5 border-r border-b">媒體得分 (/40)</th>
+                <th class="p-2.5 border-r border-b">討論得分 (/40)</th>
+                <th class="p-2.5 border-r border-b">影音得分 (/20)</th>
+                <th class="p-2.5 border-r border-b">綜合熱度總分</th>
+                <th class="p-2.5 border-b">排名表現</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-100">
@@ -779,8 +813,8 @@ function openProductDetailModal(productId) {
             </tbody>
           </table>
         </div>
-        <p class="text-xs text-slate-500 pt-1">
-          📌 <strong>計分與客觀原則：</strong>所有分數皆由同一套程式產出，不手填分數；分開商品、系列與聯名活動（活動攻略不直接轉為飲品口味評價；合集觀看均分折算；非當期舊文列歷史參考不計當期分）。未取得社群資料不視為零討論。
+        <p class="text-base text-slate-600 pt-1">
+          📌 <strong>計分與客觀原則：</strong>所有分數皆由同一套程式產出，不手填分數；未取得社群資料不視為零討論。
         </p>
       </div>
     </div>

@@ -7,7 +7,7 @@
 // ============================================================================
 
 const verifiedProductsPayload = {
-  "generated_at": "2026-12-19T09:54:21+08:00",
+  "generated_at": "2026-12-19T09:59:40+08:00",
   "model_metadata": {
     "model_version": "v0.1-trial",
     "rolling_window_days": 30,
@@ -89,7 +89,7 @@ const verifiedProductsPayload = {
   "crawl_batches": [
     {
       "batch_id": "BATCH-20261219-SCORE",
-      "executed_at": "2026-12-19 09:54:21",
+      "executed_at": "2026-12-19 09:59:40",
       "source_pipeline": "動態滾動 30 天計分引擎 (v0.1-trial)",
       "query_scope": "滾動觀察窗 2026-11-19 ~ 2026-12-19 + 敏感度測試",
       "records_collected": "自動歸納 24 項單品／系列／活動並產出分數與快照",
@@ -113,7 +113,7 @@ const verifiedProductsPayload = {
     },
     {
       "batch_id": "BATCH-20261219-GNEWS",
-      "executed_at": "2026-12-19 09:54:21",
+      "executed_at": "2026-12-19 09:59:40",
       "source_pipeline": "Google News RSS 台灣手搖飲新品與品牌檢索 (when:30d)",
       "query_scope": "Q1 (手搖飲新品/聯名/買一送一 30d) + Q2 (連鎖品牌新品 30d)",
       "records_collected": "依連結去重保存 136 筆新聞紀錄",
@@ -402,8 +402,8 @@ const verifiedProductsPayload = {
         "media_score": 40.0,
         "discussion_score": 0.0,
         "video_score": 18.0,
-        "priority_score": 58.0,
-        "composite_score_status": "58.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 86.6,
+        "composite_score_status": "86.6 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 1
       },
       "score_breakdown": [
@@ -416,12 +416,12 @@ const verifiedProductsPayload = {
         "[影音] YT-003 當期單品 Shorts（觀看次數：1,309次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-004 當期單品 Shorts（觀看次數：1,701次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-005 當期單品 Shorts（觀看次數：331次）：基礎 +3.0 ＋ 觀看折算 +0.0 = +3.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 40.0 ＋ 討論 0.0 ＋ 影音 18.0 = 58.0 分"
+        "👉 原始三維度加總 = 媒體 40.0 ＋ 討論 0.0 ＋ 影音 18.0 = 58.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 86.6 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 58.0,
+          "priority_score": 86.6,
           "media_score": 40.0,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -429,7 +429,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 52.4,
+          "priority_score": 81.8,
           "media_score": 34.4,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -437,7 +437,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 55.0,
+          "priority_score": 84.1,
           "media_score": 37.0,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -1796,8 +1796,8 @@ const verifiedProductsPayload = {
         "media_score": 36.5,
         "discussion_score": 0.0,
         "video_score": 20.0,
-        "priority_score": 56.5,
-        "composite_score_status": "56.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 85.3,
+        "composite_score_status": "85.3 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 2
       },
       "score_breakdown": [
@@ -1811,12 +1811,12 @@ const verifiedProductsPayload = {
         "[影音] YT-004 當期聯名攻略實拍（觀看次數：1,701次，僅支持活動關注）：基礎 +3.5 ＋ 觀看折算 +2.0 = +5.5 分",
         "[影音] YT-005 當期聯名攻略實拍（觀看次數：331次，僅支持活動關注）：基礎 +3.5 ＋ 觀看折算 +0.0 = +3.5 分",
         "[影音] 影音累計 23.5 分（達影音封頂上限 20.0 分）",
-        "👉 合計【優先關注分｜試行版】= 媒體 36.5 ＋ 討論 0.0 ＋ 影音 20.0 = 56.5 分"
+        "👉 原始三維度加總 = 媒體 36.5 ＋ 討論 0.0 ＋ 影音 20.0 = 56.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 85.3 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 56.5,
+          "priority_score": 85.3,
           "media_score": 36.5,
           "discussion_score": 0.0,
           "video_score": 20.0,
@@ -1824,7 +1824,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 51.6,
+          "priority_score": 81.1,
           "media_score": 31.6,
           "discussion_score": 0.0,
           "video_score": 20.0,
@@ -1832,7 +1832,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 49.5,
+          "priority_score": 79.3,
           "media_score": 33.5,
           "discussion_score": 0.0,
           "video_score": 16.0,
@@ -3055,8 +3055,8 @@ const verifiedProductsPayload = {
         "media_score": 33.0,
         "discussion_score": 0.0,
         "video_score": 18.0,
-        "priority_score": 51.0,
-        "composite_score_status": "51.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 80.6,
+        "composite_score_status": "80.6 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 3
       },
       "score_breakdown": [
@@ -3069,12 +3069,12 @@ const verifiedProductsPayload = {
         "[影音] YT-003 當期單品 Shorts（觀看次數：1,309次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-004 當期單品 Shorts（觀看次數：1,701次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-005 當期單品 Shorts（觀看次數：331次）：基礎 +3.0 ＋ 觀看折算 +0.0 = +3.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 33.0 ＋ 討論 0.0 ＋ 影音 18.0 = 51.0 分"
+        "👉 原始三維度加總 = 媒體 33.0 ＋ 討論 0.0 ＋ 影音 18.0 = 51.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 80.6 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 51.0,
+          "priority_score": 80.6,
           "media_score": 33.0,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -3082,7 +3082,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 46.8,
+          "priority_score": 76.8,
           "media_score": 28.8,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -3090,7 +3090,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 48.0,
+          "priority_score": 77.9,
           "media_score": 30.0,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -4350,8 +4350,8 @@ const verifiedProductsPayload = {
         "media_score": 36.0,
         "discussion_score": 0.0,
         "video_score": 10.0,
-        "priority_score": 46.0,
-        "composite_score_status": "46.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 76.1,
+        "composite_score_status": "76.1 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 6
       },
       "score_breakdown": [
@@ -4366,12 +4366,12 @@ const verifiedProductsPayload = {
         "[影音] YT-009 為非當期舊片（1 年前，觀看次數：330,549次），列歷史參考 = 0.0 分",
         "[影音] YT-010 當期聯名攻略實拍（觀看次數：159次，僅支持活動關注）：基礎 +3.5 ＋ 觀看折算 +0.0 = +3.5 分",
         "[影音] YT-012 為非當期舊片（3 年前，觀看次數：42,566次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 36.0 ＋ 討論 0.0 ＋ 影音 10.0 = 46.0 分"
+        "👉 原始三維度加總 = 媒體 36.0 ＋ 討論 0.0 ＋ 影音 10.0 = 46.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 76.1 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 46.0,
+          "priority_score": 76.1,
           "media_score": 36.0,
           "discussion_score": 0.0,
           "video_score": 10.0,
@@ -4379,7 +4379,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 40.4,
+          "priority_score": 70.8,
           "media_score": 30.4,
           "discussion_score": 0.0,
           "video_score": 10.0,
@@ -4387,7 +4387,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 42.0,
+          "priority_score": 72.4,
           "media_score": 35.0,
           "discussion_score": 0.0,
           "video_score": 7.0,
@@ -5434,8 +5434,8 @@ const verifiedProductsPayload = {
         "media_score": 15.5,
         "discussion_score": 0.0,
         "video_score": 18.0,
-        "priority_score": 33.5,
-        "composite_score_status": "33.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 63.9,
+        "composite_score_status": "63.9 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 4
       },
       "score_breakdown": [
@@ -5448,12 +5448,12 @@ const verifiedProductsPayload = {
         "[影音] YT-003 當期單品 Shorts（觀看次數：1,309次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-004 當期單品 Shorts（觀看次數：1,701次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-005 當期單品 Shorts（觀看次數：331次）：基礎 +3.0 ＋ 觀看折算 +0.0 = +3.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 15.5 ＋ 討論 0.0 ＋ 影音 18.0 = 33.5 分"
+        "👉 原始三維度加總 = 媒體 15.5 ＋ 討論 0.0 ＋ 影音 18.0 = 33.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 63.9 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 33.5,
+          "priority_score": 63.9,
           "media_score": 15.5,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -5461,7 +5461,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 32.8,
+          "priority_score": 63.2,
           "media_score": 14.8,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -5469,7 +5469,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 30.5,
+          "priority_score": 60.7,
           "media_score": 12.5,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -6518,8 +6518,8 @@ const verifiedProductsPayload = {
         "media_score": 15.5,
         "discussion_score": 0.0,
         "video_score": 18.0,
-        "priority_score": 33.5,
-        "composite_score_status": "33.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 63.9,
+        "composite_score_status": "63.9 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 5
       },
       "score_breakdown": [
@@ -6532,12 +6532,12 @@ const verifiedProductsPayload = {
         "[影音] YT-003 當期單品 Shorts（觀看次數：1,309次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-004 當期單品 Shorts（觀看次數：1,701次）：基礎 +3.0 ＋ 觀看折算 +1.0 = +4.0 分",
         "[影音] YT-005 當期單品 Shorts（觀看次數：331次）：基礎 +3.0 ＋ 觀看折算 +0.0 = +3.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 15.5 ＋ 討論 0.0 ＋ 影音 18.0 = 33.5 分"
+        "👉 原始三維度加總 = 媒體 15.5 ＋ 討論 0.0 ＋ 影音 18.0 = 33.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 63.9 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 33.5,
+          "priority_score": 63.9,
           "media_score": 15.5,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -6545,7 +6545,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 32.8,
+          "priority_score": 63.2,
           "media_score": 14.8,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -6553,7 +6553,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 30.5,
+          "priority_score": 60.7,
           "media_score": 12.5,
           "discussion_score": 0.0,
           "video_score": 18.0,
@@ -7416,8 +7416,8 @@ const verifiedProductsPayload = {
         "media_score": 0.0,
         "discussion_score": 21.0,
         "video_score": 0.0,
-        "priority_score": 21.0,
-        "composite_score_status": "21.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 49.6,
+        "composite_score_status": "49.6 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 24
       },
       "score_breakdown": [
@@ -7425,12 +7425,12 @@ const verifiedProductsPayload = {
         "[討論] PTT-DRINK-007 當期原創實測試喝文（當期原創試喝心得 (11/20)）：+12.0 分",
         "[討論] PTT-DRINK-007 當期目標相關有效推文（實測 3 人×2.0 ＋ 購買/促銷意圖 2 人×1.5，同帳號去重）= +9.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 0.0 ＋ 討論 21.0 ＋ 影音 0.0 = 21.0 分"
+        "👉 原始三維度加總 = 媒體 0.0 ＋ 討論 21.0 ＋ 影音 0.0 = 21.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 49.6 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 21.0,
+          "priority_score": 49.6,
           "media_score": 0.0,
           "discussion_score": 21.0,
           "video_score": 0.0,
@@ -7438,7 +7438,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 25.0,
+          "priority_score": 54.5,
           "media_score": 0.0,
           "discussion_score": 25.0,
           "video_score": 0.0,
@@ -7446,7 +7446,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 21.0,
+          "priority_score": 49.6,
           "media_score": 0.0,
           "discussion_score": 21.0,
           "video_score": 0.0,
@@ -7703,8 +7703,8 @@ const verifiedProductsPayload = {
         "media_score": 15.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 15.0,
-        "composite_score_status": "15.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 41.4,
+        "composite_score_status": "41.4 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 14
       },
       "score_breakdown": [
@@ -7713,12 +7713,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期官方/公開 IG・FB 索引 5 筆 × 2.0 = 6.0 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] YT-011 為非當期舊片（3 年前，觀看次數：265,775次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 15.0 ＋ 討論 0.0 ＋ 影音 0.0 = 15.0 分"
+        "👉 原始三維度加總 = 媒體 15.0 ＋ 討論 0.0 ＋ 影音 0.0 = 15.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 41.4 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 15.0,
+          "priority_score": 41.4,
           "media_score": 15.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -7726,7 +7726,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 13.6,
+          "priority_score": 39.3,
           "media_score": 13.6,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -7734,7 +7734,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 14.0,
+          "priority_score": 39.9,
           "media_score": 14.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -8090,8 +8090,8 @@ const verifiedProductsPayload = {
         "media_score": 7.5,
         "discussion_score": 6.0,
         "video_score": 0.0,
-        "priority_score": 13.5,
-        "composite_score_status": "13.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 39.2,
+        "composite_score_status": "39.2 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 17
       },
       "score_breakdown": [
@@ -8099,12 +8099,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 1 筆 × 0.5（按合集比重折減）= 0.5 分",
         "[討論] PTT-DRINK-009 當期消費詢問／討論文（當期討論／詢問 (12/03)）：+6.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 7.5 ＋ 討論 6.0 ＋ 影音 0.0 = 13.5 分"
+        "👉 原始三維度加總 = 媒體 7.5 ＋ 討論 6.0 ＋ 影音 0.0 = 13.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 39.2 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 13.5,
+          "priority_score": 39.2,
           "media_score": 7.5,
           "discussion_score": 6.0,
           "video_score": 0.0,
@@ -8112,7 +8112,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 13.6,
+          "priority_score": 39.3,
           "media_score": 6.1,
           "discussion_score": 7.5,
           "video_score": 0.0,
@@ -8120,7 +8120,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 13.25,
+          "priority_score": 38.8,
           "media_score": 7.25,
           "discussion_score": 6.0,
           "video_score": 0.0,
@@ -8355,8 +8355,8 @@ const verifiedProductsPayload = {
         "media_score": 12.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 12.0,
-        "composite_score_status": "12.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 36.8,
+        "composite_score_status": "36.8 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 12
       },
       "score_breakdown": [
@@ -8364,12 +8364,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 3 筆 × 0.5（按合集比重折減）= 1.5 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 12.0 ＋ 討論 0.0 ＋ 影音 0.0 = 12.0 分"
+        "👉 原始三維度加總 = 媒體 12.0 ＋ 討論 0.0 ＋ 影音 0.0 = 12.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 36.8 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 12.0,
+          "priority_score": 36.8,
           "media_score": 12.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -8377,7 +8377,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 9.9,
+          "priority_score": 33.2,
           "media_score": 9.9,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -8385,7 +8385,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 11.25,
+          "priority_score": 35.6,
           "media_score": 11.25,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -8643,8 +8643,8 @@ const verifiedProductsPayload = {
         "media_score": 12.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 12.0,
-        "composite_score_status": "12.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 36.8,
+        "composite_score_status": "36.8 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 13
       },
       "score_breakdown": [
@@ -8652,12 +8652,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 3 筆 × 0.5（按合集比重折減）= 1.5 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 12.0 ＋ 討論 0.0 ＋ 影音 0.0 = 12.0 分"
+        "👉 原始三維度加總 = 媒體 12.0 ＋ 討論 0.0 ＋ 影音 0.0 = 12.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 36.8 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 12.0,
+          "priority_score": 36.8,
           "media_score": 12.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -8665,7 +8665,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 9.9,
+          "priority_score": 33.2,
           "media_score": 9.9,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -8673,7 +8673,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 11.25,
+          "priority_score": 35.6,
           "media_score": 11.25,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9011,8 +9011,8 @@ const verifiedProductsPayload = {
         "media_score": 11.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 11.5,
-        "composite_score_status": "11.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 36.0,
+        "composite_score_status": "36.0 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 7
       },
       "score_breakdown": [
@@ -9023,12 +9023,12 @@ const verifiedProductsPayload = {
         "[影音] YT-014 為非當期舊片（1 年前，觀看次數：49,144次），列歷史參考 = 0.0 分",
         "[影音] YT-015 為非當期舊片（4 年前，觀看次數：43,058次），列歷史參考 = 0.0 分",
         "[影音] YT-016 為非當期舊片（4 年前，觀看次數：47,705次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 11.5 ＋ 討論 0.0 ＋ 影音 0.0 = 11.5 分"
+        "👉 原始三維度加總 = 媒體 11.5 ＋ 討論 0.0 ＋ 影音 0.0 = 11.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 36.0 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 11.5,
+          "priority_score": 36.0,
           "media_score": 11.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9036,7 +9036,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 10.1,
+          "priority_score": 33.6,
           "media_score": 10.1,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9044,7 +9044,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 9.25,
+          "priority_score": 32.1,
           "media_score": 9.25,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9533,8 +9533,8 @@ const verifiedProductsPayload = {
         "media_score": 11.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 11.0,
-        "composite_score_status": "11.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 35.1,
+        "composite_score_status": "35.1 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 8
       },
       "score_breakdown": [
@@ -9542,12 +9542,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 8 筆 × 0.5（按合集比重折減）= 4.0 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] YT-018 為非當期舊片（4 年前，觀看次數：6,272次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 11.0 ＋ 討論 0.0 ＋ 影音 0.0 = 11.0 分"
+        "👉 原始三維度加總 = 媒體 11.0 ＋ 討論 0.0 ＋ 影音 0.0 = 11.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 35.1 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 11.0,
+          "priority_score": 35.1,
           "media_score": 11.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9555,7 +9555,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 9.6,
+          "priority_score": 32.7,
           "media_score": 9.6,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9563,7 +9563,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 9.0,
+          "priority_score": 31.6,
           "media_score": 9.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -9986,8 +9986,8 @@ const verifiedProductsPayload = {
         "media_score": 8.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 8.0,
-        "composite_score_status": "8.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 29.7,
+        "composite_score_status": "29.7 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 9
       },
       "score_breakdown": [
@@ -9996,12 +9996,12 @@ const verifiedProductsPayload = {
         "[討論] PTT-DRINK-010 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/13)），依規不計入當期分 = 0.0 分",
         "[討論] PTT-DRINK-011 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/19)），依規不計入當期分 = 0.0 分",
         "[影音] YT-012 為非當期舊片（3 年前，觀看次數：42,566次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 8.0 ＋ 討論 0.0 ＋ 影音 0.0 = 8.0 分"
+        "👉 原始三維度加總 = 媒體 8.0 ＋ 討論 0.0 ＋ 影音 0.0 = 8.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 29.7 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 8.0,
+          "priority_score": 29.7,
           "media_score": 8.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -10009,7 +10009,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 7.3,
+          "priority_score": 28.3,
           "media_score": 7.3,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -10017,7 +10017,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 5.75,
+          "priority_score": 25.0,
           "media_score": 5.75,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -10684,8 +10684,8 @@ const verifiedProductsPayload = {
         "media_score": 8.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 8.0,
-        "composite_score_status": "8.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 29.7,
+        "composite_score_status": "29.7 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 10
       },
       "score_breakdown": [
@@ -10696,12 +10696,12 @@ const verifiedProductsPayload = {
         "[影音] YT-014 為非當期舊片（1 年前，觀看次數：49,144次），列歷史參考 = 0.0 分",
         "[影音] YT-015 為非當期舊片（4 年前，觀看次數：43,058次），列歷史參考 = 0.0 分",
         "[影音] YT-016 為非當期舊片（4 年前，觀看次數：47,705次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 8.0 ＋ 討論 0.0 ＋ 影音 0.0 = 8.0 分"
+        "👉 原始三維度加總 = 媒體 8.0 ＋ 討論 0.0 ＋ 影音 0.0 = 8.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 29.7 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 8.0,
+          "priority_score": 29.7,
           "media_score": 8.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -10709,7 +10709,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 7.3,
+          "priority_score": 28.3,
           "media_score": 7.3,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -10717,7 +10717,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 5.75,
+          "priority_score": 25.0,
           "media_score": 5.75,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -11178,8 +11178,8 @@ const verifiedProductsPayload = {
         "media_score": 7.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 7.5,
-        "composite_score_status": "7.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 28.7,
+        "composite_score_status": "28.7 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 11
       },
       "score_breakdown": [
@@ -11187,12 +11187,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 8 筆 × 0.5（按合集比重折減）= 4.0 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] YT-018 為非當期舊片（4 年前，觀看次數：6,272次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 7.5 ＋ 討論 0.0 ＋ 影音 0.0 = 7.5 分"
+        "👉 原始三維度加總 = 媒體 7.5 ＋ 討論 0.0 ＋ 影音 0.0 = 7.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 28.7 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 7.5,
+          "priority_score": 28.7,
           "media_score": 7.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -11200,7 +11200,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 6.8,
+          "priority_score": 27.3,
           "media_score": 6.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -11208,7 +11208,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 5.5,
+          "priority_score": 24.4,
           "media_score": 5.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -11594,8 +11594,8 @@ const verifiedProductsPayload = {
         "media_score": 1.5,
         "discussion_score": 6.0,
         "video_score": 0.0,
-        "priority_score": 7.5,
-        "composite_score_status": "7.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 28.7,
+        "composite_score_status": "28.7 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 20
       },
       "score_breakdown": [
@@ -11603,12 +11603,12 @@ const verifiedProductsPayload = {
         "[討論] PTT-DRINK-004 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/09/22)），依規不計入當期分 = 0.0 分",
         "[討論] PTT-DRINK-008 當期消費詢問／討論文（當期討論／詢問 (11/22)）：+6.0 分",
         "[影音] YT-018 為非當期舊片（4 年前，觀看次數：6,272次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 1.5 ＋ 討論 6.0 ＋ 影音 0.0 = 7.5 分"
+        "👉 原始三維度加總 = 媒體 1.5 ＋ 討論 6.0 ＋ 影音 0.0 = 7.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 28.7 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 7.5,
+          "priority_score": 28.7,
           "media_score": 1.5,
           "discussion_score": 6.0,
           "video_score": 0.0,
@@ -11616,7 +11616,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 9.0,
+          "priority_score": 31.6,
           "media_score": 1.5,
           "discussion_score": 7.5,
           "video_score": 0.0,
@@ -11624,7 +11624,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 6.75,
+          "priority_score": 27.2,
           "media_score": 0.75,
           "discussion_score": 6.0,
           "video_score": 0.0,
@@ -11935,8 +11935,8 @@ const verifiedProductsPayload = {
         "media_score": 6.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 6.0,
-        "composite_score_status": "6.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 25.6,
+        "composite_score_status": "25.6 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 15
       },
       "score_breakdown": [
@@ -11944,12 +11944,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 5 筆 × 0.5（按合集比重折減）= 2.5 分",
         "[討論] PTT-DRINK-014 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/06/11)），依規不計入當期分 = 0.0 分",
         "[影音] YT-012 為非當期舊片（3 年前，觀看次數：42,566次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 6.0 ＋ 討論 0.0 ＋ 影音 0.0 = 6.0 分"
+        "👉 原始三維度加總 = 媒體 6.0 ＋ 討論 0.0 ＋ 影音 0.0 = 6.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 25.6 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 6.0,
+          "priority_score": 25.6,
           "media_score": 6.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -11957,7 +11957,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 5.3,
+          "priority_score": 24.0,
           "media_score": 5.3,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -11965,7 +11965,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 4.75,
+          "priority_score": 22.6,
           "media_score": 4.75,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12292,8 +12292,8 @@ const verifiedProductsPayload = {
         "media_score": 5.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 5.5,
-        "composite_score_status": "5.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 24.4,
+        "composite_score_status": "24.4 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 16
       },
       "score_breakdown": [
@@ -12301,12 +12301,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 4 筆 × 0.5（按合集比重折減）= 2.0 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] YT-018 為非當期舊片（4 年前，觀看次數：6,272次），列歷史參考 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 5.5 ＋ 討論 0.0 ＋ 影音 0.0 = 5.5 分"
+        "👉 原始三維度加總 = 媒體 5.5 ＋ 討論 0.0 ＋ 影音 0.0 = 5.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 24.4 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 5.5,
+          "priority_score": 24.4,
           "media_score": 5.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12314,7 +12314,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 4.8,
+          "priority_score": 22.8,
           "media_score": 4.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12322,7 +12322,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 4.5,
+          "priority_score": 22.0,
           "media_score": 4.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12566,8 +12566,8 @@ const verifiedProductsPayload = {
         "media_score": 4.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 4.5,
-        "composite_score_status": "4.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 22.0,
+        "composite_score_status": "22.0 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 18
       },
       "score_breakdown": [
@@ -12575,12 +12575,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 2 筆 × 0.5（按合集比重折減）= 1.0 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 4.5 ＋ 討論 0.0 ＋ 影音 0.0 = 4.5 分"
+        "👉 原始三維度加總 = 媒體 4.5 ＋ 討論 0.0 ＋ 影音 0.0 = 4.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 22.0 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 4.5,
+          "priority_score": 22.0,
           "media_score": 4.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12588,7 +12588,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 3.8,
+          "priority_score": 20.2,
           "media_score": 3.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12596,7 +12596,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 4.0,
+          "priority_score": 20.7,
           "media_score": 4.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12767,8 +12767,8 @@ const verifiedProductsPayload = {
         "media_score": 4.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 4.5,
-        "composite_score_status": "4.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 22.0,
+        "composite_score_status": "22.0 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 19
       },
       "score_breakdown": [
@@ -12776,12 +12776,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 2 筆 × 0.5（按合集比重折減）= 1.0 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 4.5 ＋ 討論 0.0 ＋ 影音 0.0 = 4.5 分"
+        "👉 原始三維度加總 = 媒體 4.5 ＋ 討論 0.0 ＋ 影音 0.0 = 4.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 22.0 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 4.5,
+          "priority_score": 22.0,
           "media_score": 4.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12789,7 +12789,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 3.8,
+          "priority_score": 20.2,
           "media_score": 3.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12797,7 +12797,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 4.0,
+          "priority_score": 20.7,
           "media_score": 4.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12965,8 +12965,8 @@ const verifiedProductsPayload = {
         "media_score": 4.0,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 4.0,
-        "composite_score_status": "4.0 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 20.7,
+        "composite_score_status": "20.7 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 21
       },
       "score_breakdown": [
@@ -12974,12 +12974,12 @@ const verifiedProductsPayload = {
         "[媒體] 當期跨品牌合集提及 1 筆 × 0.5（按合集比重折減）= 0.5 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 4.0 ＋ 討論 0.0 ＋ 影音 0.0 = 4.0 分"
+        "👉 原始三維度加總 = 媒體 4.0 ＋ 討論 0.0 ＋ 影音 0.0 = 4.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 20.7 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 4.0,
+          "priority_score": 20.7,
           "media_score": 4.0,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12987,7 +12987,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 3.3,
+          "priority_score": 18.8,
           "media_score": 3.3,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -12995,7 +12995,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 3.75,
+          "priority_score": 20.0,
           "media_score": 3.75,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -13133,20 +13133,20 @@ const verifiedProductsPayload = {
         "media_score": 3.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 3.5,
-        "composite_score_status": "3.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 19.3,
+        "composite_score_status": "19.3 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 22
       },
       "score_breakdown": [
         "[媒體] 當期單品/專題獨立媒體 1 家 × 3.5 = 3.5 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 3.5 ＋ 討論 0.0 ＋ 影音 0.0 = 3.5 分"
+        "👉 原始三維度加總 = 媒體 3.5 ＋ 討論 0.0 ＋ 影音 0.0 = 3.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 19.3 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 3.5,
+          "priority_score": 19.3,
           "media_score": 3.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -13154,7 +13154,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 2.8,
+          "priority_score": 17.2,
           "media_score": 2.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -13162,7 +13162,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 3.5,
+          "priority_score": 19.3,
           "media_score": 3.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -13272,20 +13272,20 @@ const verifiedProductsPayload = {
         "media_score": 3.5,
         "discussion_score": 0.0,
         "video_score": 0.0,
-        "priority_score": 3.5,
-        "composite_score_status": "3.5 分（優先關注分｜試行版 v0.1）",
+        "priority_score": 19.3,
+        "composite_score_status": "19.3 分（優先關注分｜試行版 v0.1）",
         "raw_news_rank": 23
       },
       "score_breakdown": [
         "[媒體] 當期單品/專題獨立媒體 1 家 × 3.5 = 3.5 分",
         "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
         "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
-        "👉 合計【優先關注分｜試行版】= 媒體 3.5 ＋ 討論 0.0 ＋ 影音 0.0 = 3.5 分"
+        "👉 原始三維度加總 = 媒體 3.5 ＋ 討論 0.0 ＋ 影音 0.0 = 3.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 19.3 分"
       ],
       "sensitivity_scores": {
         "Scheme_A_Baseline": {
           "label": "方案 A（基準試行版 40/40/20）",
-          "priority_score": 3.5,
+          "priority_score": 19.3,
           "media_score": 3.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -13293,7 +13293,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
-          "priority_score": 2.8,
+          "priority_score": 17.2,
           "media_score": 2.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -13301,7 +13301,7 @@ const verifiedProductsPayload = {
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
-          "priority_score": 3.5,
+          "priority_score": 19.3,
           "media_score": 3.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
@@ -22215,6 +22215,36 @@ function getBeverageSvgIcon(p) {
     </div>`;
 }
 
+function getHeatTierInfo(score) {
+  const s = Number(score || 0);
+  if (s >= 80) {
+    return {
+      boxClass: "bg-rose-600 text-white border-rose-700",
+      rowBorder: "border-rose-200 hover:border-rose-500",
+      label: "🔥 爆紅"
+    };
+  }
+  if (s >= 60) {
+    return {
+      boxClass: "bg-amber-500 text-slate-950 border-amber-600",
+      rowBorder: "border-amber-200 hover:border-amber-500",
+      label: "🟠 熱門"
+    };
+  }
+  if (s >= 40) {
+    return {
+      boxClass: "bg-emerald-600 text-white border-emerald-700",
+      rowBorder: "border-emerald-200 hover:border-emerald-500",
+      label: "🟢 升溫"
+    };
+  }
+  return {
+    boxClass: "bg-sky-600 text-white border-sky-700",
+    rowBorder: "border-slate-200 hover:border-sky-500",
+    label: "🔵 觀察"
+  };
+}
+
 function renderProductCardList(filteredProducts) {
   const container = document.getElementById('product-card-list');
   if (!container) return;
@@ -22227,60 +22257,71 @@ function renderProductCardList(filteredProducts) {
     return;
   }
 
-  container.className = "space-y-2.5";
+  container.className = "space-y-3";
 
   container.innerHTML = filteredProducts.map((p, idx) => {
     const rankNum = idx + 1;
     let rankBadgeClass = "bg-slate-800 text-white";
-    if (rankNum === 1) rankBadgeClass = "bg-amber-500 text-slate-950 ring-2 ring-amber-200";
-    else if (rankNum === 2) rankBadgeClass = "bg-slate-400 text-slate-950";
-    else if (rankNum === 3) rankBadgeClass = "bg-orange-400 text-slate-950";
+    if (rankNum === 1) rankBadgeClass = "bg-amber-400 text-slate-950 ring-2 ring-amber-200";
+    else if (rankNum === 2) rankBadgeClass = "bg-slate-300 text-slate-950";
+    else if (rankNum === 3) rankBadgeClass = "bg-orange-300 text-slate-950";
 
-    let entityBadgeClass = "bg-blue-50 text-blue-800 border-blue-200";
+    const scoreVal = (p.metrics.priority_score || 0).toFixed(1);
+    const tier = getHeatTierInfo(p.metrics.priority_score);
+
+    let entityBadgeClass = "bg-blue-50 text-blue-900 border-blue-300";
     let entityIcon = "📦 單品";
     if (p.entity_type === "系列") {
-      entityBadgeClass = "bg-indigo-50 text-indigo-800 border-indigo-200";
+      entityBadgeClass = "bg-indigo-50 text-indigo-900 border-indigo-300";
       entityIcon = "🗂️ 系列";
     } else if (p.entity_type === "活動") {
-      entityBadgeClass = "bg-amber-50 text-amber-800 border-amber-200";
+      entityBadgeClass = "bg-amber-50 text-amber-900 border-amber-300";
       entityIcon = "🎪 活動";
     }
 
     const typeBadges = (p.item_types || []).slice(0, 2).map(cat => {
-      if (cat === "新品") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-emerald-100 text-emerald-900">新品</span>`;
-      if (cat === "舊品回歸") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-purple-100 text-purple-900">回歸</span>`;
-      if (cat === "促銷") return `<span class="px-2 py-0.5 text-xs font-extrabold rounded bg-amber-100 text-amber-900">促銷</span>`;
-      return `<span class="px-2 py-0.5 text-xs font-bold rounded bg-slate-100 text-slate-700">${cat}</span>`;
+      if (cat === "新品") return `<span class="px-2.5 py-0.5 text-base font-extrabold rounded bg-emerald-100 text-emerald-900">新品</span>`;
+      if (cat === "舊品回歸") return `<span class="px-2.5 py-0.5 text-base font-extrabold rounded bg-purple-100 text-purple-900">回歸</span>`;
+      if (cat === "促銷") return `<span class="px-2.5 py-0.5 text-base font-extrabold rounded bg-amber-100 text-amber-900">促銷</span>`;
+      return `<span class="px-2.5 py-0.5 text-base font-bold rounded bg-slate-100 text-slate-800">${cat}</span>`;
     }).join(' ');
 
     const pttShort = p.metrics.current_period_ptt_count > 0
-      ? `<span class="text-indigo-700 font-black">${p.metrics.current_period_ptt_count} 篇</span>`
+      ? `<span class="text-indigo-800 font-black">${p.metrics.current_period_ptt_count} 篇</span>`
       : (p.metrics.historical_ref_ptt_count > 0
-          ? `<span class="text-slate-500">歷史 ${p.metrics.historical_ref_ptt_count}</span>`
-          : `<span class="text-slate-400">0</span>`);
+          ? `<span class="text-slate-600">歷史 ${p.metrics.historical_ref_ptt_count}</span>`
+          : `<span class="text-slate-500">0</span>`);
 
     const coverageText = (p.coverage_badges || []).join(' ｜ ');
 
     return `
       <div onclick="openProductDetailModal('${p.product_id}')"
-        class="bg-white/95 backdrop-blur-sm rounded-xl border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/30 shadow-sm transition px-4 py-3 cursor-pointer">
-        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
-          <div class="flex items-center gap-3 min-w-0 flex-1">
-            <span class="w-8 h-8 rounded-lg ${rankBadgeClass} font-mono font-black text-sm flex items-center justify-center shrink-0">#${rankNum}</span>
+        class="bg-white/95 backdrop-blur-sm rounded-xl border-2 ${tier.rowBorder} hover:bg-emerald-50/30 shadow-sm transition px-4 py-3.5 cursor-pointer">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+          <!-- 左側：名次 + 大字分數區間色塊（分數在左）+ 飲品專屬插畫 + 品牌與品名 -->
+          <div class="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
+            <span class="w-9 h-9 rounded-lg ${rankBadgeClass} font-mono font-black text-base flex items-center justify-center shrink-0">#${rankNum}</span>
+
+            <div class="px-3 py-1.5 rounded-xl border ${tier.boxClass} flex flex-col items-center justify-center shrink-0 min-w-[88px] shadow-sm">
+              <div class="text-2xl font-black leading-none">${scoreVal}</div>
+              <div class="text-base font-extrabold leading-tight mt-1">${tier.label}</div>
+            </div>
+
             ${getBeverageSvgIcon(p)}
+
             <div class="min-w-0 flex-1 space-y-1">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="text-sm sm:text-base font-black text-emerald-800">${p.brand}</span>
-                <span class="px-2 py-0.5 text-xs font-extrabold rounded border ${entityBadgeClass}">${entityIcon}</span>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-base sm:text-lg font-black text-emerald-900">${p.brand}</span>
+                <span class="px-2.5 py-0.5 text-base font-extrabold rounded border ${entityBadgeClass}">${entityIcon}</span>
                 ${typeBadges}
-                <span class="hidden sm:inline text-xs font-mono text-slate-400">${(p.latest_published_at || "").slice(0, 10)}</span>
               </div>
-              <h3 class="text-base sm:text-lg font-black text-slate-900 truncate" title="${p.product_name}">${p.product_name}</h3>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 truncate" title="${p.product_name}">${p.product_name}</h3>
             </div>
           </div>
 
-          <div class="flex flex-wrap sm:flex-nowrap items-center justify-between lg:justify-end gap-3 sm:gap-4 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100 shrink-0">
-            <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-slate-700 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200">
+          <!-- 右側：精簡管道筆數 + 子分數 + 備註懸停提示 + 查看明細 -->
+          <div class="flex flex-wrap sm:flex-nowrap items-center justify-between lg:justify-end gap-3 pt-2.5 lg:pt-0 border-t lg:border-t-0 border-slate-100 shrink-0">
+            <div class="flex items-center gap-3 text-base font-bold text-slate-700 bg-slate-50 px-3.5 py-2 rounded-lg border border-slate-200">
               <span title="新聞曝光總筆數">📰 <strong class="text-emerald-800">${p.metrics.total_news_count}</strong></span>
               <span class="text-slate-300">|</span>
               <span title="PTT 飲料板討論">💬 ${pttShort}</span>
@@ -22290,33 +22331,26 @@ function renderProductCardList(filteredProducts) {
               <span title="IG/FB 公開索引">📸 <strong class="text-sky-700">${p.metrics.social_index_count || 0}</strong></span>
 
               <span class="info-tooltip-wrap ml-1" onclick="event.stopPropagation()">
-                <span class="w-5 h-5 rounded-full bg-slate-200 hover:bg-emerald-600 hover:text-white text-slate-700 text-xs font-black flex items-center justify-center cursor-help transition">?</span>
+                <span class="w-6 h-6 rounded-full bg-slate-200 hover:bg-emerald-700 hover:text-white text-slate-800 text-base font-black flex items-center justify-center cursor-help transition">?</span>
                 <div class="info-tooltip-box">
                   <div class="font-black text-emerald-300 mb-1">📌 備註與資料涵蓋範圍</div>
-                  <div class="text-slate-200 mb-1.5">${coverageText}</div>
-                  <div class="text-amber-300 mb-1">${p.launch_stage || ""}</div>
-                  <div class="text-slate-300 border-t border-slate-700 pt-1">💡 ${p.info_status}（未取得不視為零討論）</div>
+                  <div class="text-slate-100 mb-1.5">${coverageText}</div>
+                  <div class="text-amber-300 mb-1">📅 最新發布：${(p.latest_published_at || "").slice(0, 10)} ｜ ${p.launch_stage || ""}</div>
+                  <div class="text-slate-200 border-t border-slate-700 pt-1">💡 ${p.info_status}（未取得不視為零討論）</div>
                 </div>
               </span>
             </div>
 
-            <div class="flex items-center gap-3">
-              <div class="hidden xl:flex items-center gap-1.5 text-xs font-extrabold">
-                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-900 border border-emerald-200">媒 ${(p.metrics.media_score || 0).toFixed(1)}</span>
-                <span class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-900 border border-indigo-200">討 ${(p.metrics.discussion_score || 0).toFixed(1)}</span>
-                <span class="px-2 py-0.5 rounded bg-rose-50 text-rose-900 border border-rose-200">影 ${(p.metrics.video_score || 0).toFixed(1)}</span>
-              </div>
-
-              <div class="flex items-baseline gap-1 min-w-[76px] justify-end">
-                <span class="text-2xl sm:text-3xl font-black text-emerald-700">${(p.metrics.priority_score || 0).toFixed(1)}</span>
-                <span class="text-xs text-slate-400 font-bold">分</span>
-              </div>
-
-              <button onclick="event.stopPropagation(); openProductDetailModal('${p.product_id}')"
-                class="px-3 py-1.5 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs sm:text-sm rounded-lg shadow-sm transition whitespace-nowrap">
-                查看明細 ▸
-              </button>
+            <div class="hidden xl:flex items-center gap-1.5 text-base font-extrabold">
+              <span class="px-2.5 py-1 rounded bg-emerald-50 text-emerald-900 border border-emerald-200">媒 ${(p.metrics.media_score || 0).toFixed(0)}</span>
+              <span class="px-2.5 py-1 rounded bg-indigo-50 text-indigo-900 border border-indigo-200">討 ${(p.metrics.discussion_score || 0).toFixed(0)}</span>
+              <span class="px-2.5 py-1 rounded bg-rose-50 text-rose-900 border border-rose-200">影 ${(p.metrics.video_score || 0).toFixed(0)}</span>
             </div>
+
+            <button onclick="event.stopPropagation(); openProductDetailModal('${p.product_id}')"
+              class="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-base rounded-lg shadow-sm transition whitespace-nowrap">
+              查看明細 ▸
+            </button>
           </div>
         </div>
       </div>
@@ -22476,21 +22510,21 @@ function openProductDetailModal(productId) {
       </div>
 
       <!-- 敏感度分析對照表 -->
-      <div class="bg-white/90 p-3.5 rounded-xl border border-slate-200 space-y-2">
-        <div class="flex justify-between items-center">
-          <div class="text-xs font-black text-slate-800">⚖️ 權重敏感度驗證（測試不同權重方案下之名次穩定性）：</div>
-          <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">本次測試組合下排名穩定</span>
+      <div class="bg-white/90 p-4 rounded-xl border border-slate-200 space-y-2.5 text-base">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div class="text-base font-black text-slate-800">⚖️ 權重敏感度驗證（測試不同權重方案下之名次穩定性）：</div>
+          <span class="text-base font-bold text-emerald-700 bg-emerald-50 px-3 py-0.5 rounded border border-emerald-200">本次測試組合下排名穩定</span>
         </div>
         <div class="overflow-x-auto">
-          <table class="min-w-full text-xs text-left border border-slate-200 rounded">
+          <table class="min-w-full text-base text-left border border-slate-200 rounded">
             <thead class="bg-slate-100 font-extrabold text-slate-700">
               <tr>
-                <th class="p-2 border-r border-b">測試方案與權重結構</th>
-                <th class="p-2 border-r border-b">媒體曝光得分 (/40)</th>
-                <th class="p-2 border-r border-b">消費者討論得分 (/40)</th>
-                <th class="p-2 border-r border-b">影音曝光得分 (/20)</th>
-                <th class="p-2 border-r border-b">優先關注總分</th>
-                <th class="p-2 border-b">測試排序名次表現</th>
+                <th class="p-2.5 border-r border-b">測試方案與權重結構</th>
+                <th class="p-2.5 border-r border-b">媒體得分 (/40)</th>
+                <th class="p-2.5 border-r border-b">討論得分 (/40)</th>
+                <th class="p-2.5 border-r border-b">影音得分 (/20)</th>
+                <th class="p-2.5 border-r border-b">綜合熱度總分</th>
+                <th class="p-2.5 border-b">排名表現</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-100">
@@ -22498,8 +22532,8 @@ function openProductDetailModal(productId) {
             </tbody>
           </table>
         </div>
-        <p class="text-xs text-slate-500 pt-1">
-          📌 <strong>計分與客觀原則：</strong>所有分數皆由同一套程式產出，不手填分數；分開商品、系列與聯名活動（活動攻略不直接轉為飲品口味評價；合集觀看均分折算；非當期舊文列歷史參考不計當期分）。未取得社群資料不視為零討論。
+        <p class="text-base text-slate-600 pt-1">
+          📌 <strong>計分與客觀原則：</strong>所有分數皆由同一套程式產出，不手填分數；未取得社群資料不視為零討論。
         </p>
       </div>
     </div>

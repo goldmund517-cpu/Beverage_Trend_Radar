@@ -165,11 +165,61 @@
         </div>
       </div>
 
+      <!-- 圖形化熱度分級與評分標準示意圖（非表格型，直覺視覺對照） -->
+      <div class="bg-white/95 backdrop-blur-sm p-5 rounded-2xl border-2 border-emerald-200 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg sm:text-xl font-black text-slate-900">🎯 熱度分級標準與評分構成示意圖</h2>
+          <span class="text-base font-bold text-slate-600">分數依近 30 天實際證據計算，顏色對應下方排行榜熱度區間</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <!-- 左側 (7 cols)：四色熱度溫度計區間條 -->
+          <div class="lg:col-span-7 space-y-2.5">
+            <div class="text-base font-extrabold text-slate-800">🌡️ 熱度區間色階（0 ～ 100 分）</div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
+              <div class="rounded-xl bg-sky-600 text-white p-2.5 shadow-sm">
+                <div class="text-base font-black">0 ～ 39 分</div>
+                <div class="text-base font-bold mt-0.5">🔵 初期觀察</div>
+              </div>
+              <div class="rounded-xl bg-emerald-600 text-white p-2.5 shadow-sm">
+                <div class="text-base font-black">40 ～ 59 分</div>
+                <div class="text-base font-bold mt-0.5">🟢 穩健升溫</div>
+              </div>
+              <div class="rounded-xl bg-amber-500 text-slate-950 p-2.5 shadow-sm">
+                <div class="text-base font-black">60 ～ 79 分</div>
+                <div class="text-base font-bold mt-0.5">🟠 熱門焦點</div>
+              </div>
+              <div class="rounded-xl bg-rose-600 text-white p-2.5 shadow-sm">
+                <div class="text-base font-black">80 ～ 100 分</div>
+                <div class="text-base font-bold mt-0.5">🔥 爆紅關注</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右側 (5 cols)：三維度配重比例圖形 bar -->
+          <div class="lg:col-span-5 space-y-2.5">
+            <div class="text-base font-extrabold text-slate-800">⚖️ 三大評分來源權重比例</div>
+            <div class="w-full h-11 rounded-xl overflow-hidden flex border-2 border-slate-200 shadow-inner text-base font-black">
+              <div class="bg-emerald-600 text-white flex items-center justify-center" style="width: 40%" title="新聞專文＋合集＋IG/FB 索引">
+                📰 媒體 40%
+              </div>
+              <div class="bg-indigo-600 text-white flex items-center justify-center" style="width: 40%" title="PTT 試喝心得＋有效推文">
+                💬 討論 40%
+              </div>
+              <div class="bg-rose-500 text-white flex items-center justify-center" style="width: 20%" title="YouTube 當期開箱與觀看">
+                🎬 20%
+              </div>
+            </div>
+            <div class="text-base font-medium text-slate-600">多管道交錯驗證，經熱度曲線校準為 0～100 分</div>
+          </div>
+        </div>
+      </div>
+
       <!-- 排行榜列表標題 -->
       <div class="flex flex-wrap justify-between items-center gap-2">
-        <h2 class="text-xl font-black text-slate-900">📋 候選飲品熱度排行榜（滿版緊湊檢視 • 點擊任一列查看明細）</h2>
-        <span class="px-3.5 py-1.5 bg-emerald-100/90 text-emerald-900 border border-emerald-300 font-extrabold text-xs sm:text-sm rounded-lg">
-          滑鼠移至 ? 可看備註與涵蓋範圍 ｜ 點擊「查看明細」看完整報導與計算式
+        <h2 class="text-xl font-black text-slate-900">📋 候選飲品熱度排行榜（分數在左 • 點擊任一列查看明細）</h2>
+        <span class="px-3.5 py-1.5 bg-emerald-100/90 text-emerald-900 border border-emerald-300 font-extrabold text-base rounded-lg">
+          滑鼠移至 ? 可看備註 ｜ 點擊「查看明細」看完整報導與算式
         </span>
       </div>
 
@@ -472,6 +522,6 @@
     </div>
   </footer>
 
-  <script src="js/app.js?v=compact_v8_20261219"></script>
+  <script src="js/app.js?v=score_left_v9_20261219"></script>
 </body>
 </html>

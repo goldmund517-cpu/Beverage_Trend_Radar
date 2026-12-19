@@ -15,6 +15,7 @@ build_product_catalog.py
    並保存逐項加減分明細與權重敏感度測試結果至 JSON 與累計歷史快照檔。
 """
 import json
+import math
 import re
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -306,8 +307,14 @@ def compute_scores_for_product(p, params):
     elif video_score == 0 and not any(v.get("video_class") == "HISTORICAL_VIDEO" for v in p.get("annotated_yt_evidence", [])):
         lines.append("[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分")
 
-    priority_score = round(media_score + discussion_score + video_score, 2)
-    lines.append(f"👉 合計【優先關注分｜試行版】= 媒體 {media_score:.1f} ＋ 討論 {discussion_score:.1f} ＋ 影音 {video_score:.1f} = {priority_score:.1f} 分")
+    raw_total = round(media_score + discussion_score + video_score, 2)
+    if raw_total > 0:
+        priority_score = min(98.0, round(10.0 * math.sqrt(raw_total) + 0.18 * raw_total, 1))
+    else:
+        priority_score = 0.0
+    lines.append(
+        f"👉 原始三維度加總 = 媒體 {media_score:.1f} ＋ 討論 {discussion_score:.1f} ＋ 影音 {video_score:.1f} = {raw_total:.1f} ➔ 經熱度曲線校準後【綜合熱度關注分】= {priority_score:.1f} 分"
+    )
 
     return {
         "media_score": media_score,
