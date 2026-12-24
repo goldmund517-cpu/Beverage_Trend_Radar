@@ -1,7 +1,7 @@
 {
   "collection_metadata": {
     "source_name": "公開搜尋引擎社群索引 (Yahoo TW Search site:instagram.com / facebook.com / dcard.tw / threads.net)",
-    "executed_at": "2026-12-21 06:49:56",
+    "executed_at": "2026-12-24 07:00:26",
     "total_unique_posts": 0,
     "queries_executed": [
       {
@@ -26,8 +26,8 @@
         "query_id": "SOC-IG-3",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
-        "query_string": "site:instagram.com 五桐號 草莓系列",
-        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20%E4%BA%94%E6%A1%90%E8%99%9F%20%E8%8D%89%E8%8E%93%E7%B3%BB%E5%88%97&setlang=zh-Hant&cc=TW",
+        "query_string": "site:instagram.com 大茗本位製茶堂 聯名活動",
+        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95&setlang=zh-Hant&cc=TW",
         "http_status": 200,
         "items_found": 0
       },
