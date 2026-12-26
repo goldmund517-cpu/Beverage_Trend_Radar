@@ -921,90 +921,118 @@ function renderMatrixChart(filteredProducts) {
     });
   }
 
-  const list = filteredProducts || getFilteredAndSortedProducts();
-  const seriesData = list.map(p => {
-    let pointColor = '#2563eb';
-    let borderColor = '#1d4ed8';
-    if (p.entity_type === '系列') {
-      pointColor = '#7c3aed';
-      borderColor = '#6d28d9';
-    } else if (p.entity_type === '活動') {
-      pointColor = '#d97706';
-      borderColor = '#b45309';
+  const periods = verifiedProductsPayload.observation_periods || [];
+  const curPeriodObj = periods.find(p => p.period_id === currentPeriodId);
+  const periodRangeText = curPeriodObj && curPeriodObj.date_range ? curPeriodObj.date_range : "";
+  const titleEl = document.getElementById('chart-matrix-title');
+  if (titleEl) {
+    if (currentPeriodId === "ALL") {
+      titleEl.innerText = `📊 （全部滾動 30 天：${periodRangeText}）Top 12 綜合熱度分數與來源貢獻圖`;
+    } else {
+      titleEl.innerText = `📊 （${currentPeriodId} 單週：${periodRangeText}）Top 12 綜合熱度分數與來源貢獻圖`;
     }
-    return {
-      name: p.short_word,
+  }
+
+  const list = (filteredProducts || getFilteredAndSortedProducts()).slice(0, 12).reverse();
+  const labels = list.map(p => `${p.short_word}`);
+
+  const mediaSeries = [];
+  const discSeries = [];
+  const videoSeries = [];
+
+  list.forEach(p => {
+    const pri = Number(p.metrics.priority_score || 0);
+    const m = Number(p.metrics.media_score || 0);
+    const d = Number(p.metrics.discussion_score || 0);
+    const v = Number(p.metrics.video_score || 0);
+    const rawSum = m + d + v;
+    const mShare = rawSum > 0 ? Number(((m / rawSum) * pri).toFixed(1)) : 0;
+    const dShare = rawSum > 0 ? Number(((d / rawSum) * pri).toFixed(1)) : 0;
+    const vShare = rawSum > 0 ? Number(Math.max(0, pri - mShare - dShare).toFixed(1)) : 0;
+
+    const commonMeta = {
       productId: p.product_id,
-      brand: p.brand,
-      entityType: p.entity_type,
-      value: [
-        p.metrics.media_score,
-        p.metrics.discussion_score,
-        Math.max(16, (p.metrics.priority_score || 0) * 0.95)
-      ],
-      priorityScore: p.metrics.priority_score,
-      mediaScore: p.metrics.media_score,
-      discussionScore: p.metrics.discussion_score,
-      videoScore: p.metrics.video_score,
-      focusedNews: p.metrics.focused_news_count,
-      roundupNews: p.metrics.roundup_news_count,
-      pttCount: p.metrics.total_ptt_count,
-      pttPushes: p.metrics.total_ptt_pushes,
-      itemStyle: {
-        color: pointColor,
-        opacity: 0.85,
-        borderColor: borderColor,
-        borderWidth: 1.5
-      }
+      fullTitle: p.product_name,
+      priorityScore: pri,
+      rawMedia: m,
+      rawDisc: d,
+      rawVideo: v
     };
+    mediaSeries.push(Object.assign({ value: mShare }, commonMeta));
+    discSeries.push(Object.assign({ value: dShare }, commonMeta));
+    videoSeries.push(Object.assign({
+      value: vShare,
+      label: {
+        show: true,
+        position: 'right',
+        formatter: () => `${pri.toFixed(1)} 分`,
+        fontSize: 13,
+        fontWeight: 'bold',
+        color: pri >= 80 ? '#e11d48' : (pri >= 60 ? '#d97706' : (pri >= 40 ? '#059669' : '#0284c7'))
+      }
+    }, commonMeta));
   });
 
   matrixChartInstance.setOption({
     tooltip: {
-      trigger: 'item',
+      trigger: 'axis',
+      axisPointer: { type: 'shadow' },
       formatter: function(params) {
-        const d = params.data;
-        return `<div style="font-weight:bold;font-size:14px;margin-bottom:4px;">[${d.entityType}] ${d.name}</div>
-                🌟 <b>優先關注分：${d.priorityScore.toFixed(1)} 分</b><br/>
-                📰 媒體曝光得分：<b>${d.mediaScore.toFixed(1)} / 40</b>（專文 ${d.focusedNews} + 合集 ${d.roundupNews}）<br/>
-                💬 消費者討論得分：<b>${d.discussionScore.toFixed(1)} / 40</b>（PTT ${d.pttCount} 篇 / ${d.pttPushes} 推文）<br/>
-                🎬 影音曝光得分：<b>${d.videoScore.toFixed(1)} / 20</b><br/>
-                <span style="color:#059669;font-size:12px;font-weight:bold;">點擊圓點開啟證據與計分明細視窗</span>`;
+        if (!params || !params.length) return '';
+        const d = params[0].data;
+        return `<div style="font-weight:bold;font-size:15px;margin-bottom:6px;">${d.fullTitle}</div>
+                🌟 <b>綜合熱度總分：${d.priorityScore.toFixed(1)} / 100 分</b><br/>
+                📰 媒體原始分：<b>${d.rawMedia.toFixed(1)} / 40</b><br/>
+                💬 討論原始分：<b>${d.rawDisc.toFixed(1)} / 40</b><br/>
+                🎬 影音原始分：<b>${d.rawVideo.toFixed(1)} / 20</b><br/>
+                <span style="color:#059669;font-size:13px;font-weight:bold;">點擊長條開啟完整明細視窗</span>`;
       }
     },
-    grid: { left: '8%', right: '8%', top: '12%', bottom: '15%' },
+    legend: {
+      data: ['📰 媒體曝光貢獻', '💬 消費者討論貢獻', '🎬 影音曝光貢獻'],
+      top: 0,
+      textStyle: { fontSize: 14, fontWeight: 'bold' }
+    },
+    grid: { left: '3%', right: '8%', top: '12%', bottom: '6%', containLabel: true },
     xAxis: {
-      name: '媒體曝光得分 (/40)',
-      nameLocation: 'middle',
-      nameGap: 30,
       type: 'value',
       min: 0,
-      max: 42,
-      minInterval: 5
+      max: 100,
+      name: '綜合熱度分 (0~100)',
+      axisLabel: { fontSize: 13, fontWeight: 'bold' }
     },
     yAxis: {
-      name: '消費者討論得分 (/40)',
-      nameLocation: 'middle',
-      nameGap: 40,
-      type: 'value',
-      min: 0,
-      max: 42,
-      minInterval: 5
+      type: 'category',
+      data: labels,
+      axisLabel: { fontSize: 13, fontWeight: 'bold', color: '#1e293b' }
     },
-    series: [{
-      type: 'scatter',
-      data: seriesData,
-      symbolSize: function(val) { return Math.min(50, Math.max(16, val[2])); },
-      label: {
-        show: true,
-        formatter: function(param) { return param.data.name; },
-        position: 'top',
-        fontSize: 11,
-        fontWeight: 'bold',
-        color: '#1e293b'
+    series: [
+      {
+        name: '📰 媒體曝光貢獻',
+        type: 'bar',
+        stack: 'total',
+        barWidth: 20,
+        data: mediaSeries,
+        itemStyle: { color: '#059669' }
+      },
+      {
+        name: '💬 消費者討論貢獻',
+        type: 'bar',
+        stack: 'total',
+        barWidth: 20,
+        data: discSeries,
+        itemStyle: { color: '#4f46e5' }
+      },
+      {
+        name: '🎬 影音曝光貢獻',
+        type: 'bar',
+        stack: 'total',
+        barWidth: 20,
+        data: videoSeries,
+        itemStyle: { color: '#f43f5e', borderRadius: [0, 4, 4, 0] }
       }
-    }]
-  });
+    ]
+  }, true);
 }
 
 // ============================================================================

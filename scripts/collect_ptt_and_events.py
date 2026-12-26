@@ -564,6 +564,39 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
                 "error": str(e)
             })
 
+    # 4. 跨板補充採集：Lifeismoney（省錢板）、CVS（超商板）、C_Chat（動漫聯名）
+    cross_boards = [
+        ("Lifeismoney", "省錢板"),
+        ("CVS", "超商板"),
+        ("C_Chat", "西洽板")
+    ]
+    for board_code, board_label in cross_boards:
+        for sq in search_queries[:4]:
+            cb_url = f"https://www.ptt.cc/bbs/{board_code}/search?q={urllib.parse.quote(sq)}"
+            print(f"[PTT 跨板] 正在檢索 {board_label} ({board_code}) 關鍵字「{sq}」...")
+            time.sleep(0.35)
+            try:
+                cb_html = fetch_html(cb_url)
+                cb_entries = parse_ptt_list_page(cb_html, f"PTT {board_label} ({board_code}) 搜尋：q={sq}")
+                # 只保留標題或關鍵字確實與手搖飲品牌相關的貼文
+                matched_cb = [e for e in cb_entries if detect_brands_in_text(e["list_title"])][:2]
+                search_logs.append({
+                    "keyword": f"[{board_code}] {sq}",
+                    "search_url": cb_url,
+                    "total_entries_on_first_page": len(cb_entries),
+                    "top_3_Latest_titles_found": [
+                        {"title": e["list_title"], "date": e["list_date"], "url": e["url"]}
+                        for e in matched_cb
+                    ]
+                })
+                candidate_entries.extend(matched_cb)
+            except Exception as e:
+                search_logs.append({
+                    "keyword": f"[{board_code}] {sq}",
+                    "search_url": cb_url,
+                    "error": str(e)
+                })
+
     seen_urls = set()
     unique_candidates = []
     for entry in candidate_entries:
@@ -571,7 +604,7 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
             seen_urls.add(entry["url"])
             unique_candidates.append(entry)
 
-    target_candidates = unique_candidates[:22]
+    target_candidates = unique_candidates[:34]
     collected_articles = []
     for idx, entry in enumerate(target_candidates, 1):
         print(f"  -> [{idx}/{len(target_candidates)}] 擷取單篇內文與推噓文: {entry['list_title']} ({entry['url']})")

@@ -30,6 +30,7 @@ jobs:
           python scripts/collect_news_rss.py
           python scripts/collect_ptt_and_events.py --force-ptt
           python scripts/collect_youtube_and_social.py
+          python scripts/collect_brand_official.py
           python scripts/weekly_updater.py
 
       - name: 4. 自動提交最新週期資料庫與前端數據至 main 分支 (自動觸發 GitHub Pages 部署)

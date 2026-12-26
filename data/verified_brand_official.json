@@ -1,0 +1,78 @@
+{
+  "collection_metadata": {
+    "source_name": "主力手搖飲品牌官網最新消息（補充資訊）",
+    "executed_at": "2026-12-26 10:45:30",
+    "total_brands_checked": 6,
+    "success_count": 3
+  },
+  "brands": [
+    {
+      "brand": "迷客夏",
+      "url": "https://www.milksha.com/news.php",
+      "status": "成功取得",
+      "http_status": 200,
+      "captured_at": "2026-12-26 10:45:30",
+      "recent_titles": [
+        "ENGLISH",
+        "Dec 16 2026 迷客夏高雄武廟店 飲品異常聲明",
+        "Nov 08 2022 迷點會員--常見Q&A",
+        "Sep 12 2025 迷點會員權益",
+        "Aug 16 2024 LINE禮物、精誠喜客券不適用兌換門市",
+        "Mar 21 2025 飲料標示"
+      ],
+      "detected_price_samples": []
+    },
+    {
+      "brand": "CoCo都可",
+      "url": "https://www.coco-tea.com/news",
+      "status": "成功取得",
+      "http_status": 200,
+      "captured_at": "2026-12-26 10:45:30",
+      "recent_titles": [
+        "CoCo Story",
+        "Products",
+        "Franchise",
+        "Contact",
+        "CoCo New store open - Amman, Jordan",
+        "CoCo New store open- Madrid"
+      ],
+      "detected_price_samples": []
+    },
+    {
+      "brand": "麻古茶坊",
+      "url": "https://www.macutea.com.tw/news",
+      "status": "無法取得",
+      "error": "HTTP Error 404: Not Found",
+      "captured_at": "2026-12-26 10:45:30",
+      "recent_titles": [],
+      "detected_price_samples": []
+    },
+    {
+      "brand": "五桐號",
+      "url": "https://www.wootea.com/news/",
+      "status": "無法取得",
+      "error": "HTTP Error 403: Forbidden",
+      "captured_at": "2026-12-26 10:45:30",
+      "recent_titles": [],
+      "detected_price_samples": []
+    },
+    {
+      "brand": "可不可熟成紅茶",
+      "url": "https://www.kebuke.com/news/",
+      "status": "成功取得",
+      "http_status": 200,
+      "captured_at": "2026-12-26 10:45:30",
+      "recent_titles": [],
+      "detected_price_samples": []
+    },
+    {
+      "brand": "龜記茗品",
+      "url": "https://guiji-group.com/news/",
+      "status": "無法取得",
+      "error": "HTTP Error 404: Not Found",
+      "captured_at": "2026-12-26 10:45:30",
+      "recent_titles": [],
+      "detected_price_samples": []
+    }
+  ]
+}
