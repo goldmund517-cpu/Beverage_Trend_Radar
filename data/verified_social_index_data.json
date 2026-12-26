@@ -1,35 +1,35 @@
 {
   "collection_metadata": {
     "source_name": "公開搜尋引擎社群索引 (Yahoo TW Search site:instagram.com / facebook.com / dcard.tw / threads.net)",
-    "executed_at": "2026-12-26 10:47:15",
-    "total_unique_posts": 15,
+    "executed_at": "2026-12-26 11:18:19",
+    "total_unique_posts": 0,
     "queries_executed": [
       {
         "query_id": "SOC-IG-1",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
         "query_string": "site:instagram.com 龜記茗品 聯名活動",
-        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
+        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95&setlang=zh-Hant&cc=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 0
       },
       {
         "query_id": "SOC-IG-2",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
         "query_string": "site:instagram.com 大茗本位製茶堂 聯名活動",
-        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
+        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95&setlang=zh-Hant&cc=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 0
       },
       {
         "query_id": "SOC-IG-3",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
         "query_string": "site:instagram.com CoCo都可 聖誕檔期",
-        "search_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F",
+        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F&setlang=zh-Hant&cc=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 0
       },
       {
         "query_id": "SOC-FB-1",
@@ -69,231 +69,5 @@
       }
     ]
   },
-  "posts": [
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/guiji_official/",
-      "title": "龜記 Guiji (@guiji_official) • Instagram photos and videos",
-      "snippet": "9,556 Followers, 7 Following, 674 Posts - 龜記 Guiji 🌿 (@guiji_official) on Instagram: \"ZO&FRIENDS可愛好友降臨龜記🩶 2026.12.1 活動開跑🌼\"",
-      "query_used": "site:instagram.com 龜記茗品 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:08",
-      "social_evidence_id": "SOC-001",
-      "query_id": "SOC-IG-1",
-      "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DgMu8prCe4-/",
-      "title": "龜記 Guiji | ZO&FRIENDS 第一波活動周邊 2026 ... - Instagram",
-      "snippet": "ZO&FRIENDS 第一波活動周邊 2026/12/1即將開始預購! 加價購價格 ZO&FRIENDS 矽膠杯墊（2入一組）・加購價$250 ZO&FRIENDS 單杯飲料提袋（可挑款）・加購價$350 ZO&FRIENDS 輕巧環保杯組・加購價$950 #龜記 #龜記茗品 #GUIJI #ZONFRIENDS #ZOA ZO&FRIENDS 第一波活動周邊 2026/12/1 即將開始預購 活動辦法現在就告訴你! ☁️ ...",
-      "query_used": "site:instagram.com 龜記茗品 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:08",
-      "social_evidence_id": "SOC-002",
-      "query_id": "SOC-IG-1",
-      "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/reel/DgM6m0cq3dI/",
-      "title": "跟著星晴小步Ayumi吃喝玩樂 on Instagram: \"龜記XZO&FRIENDS聯名 第一波週邊商品加價購價格 ZO&FRIENDS單 ...",
-      "snippet": "龜記XZO&FRIENDS聯名第一波週邊商品加價購價格ZO&FRIENDS單杯飲料提袋加購價$350ZO&FRIENDS 矽膠杯墊（2入一組）加購價$250ZO&FRIENDS 輕巧環保杯組加購價$950#龜記#龜記茗品#GUIJI#ZONFRIENDS#ZOA",
-      "query_used": "site:instagram.com 龜記茗品 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:08",
-      "social_evidence_id": "SOC-003",
-      "query_id": "SOC-IG-1",
-      "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DgFAh-so3iW/",
-      "title": "龜記 Guiji | ZO&FRIENDS 降臨龜記! 因不完美 ... - Instagram",
-      "snippet": "ZO&FRIENDS 降臨龜記! 因不完美而更完美的朋友們 陪你活出小人物的大生活⭐ 更多驚喜即將揭曉 2026. 12. 1 Coming soon #龜記 #龜記茗品 #GUIJI #ZONFRIENDS #ZOA - @guiji_official on November 22, 2026",
-      "query_used": "site:instagram.com 龜記茗品 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:08",
-      "social_evidence_id": "SOC-004",
-      "query_id": "SOC-IG-1",
-      "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DhNGzxVJPFF/",
-      "title": "龜記 Guiji | ZO&FRIENDS 第二波活動周邊 全新 ... - Instagram",
-      "snippet": "ZO&FRIENDS 第二波活動周邊 全新周邊登場 帶給你最溫暖的冬日陪伴 ️ 加價購價格 ZO&FRIENDS 絨毛收納飲料提袋・加購價350 ZO&FRIENDS 玉石質感馬克杯・加購價450 ZO&FRIENDS 公仔造型立體冰壩杯・加購價1550 2027.1.11即將開賣 追蹤 ＠guiji_official 不錯過活動消息^⦁⩊⦁^ ੭ #龜記 #龜記茗品 #GUIJI #ZONFRIENDS #ZOA ☁ ...",
-      "query_used": "site:instagram.com 龜記茗品 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:08",
-      "social_evidence_id": "SOC-005",
-      "query_id": "SOC-IG-1",
-      "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DbqGJKbClZO/",
-      "title": "大茗本位製茶堂 | 還沒喝到這杯聯名限定的甜？ 甜點不一定只能盛在盤裡， 也可以化成杯中的雲朵，輕輕停留在唇上。 ☁️#雲朵奶蓋蘋果玉露青 ...",
-      "snippet": "還沒喝到這杯聯名限定的甜？ 甜點不一定只能盛在盤裡，也可以化成杯中的雲朵，輕輕停留在唇上。 ☁️#雲朵奶蓋蘋果玉露青透過味覺的反轉再反轉，創造一場甜而不膩的限定體驗，讓每口多一點甜、一點柔軟。 💝大茗門市限定 丨 聯名飲專屬特別活動8/31 前購買 雲朵奶蓋蘋果玉露青掃描聯名飲 ...",
-      "query_used": "site:instagram.com 大茗本位製茶堂 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:10",
-      "social_evidence_id": "SOC-006",
-      "query_id": "SOC-IG-2",
-      "linked_product_ids": [
-        "EVT-BRAND-D2791767"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/daming_tea/",
-      "title": "大茗本位製茶堂 (@daming_tea) • Instagram photos and videos",
-      "snippet": "9,600 Followers, 8 Following, 348 Posts - 大茗本位製茶堂 (@daming_tea) on Instagram: \"\"",
-      "query_used": "site:instagram.com 大茗本位製茶堂 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:10",
-      "social_evidence_id": "SOC-007",
-      "query_id": "SOC-IG-2",
-      "linked_product_ids": [
-        "EVT-BRAND-D2791767"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/reel/Des7Z9XhKX-/",
-      "title": "凱開｜台中美食 台北/台南/韓國旅遊 | 大茗本位製茶堂｜全台門市 大茗這次聯名也太跨界了吧!!! 是女生到韓國必買的verish 把韓國 ...",
-      "snippet": "大茗本位製茶堂｜全台門市 大茗這次聯名也太跨界了吧!!! 是女生到韓國必買的VERISH 把韓國人手一杯的冰美式，結合台灣芒果 香甜果香搭配咖啡的微苦 清爽平衡 喝完也完全不會膩 重點是! 買飲料還有機會抽Verish最新秋冬內衣 ️‍ 省 芒美特調 M｜$79 聯名限定活動 10/20－11/10 購買2杯芒美特調，完成 ...",
-      "query_used": "site:instagram.com 大茗本位製茶堂 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:10",
-      "social_evidence_id": "SOC-008",
-      "query_id": "SOC-IG-2",
-      "linked_product_ids": [
-        "EVT-BRAND-D2791767"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/Dfo5hlqCA4a/",
-      "title": "大茗本位製茶堂 | DAMING × Kiehl's SWEET LIPS ... - Instagram",
-      "snippet": "#大茗本位製茶堂 #Kiehlstw #聖誕甜點派對 #緋紅絲絨可可奶蓋 November 14 tonlin_plaza • Follow More options Like Comment Share Save 5 likes tonlin_plaza 大茗 × Kiehl's #聯名限定飲 11/13 (五)-12/31 (四)｜期間限定💝 🎄 #聖誕甜點派對 🍫 緋紅絲絨可可奶蓋｜M ☕ 絲絨可可歐蕾｜L 🎀 可可聯名飲限量杯套特別活動 購買飲 ...",
-      "query_used": "site:instagram.com 大茗本位製茶堂 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:10",
-      "social_evidence_id": "SOC-009",
-      "query_id": "SOC-IG-2",
-      "linked_product_ids": [
-        "EVT-BRAND-D2791767"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DbIQ0SUzLon/",
-      "title": "大茗本位製茶堂 | #聯名限定飲 #明日開喝 ... - Instagram",
-      "snippet": "🎁大茗 × Kiehl's 丨 聯名飲特別活動7/15－8/31 於大茗全台門市購買聯名飲品，即附 Dessert Meets Lip & Sip 限量杯套。 掃描杯套專屬QR Code，即可預約 Kiehl's 全台專櫃免費體驗 AI 專業肌膚檢測，並帶走價值高達 $1,280 的豪華好禮。",
-      "query_used": "site:instagram.com 大茗本位製茶堂 聯名活動",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95",
-      "captured_at": "2026-12-26 10:47:10",
-      "social_evidence_id": "SOC-010",
-      "query_id": "SOC-IG-2",
-      "linked_product_ids": [
-        "EVT-BRAND-D2791767"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/cocotea.tw/",
-      "title": "CoCo都可 (@cocotea.tw) • Instagram photos and videos",
-      "snippet": "29K Followers, 91 Following, 1,025 Posts - CoCo都可 (@cocotea.tw) on Instagram: \"Co編の日常.ᐟ.ᐟ 喝CoCo記得tag Co編一起玩😝\"",
-      "query_used": "site:instagram.com CoCo都可 聖誕檔期",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F",
-      "captured_at": "2026-12-26 10:47:11",
-      "social_evidence_id": "SOC-011",
-      "query_id": "SOC-IG-3",
-      "linked_product_ids": [
-        "EVT-BRAND-A4545226"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/DR3eJuoiR9u/",
-      "title": "CoCo都可 | 12月是適合可可愛愛的月份 ... - Instagram",
-      "snippet": "12月是適合可可愛愛的月份冀 冀 跟大耳狗喜拿一起買一送一吧~~ #foodpanda X #coco都可 即日起~1/7 溜日焙珍珠奶茶(L) 買一送一 快到foodpanda搜尋CoCo都可 #CoCo都可 #CoCo #foodpanda #外送服務 注意事項： 1.實際活動詳情及辦法以 foodpanda app 及官網結帳頁面顯示為主。 2.CoCo都可保留調整本活動內容之權利。 3 ...",
-      "query_used": "site:instagram.com CoCo都可 聖誕檔期",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F",
-      "captured_at": "2026-12-26 10:47:11",
-      "social_evidence_id": "SOC-012",
-      "query_id": "SOC-IG-3",
-      "linked_product_ids": [
-        "EVT-BRAND-A4545226"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/im______coco/",
-      "title": "都可 (@im______coco) • Instagram photos and videos",
-      "snippet": "544 followers · 1.4K+ following. See photos and videos from friends on Instagram, and discover other accounts you'll love.",
-      "query_used": "site:instagram.com CoCo都可 聖誕檔期",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F",
-      "captured_at": "2026-12-26 10:47:11",
-      "social_evidence_id": "SOC-013",
-      "query_id": "SOC-IG-3",
-      "linked_product_ids": [
-        "EVT-BRAND-A4545226"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/p/Dd_vI9zEzVZ/",
-      "title": "CoCo都可 | 西屯水湳店開幕啦!兩波優惠 ... - Instagram",
-      "snippet": "快揪各路鄉親一起來同歡 📍 CoCo都可 西屯水湳店:台中市西屯區大鵬路25號 ☎️ (04) 2291-0178 📌 活動臨櫃限定 📌 外送平台 / 都可訂 / 門市外送 不適用 📌 活動品項、規格與優惠內容依門市現場 📌開幕期間恕不參與其餘全台優惠",
-      "query_used": "site:instagram.com CoCo都可 聖誕檔期",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F",
-      "captured_at": "2026-12-26 10:47:11",
-      "social_evidence_id": "SOC-014",
-      "query_id": "SOC-IG-3",
-      "linked_product_ids": [
-        "EVT-BRAND-A4545226"
-      ]
-    },
-    {
-      "platform": "Instagram 公開貼文索引",
-      "site_domain": "instagram.com",
-      "url": "https://www.instagram.com/popular/coco%E9%83%BD%E5%8F%AF/",
-      "title": "Coco都可 • 170K reels on Instagram",
-      "snippet": "Watch short videos about coco都可 from people around the world. Coco, Coco's, Cocó And More...",
-      "query_used": "site:instagram.com CoCo都可 聖誕檔期",
-      "search_engine_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F",
-      "captured_at": "2026-12-26 10:47:11",
-      "social_evidence_id": "SOC-015",
-      "query_id": "SOC-IG-3",
-      "linked_product_ids": [
-        "EVT-BRAND-A4545226"
-      ]
-    }
-  ]
+  "posts": []
 }

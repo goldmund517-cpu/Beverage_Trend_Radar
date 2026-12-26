@@ -12,6 +12,7 @@ import html
 import json
 import re
 import sqlite3
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -107,12 +108,40 @@ def collect_google_news_rss():
             "sort_note": "Google News RSS 預設相關性與時間權重排序"
         }
     ]
+    per_brand_targets = [
+        ("B01_MILKSHA", "迷客夏"),
+        ("B02_COCO", "CoCo都可 OR CoCo手搖"),
+        ("B03_MACU", "麻古茶坊"),
+        ("B04_WOOTEA", "五桐號"),
+        ("B05_GUIJI", "龜記"),
+        ("B06_8YAO", "八曜和茶"),
+        ("B07_DAMING", "大茗"),
+        ("B08_DEJHENG", "得正"),
+        ("B09_YIMURI", "一沐日"),
+        ("B10_KEBUKE", "可不可"),
+        ("B11_HECHALOU", "鶴茶樓"),
+        ("B12_WANPO", "萬波"),
+        ("B13_TAOTAO", "先喝道"),
+        ("B14_TRUEDAN", "珍煮丹"),
+        ("B15_NAPTEA", "再睡5分鐘"),
+        ("B16_DAYUNZI", "大苑子"),
+        ("B17_CHINGSHIN", "清心福全"),
+        ("B18_TPTEA", "茶湯會")
+    ]
+    for qid, b_expr in per_brand_targets:
+        queries.append({
+            "query_id": qid,
+            "raw_query": f"({b_expr}) (手搖 OR 飲料 OR 新品 OR 聯名 OR 買一送一 OR 回歸) when:30d",
+            "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant",
+            "sort_note": "逐品牌獨立檢索 (when:30d)"
+        })
 
     collected_records = []
     seen_links = set()
     query_execution_logs = []
 
     for q in queries:
+        time.sleep(0.4)
         encoded_q = urllib.parse.quote(q["raw_query"])
         rss_url = f"https://news.google.com/rss/search?q={encoded_q}&hl={q['hl']}&gl={q['gl']}&ceid={q['ceid']}"
         try:

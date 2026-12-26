@@ -28,6 +28,8 @@ NEWS_EVENTS_PATH = DATA_DIR / "news_events_data.json"
 VERIFIED_PTT_PATH = DATA_DIR / "verified_ptt_data.json"
 VERIFIED_YT_PATH = DATA_DIR / "verified_youtube_data.json"
 VERIFIED_SOCIAL_PATH = DATA_DIR / "verified_social_index_data.json"
+VERIFIED_TRENDS_PATH = DATA_DIR / "verified_google_trends.json"
+VERIFIED_OFFICIAL_PATH = DATA_DIR / "verified_brand_official.json"
 OUTPUT_PRODUCTS_PATH = DATA_DIR / "verified_products_data.json"
 SNAPSHOT_HISTORY_PATH = DATA_DIR / "score_snapshot_history.json"
 
@@ -382,6 +384,17 @@ def build_product_catalog():
             social_posts = soc_payload.get("posts", [])
             social_meta = soc_payload.get("collection_metadata", {})
 
+    trends_intents = {}
+    if VERIFIED_TRENDS_PATH.exists():
+        with open(VERIFIED_TRENDS_PATH, "r", encoding="utf-8") as f:
+            trends_intents = json.load(f).get("brand_search_intents", {})
+
+    official_brands = {}
+    if VERIFIED_OFFICIAL_PATH.exists():
+        with open(VERIFIED_OFFICIAL_PATH, "r", encoding="utf-8") as f:
+            for ob in json.load(f).get("brands", []):
+                official_brands[ob.get("brand", "")] = ob
+
     news_by_id = {}
     for r in news_data.get("records", []):
         if not r.get("publisher_name"):
@@ -635,11 +648,28 @@ def build_product_catalog():
             if b_short in s.get("title", "") or b_short in s.get("snippet", "")
         ]
 
-        # 生成動態摘要
+        # 生成動態摘要（納入 Google 台灣搜尋意圖與官網補充資訊）
+        matched_intents = []
+        for tk, tlist in trends_intents.items():
+            if b_short in tk or tk in p["brand"]:
+                matched_intents = tlist[:5]
+                break
+        intent_note = f"｜🔍 台灣熱搜聯想：{('、'.join(matched_intents))}" if matched_intents else ""
+
+        matched_official = None
+        for ok, oobj in official_brands.items():
+            if (b_short in ok or ok in p["brand"]) and oobj.get("recent_titles"):
+                matched_official = oobj
+                break
+        official_note = (
+            f"｜🏠 官網最新公告：{matched_official['recent_titles'][0]}"
+            if matched_official else ""
+        )
+
         media_summary = (
-            f"當期共有 {len(focused_objs)} 筆專文（涵蓋 {len(unique_focused_publishers)} 家獨立媒體）＋ {len(roundup_objs)} 筆跨品牌合集提及：{p['product_name']}。"
+            f"當期共有 {len(focused_objs)} 筆專文（涵蓋 {len(unique_focused_publishers)} 家獨立媒體）＋ {len(roundup_objs)} 筆跨品牌合集提及：{p['product_name']}。{intent_note}{official_note}"
             if all_news_objs else
-            f"本期無商業新聞專文報導，純由 PTT 飲料板消費者自發討論揭露。"
+            f"本期無商業新聞專文報導，純由 PTT 消費者自發討論揭露。{intent_note}"
         )
         if cur_ptt_objs:
             consumer_summary = f"當期 30 天內於 PTT 飲料板檢出 {len(cur_ptt_objs)} 篇直接討論（含最新一篇「{cur_ptt_objs[0]['raw_original'].get('title', '')}」），已計入消費者討論分。"

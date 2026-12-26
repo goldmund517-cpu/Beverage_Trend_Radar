@@ -526,37 +526,44 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
     if m_prev:
         prev_page_url = "https://www.ptt.cc" + m_prev.group(1)
         print(f"[PTT 採集] 2. 正在讀取 PTT Drink 板上頁列表 ({prev_page_url})...")
-        time.sleep(0.4)
+        time.sleep(0.35)
         prev_html = fetch_html(prev_page_url)
         candidate_entries.extend(parse_ptt_list_page(prev_html, f"PTT Drink 板上頁列表 ({m_prev.group(1)})"))
+        m_prev2 = re.search(r'<a class="btn wide" href="(/bbs/Drink/index\d+\.html)">[^<]*上頁</a>', prev_html)
+        if m_prev2:
+            prev2_url = "https://www.ptt.cc" + m_prev2.group(1)
+            print(f"[PTT 採集] 2b. 正在讀取 PTT Drink 板第 3 頁列表 ({prev2_url})...")
+            time.sleep(0.35)
+            prev2_html = fetch_html(prev2_url)
+            candidate_entries.extend(parse_ptt_list_page(prev2_html, f"PTT Drink 板第 3 頁 ({m_prev2.group(1)})"))
 
-    default_brands = ["迷客夏", "CoCo", "龜記", "麻古", "大茗"]
+    default_brands = ["迷客夏", "CoCo", "龜記", "麻古", "大茗", "五桐號", "可不可", "八曜和茶"]
     search_queries = []
     for b in (dynamic_brands or []) + default_brands:
         short_b = b.split(" ")[0].replace("都可", "").replace("茶坊", "").replace("茗品", "").replace("本位製茶堂", "").replace("熟成紅茶", "").replace("島嶼紅茶", "")
         if short_b and short_b not in search_queries:
             search_queries.append(short_b)
-        if len(search_queries) >= 6:
+        if len(search_queries) >= 8:
             break
     search_logs = []
     for sq in search_queries:
         sq_url = f"https://www.ptt.cc/bbs/Drink/search?q={urllib.parse.quote(sq)}"
         print(f"[PTT 採集] 3. 正在檢索 PTT Drink 板關鍵字「{sq}」 ({sq_url})...")
-        time.sleep(0.4)
+        time.sleep(0.35)
         try:
             sq_html = fetch_html(sq_url)
             sq_entries = parse_ptt_list_page(sq_html, f"PTT Drink 板關鍵字搜尋：q={sq}")
-            top_sq = sq_entries[:3]
+            top_sq = sq_entries[:4]
             search_logs.append({
                 "keyword": sq,
                 "search_url": sq_url,
                 "total_entries_on_first_page": len(sq_entries),
                 "top_3_Latest_titles_found": [
                     {"title": e["list_title"], "date": e["list_date"], "url": e["url"]}
-                    for e in top_sq
+                    for e in top_sq[:3]
                 ]
             })
-            candidate_entries.extend(top_sq[:2])
+            candidate_entries.extend(top_sq)
         except Exception as e:
             search_logs.append({
                 "keyword": sq,
@@ -564,22 +571,23 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
                 "error": str(e)
             })
 
-    # 4. 跨板補充採集：Lifeismoney（省錢板）、CVS（超商板）、C_Chat（動漫聯名）
+    # 4. 跨板補充採集：Lifeismoney（省錢板）、CVS（超商板）、C_Chat（動漫聯名）、Food（美食板）
     cross_boards = [
         ("Lifeismoney", "省錢板"),
         ("CVS", "超商板"),
-        ("C_Chat", "西洽板")
+        ("C_Chat", "西洽板"),
+        ("Food", "美食板")
     ]
     for board_code, board_label in cross_boards:
-        for sq in search_queries[:4]:
+        for sq in search_queries[:5]:
             cb_url = f"https://www.ptt.cc/bbs/{board_code}/search?q={urllib.parse.quote(sq)}"
             print(f"[PTT 跨板] 正在檢索 {board_label} ({board_code}) 關鍵字「{sq}」...")
-            time.sleep(0.35)
+            time.sleep(0.3)
             try:
                 cb_html = fetch_html(cb_url)
                 cb_entries = parse_ptt_list_page(cb_html, f"PTT {board_label} ({board_code}) 搜尋：q={sq}")
-                # 只保留標題或關鍵字確實與手搖飲品牌相關的貼文
-                matched_cb = [e for e in cb_entries if detect_brands_in_text(e["list_title"])][:2]
+                # 只保留標題確實與手搖飲品牌相關的貼文
+                matched_cb = [e for e in cb_entries if detect_brands_in_text(e["list_title"])][:3]
                 search_logs.append({
                     "keyword": f"[{board_code}] {sq}",
                     "search_url": cb_url,
@@ -604,7 +612,7 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
             seen_urls.add(entry["url"])
             unique_candidates.append(entry)
 
-    target_candidates = unique_candidates[:34]
+    target_candidates = unique_candidates[:80]
     collected_articles = []
     for idx, entry in enumerate(target_candidates, 1):
         print(f"  -> [{idx}/{len(target_candidates)}] 擷取單篇內文與推噓文: {entry['list_title']} ({entry['url']})")
