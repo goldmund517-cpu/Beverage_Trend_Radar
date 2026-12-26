@@ -9,7 +9,7 @@
         "query_string": "龜記茗品 聯名活動 開箱",
         "search_url": "https://www.youtube.com/results?search_query=%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 4
       },
       {
         "query_id": "YT-Q2",
@@ -332,10 +332,10 @@
       ]
     },
     {
-      "video_id": "hgBn1MXqAs4",
-      "url": "https://www.youtube.com/watch?v=hgBn1MXqAs4",
-      "title": "【美食特搜】咖啡手搖飲新品開箱！星巴克、萬波、麻古茶坊、春陽茶事必喝新口味",
-      "channel_name": "LOOKin美人時髦話題網",
+      "video_id": "-Jm2C3LpyZA",
+      "url": "https://www.youtube.com/watch?v=-Jm2C3LpyZA",
+      "title": "【2022草莓季】IG話題草莓蛋糕開箱！星巴克甜點、好市多新品好吃嗎？鶴茶樓滿滿17顆的草莓甘露太爽了吧！（星巴克、好市多、Mister donut、鶴茶樓、五桐號）",
+      "channel_name": "錢錢的避雷針",
       "published_time_text": "4 年前",
       "view_count_text": "觀看次數：6,280次",
       "view_count_numeric": 6280,
@@ -343,9 +343,9 @@
       "query_used": "台灣 手搖飲 新品 開箱 2026",
       "captured_at": "2026-12-26 10:47:07",
       "yt_evidence_id": "YT-018",
-      "query_id": "YT-Q5",
+      "query_id": "YT-Q4",
       "linked_product_ids": [
-        "GENERAL"
+        "EVT-BRAND-B19BABD1"
       ]
     },
     {
