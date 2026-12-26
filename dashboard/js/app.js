@@ -7,7 +7,7 @@
 // ============================================================================
 
 const verifiedProductsPayload = {
-  "generated_at": "2026-12-26T10:47:16+08:00",
+  "generated_at": "2026-12-26T10:54:41+08:00",
   "model_metadata": {
     "model_version": "v0.1-trial",
     "rolling_window_days": 30,
@@ -89,7 +89,7 @@ const verifiedProductsPayload = {
   "crawl_batches": [
     {
       "batch_id": "BATCH-20261226-SCORE",
-      "executed_at": "2026-12-26 10:47:16",
+      "executed_at": "2026-12-26 10:54:41",
       "source_pipeline": "動態滾動 30 天計分引擎 (v0.1-trial)",
       "query_scope": "滾動觀察窗 2026-11-26 ~ 2026-12-26 + 敏感度測試",
       "records_collected": "自動歸納 24 項單品／系列／活動並產出分數與快照",
@@ -113,7 +113,7 @@ const verifiedProductsPayload = {
     },
     {
       "batch_id": "BATCH-20261226-GNEWS",
-      "executed_at": "2026-12-26 10:47:16",
+      "executed_at": "2026-12-26 10:54:41",
       "source_pipeline": "Google News RSS 台灣手搖飲新品與品牌檢索 (when:30d)",
       "query_scope": "Q1 (手搖飲新品/聯名/買一送一 30d) + Q2 (連鎖品牌新品 30d)",
       "records_collected": "依連結去重保存 140 筆新聞紀錄",
@@ -124,7 +124,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-A4545226",
       "entity_type": "單品",
-      "launch_stage": "📌 延續觀察期（上市 29 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 30 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "CoCo都可",
       "brand_short": "CoCo",
@@ -1139,13 +1139,13 @@ const verifiedProductsPayload = {
           "published_at_raw": "Thu, 17 Dec 2026 08:00:00 GMT",
           "source_platform": "Google News RSS",
           "source_role": "media",
-          "source_media": "網路溫度計 DailyView",
-          "source_media_home": "https://dailyview.tw",
-          "rss_title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題 - 網路溫度計 DailyView",
-          "clean_title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題",
-          "rss_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVcTJTNXB4QnhWaUR5TzQzdEtXR0JSVDdlTlFEYllmcGR3VW1vcmtlWWNXZDR6OFJHcUxIckoxeVNfZDVlUUJadlVhOVJJWWxjWmx3?oc=5",
-          "rss_description_text": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題 網路溫度計 DailyView",
-          "brand_detected": "多品牌提及（五桐號、CoCo都可、萬波）",
+          "source_media": "風傳媒",
+          "source_media_home": "https://www.storm.mg",
+          "rss_title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理 - 風傳媒",
+          "clean_title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理",
+          "rss_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lQVZVUlFTakFBQ3hXSmxWMUg4TGhDSkk1aDZOMDRwTUdkcGt0bTlGMXhyb3FMZFoxT1RrLW1uUTA3RlYycjJhRXJmQVNPSDI4?oc=5",
+          "rss_description_text": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理 風傳媒",
+          "brand_detected": "多品牌提及（CoCo都可、麻古茶坊、可不可）",
           "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
           "parse_status": "多商品或合集報導",
           "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
@@ -1154,8 +1154,8 @@ const verifiedProductsPayload = {
           "social_engagement": "未取得（新聞來源無社群互動數）",
           "sentiment_and_intent": "未取得（未爬取消費者留言）",
           "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "網路溫度計 DailyView",
-          "title_clean": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題"
+          "publisher_name": "風傳媒",
+          "title_clean": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理"
         },
         {
           "evidence_id": "GNEWS-069",
@@ -1577,8 +1577,6 @@ const verifiedProductsPayload = {
           ]
         }
       ],
-      "current_official_social_ids": [],
-      "current_official_social_posts": [],
       "annotated_ptt_evidence": [
         {
           "ptt_evidence_id": "PTT-DRINK-021",
@@ -6399,485 +6397,7 @@ const verifiedProductsPayload = {
             "EVT-BRAND-D2791767"
           ]
         }
-      },
-      "resolved_focused_news": [
-        {
-          "evidence_id": "GNEWS-001",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-24 12:13:48",
-          "published_at_raw": "Thu, 24 Dec 2026 04:13:48 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "品傳媒",
-          "source_media_home": "https://pinnews.com.tw",
-          "rss_title": "大茗×帕比順順元旦聯名開賣 草莓芭樂手搖79元起 周邊249元起 - 品傳媒",
-          "clean_title": "大茗×帕比順順元旦聯名開賣 草莓芭樂手搖79元起 周邊249元起",
-          "rss_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vX2RZZGJ5VHY3cFhBczdCWlJPSXV5Rjc2ZGlvcHRPVHhZaldJbUNFN2J3djQyWmdoeTBSbUZIdEs4N0hvMTRTaWlFbXVUS0E?oc=5",
-          "rss_description_text": "大茗×帕比順順元旦聯名開賣 草莓芭樂手搖79元起 周邊249元起 品傳媒",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "品傳媒",
-          "title_clean": "大茗×帕比順順元旦聯名開賣 草莓芭樂手搖79元起 周邊249元起"
-        },
-        {
-          "evidence_id": "GNEWS-009",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-23 11:20:00",
-          "published_at_raw": "Wed, 23 Dec 2026 03:20:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "Niusnews妞新聞",
-          "source_media_home": "https://www.niusnews.com",
-          "rss_title": "大茗 × 帕比順順元旦聯名！草莓紅心芭樂手搖、5款療癒周邊可愛登場 - Niusnews妞新聞",
-          "clean_title": "大茗 × 帕比順順元旦聯名！草莓紅心芭樂手搖、5款療癒周邊可愛登場",
-          "rss_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xN05RX0lhRWI3VlFyc1RFeGhDTlNYVEJoMjdWdzVHTDVyUkh6QUljdzdKWVM4MUlsY2RDb21KbHc1YXVIdXJrTDEwMA?oc=5",
-          "rss_description_text": "大茗 × 帕比順順元旦聯名！草莓紅心芭樂手搖、5款療癒周邊可愛登場 Niusnews妞新聞",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "Niusnews妞新聞",
-          "title_clean": "大茗 × 帕比順順元旦聯名！草莓紅心芭樂手搖、5款療癒周邊可愛登場"
-        },
-        {
-          "evidence_id": "GNEWS-016",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-23 06:00:00",
-          "published_at_raw": "Tue, 22 Dec 2026 22:00:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "WalkerLand 窩客島",
-          "source_media_home": "https://www.walkerland.com.tw",
-          "rss_title": "大茗聯名帕比順順！元旦限時31天「草莓奶綠」搭紅心芭樂奶蓋開賣，滿299元再送紅包袋快衝|美食 - WalkerLand 窩客島",
-          "clean_title": "大茗聯名帕比順順！元旦限時31天「草莓奶綠」搭紅心芭樂奶蓋開賣，滿299元再送紅包袋快衝|美食",
-          "rss_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yU1JIYWctN25CUlY3bGsxZDl1V0ZsYnB5UDlCa1FmV0NqN2xZRWxMYjJaMWlLMFBuM0JqS0taVndNU0l5R2oxLUJDdlQ3Nlo2Zi1Gbm02NnRmUkhBZ0E?oc=5",
-          "rss_description_text": "大茗聯名帕比順順！元旦限時31天「草莓奶綠」搭紅心芭樂奶蓋開賣，滿299元再送紅包袋快衝|美食 WalkerLand 窩客島",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認候選：草莓奶綠（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "WalkerLand 窩客島",
-          "title_clean": "大茗聯名帕比順順！元旦限時31天「草莓奶綠」搭紅心芭樂奶蓋開賣，滿299元再送紅包袋快衝|美食"
-        },
-        {
-          "evidence_id": "GNEWS-020",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "query_string": "(手搖飲 OR 手搖杯) (新品 OR 新上市 OR 聯名 OR 買一送一) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 19:00:00",
-          "published_at_raw": "Tue, 22 Dec 2026 11:00:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "上報Up Media",
-          "source_media_home": "https://www.upmedia.mg",
-          "rss_title": "大茗 ×「帕比順順 SUNSUN」聯名元旦登場！4 款周邊加價購搶先看 草莓紅心芭樂手搖飲新上市 - 上報Up Media",
-          "clean_title": "大茗 ×「帕比順順 SUNSUN」聯名元旦登場！4 款周邊加價購搶先看 草莓紅心芭樂手搖飲新上市",
-          "rss_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMLXZmVWtPTDNrYmVaWGlKajNiQWF6Sm9BbXhkdGpyTkdkN3dJY0R2TS1EWm9WTktMUWJKaGhtOWEzYlNIazl0MFpCd1gyUlZQTVVOcUhIY1BqZDg?oc=5",
-          "rss_description_text": "大茗 ×「帕比順順 SUNSUN」聯名元旦登場！4 款周邊加價購搶先看 草莓紅心芭樂手搖飲新上市 上報Up Media",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認候選：帕比順順 SUNSUN（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "上報Up Media",
-          "title_clean": "大茗 ×「帕比順順 SUNSUN」聯名元旦登場！4 款周邊加價購搶先看 草莓紅心芭樂手搖飲新上市"
-        },
-        {
-          "evidence_id": "GNEWS-021",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "query_string": "(手搖飲 OR 手搖杯) (新品 OR 新上市 OR 聯名 OR 買一送一) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 17:57:00",
-          "published_at_raw": "Tue, 22 Dec 2026 09:57:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "ETtoday旅遊雲",
-          "source_media_home": "https://travel.ettoday.net",
-          "rss_title": "大茗推《帕比順順》聯名絨毛周邊　草莓芭樂3款飲品同步上市 - ETtoday旅遊雲",
-          "clean_title": "大茗推《帕比順順》聯名絨毛周邊　草莓芭樂3款飲品同步上市",
-          "rss_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DcjVfUDh5aW5rZTdYdERrSm9ST3FZXzB3UnV1NjBTRzZVUlk0dGRvTXNkaTh6Z3NkMXE4aHh4Ymo5a0Z4RThaalFrM0hDdnJNeHYtVkFRd2Q3QdIBT0FVX3lxTE56WXR4SUNqUkRpTWFVbFZHRy1wMWlCTGNLZVA1MjZmNXFVelVnakpUX0pTNG5MNWkwYnVJQ3VDakVCcGlvR0FuTlA4TGQxTDA?oc=5",
-          "rss_description_text": "大茗推《帕比順順》聯名絨毛周邊 草莓芭樂3款飲品同步上市 ETtoday旅遊雲",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "ETtoday旅遊雲",
-          "title_clean": "大茗推《帕比順順》聯名絨毛周邊　草莓芭樂3款飲品同步上市"
-        },
-        {
-          "evidence_id": "GNEWS-022",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 17:44:08",
-          "published_at_raw": "Tue, 22 Dec 2026 09:44:08 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "尋夢園聊天室",
-          "source_media_home": "https://ek21.com",
-          "rss_title": "手搖控元旦開搶！大茗聯名日本帕比順順、草莓芭樂新飲五款周邊登場- 尋夢新聞 - 尋夢園聊天室",
-          "clean_title": "手搖控元旦開搶！大茗聯名日本帕比順順、草莓芭樂新飲五款周邊登場- 尋夢新聞",
-          "rss_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OUUNJZ0dVYlQyblliQTFXUERzNjZJZVVmVU1mY1BXOEMtNGVfbVl1MHVqMzYxQ2N6aWRBcjRoX1IxejRhdzdfVS1IZDJkNmFYdlRpYjNUVzVNQQ?oc=5",
-          "rss_description_text": "手搖控元旦開搶！大茗聯名日本帕比順順、草莓芭樂新飲五款周邊登場- 尋夢新聞 尋夢園聊天室",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "尋夢園聊天室",
-          "title_clean": "手搖控元旦開搶！大茗聯名日本帕比順順、草莓芭樂新飲五款周邊登場- 尋夢新聞"
-        },
-        {
-          "evidence_id": "GNEWS-023",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 17:40:00",
-          "published_at_raw": "Tue, 22 Dec 2026 09:40:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "食尚玩家",
-          "source_media_home": "https://supertaste.tvbs.com.tw",
-          "rss_title": "大茗聯名最Q「帕比順順」！草莓ｘ紅心芭樂手搖，大臉絨毛杯袋、卡套５周邊 - 食尚玩家",
-          "clean_title": "大茗聯名最Q「帕比順順」！草莓ｘ紅心芭樂手搖，大臉絨毛杯袋、卡套５周邊",
-          "rss_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBySFZZOFlYQ0NjaEhLdE9aUFlFRUYwTGQxYTVBZWRYRW82cWRnakloZ2g1QkZzY240clhyMFUzNkV4dV94ZElYYVlIN1R4RHNoYkxyag?oc=5",
-          "rss_description_text": "大茗聯名最Q「帕比順順」！草莓ｘ紅心芭樂手搖，大臉絨毛杯袋、卡套５周邊 食尚玩家",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認候選：帕比順順（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "食尚玩家",
-          "title_clean": "大茗聯名最Q「帕比順順」！草莓ｘ紅心芭樂手搖，大臉絨毛杯袋、卡套５周邊"
-        },
-        {
-          "evidence_id": "GNEWS-025",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 16:44:00",
-          "published_at_raw": "Tue, 22 Dec 2026 08:44:00 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "女人我最大",
-          "source_media_home": "https://woman.tvbs.com.tw",
-          "rss_title": "大茗×帕比順順聯名1/1開賣！SUNSUN絨毛杯套等5大周邊必買，草莓×紅心芭樂手搖新品登場 - 女人我最大",
-          "clean_title": "大茗×帕比順順聯名1/1開賣！SUNSUN絨毛杯套等5大周邊必買，草莓×紅心芭樂手搖新品登場",
-          "rss_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZ3h2ZFd2d1BkN3AwYnM0bjdBaFZ6WnZxZTlILUlPLW04eS1mZVhPY1JzS0pPNnhGQ0Y0UUZaeG91d2dKS05XXzRBMjE4UDJSbFU4?oc=5",
-          "rss_description_text": "大茗×帕比順順聯名1/1開賣！SUNSUN絨毛杯套等5大周邊必買，草莓×紅心芭樂手搖新品登場 女人我最大",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "女人我最大",
-          "title_clean": "大茗×帕比順順聯名1/1開賣！SUNSUN絨毛杯套等5大周邊必買，草莓×紅心芭樂手搖新品登場"
-        }
-      ],
-      "resolved_roundup_news": [
-        {
-          "evidence_id": "GNEWS-011",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "query_string": "(手搖飲 OR 手搖杯) (新品 OR 新上市 OR 聯名 OR 買一送一) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-23 10:02:17",
-          "published_at_raw": "Wed, 23 Dec 2026 02:02:17 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "udn 女子漾",
-          "source_media_home": "https://woman.udn.com",
-          "rss_title": "草莓季手搖飲推薦！大茗聯名帕比順順、五桐號推可爾必思粉粿 - udn 女子漾",
-          "clean_title": "草莓季手搖飲推薦！大茗聯名帕比順順、五桐號推可爾必思粉粿",
-          "rss_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlZFT3dHVWptVVlHWktTMUY2ZVRLSjhCeDY5SjhSMms3RnJXUS01MnVtSlNENlpvbTgzekRwbHNKVVFoWnRSNTBJckg4SUFQZ1dheVI5c0l6UXVOZG1kOEhITGVMRk1NTndZNEc5dXg5dWFrNlVvMFlFa2d3M25UOEp4UdIBYkFVX3lxTFA0ZTAwRmpLZ0NXTW5SOHNNQ0FZNmpIQ2ticXBLYnpPSlg2V29vNFlJWFZOVVl6TjNmLXB1T01BQWF2UkIxaGVXOWtUeWtlXzZDc202a25hWUhlOFIzMHJTb1Vn?oc=5",
-          "rss_description_text": "草莓季手搖飲推薦！大茗聯名帕比順順、五桐號推可爾必思粉粿 udn 女子漾",
-          "brand_detected": "多品牌提及（五桐號、大茗）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "udn 女子漾",
-          "title_clean": "草莓季手搖飲推薦！大茗聯名帕比順順、五桐號推可爾必思粉粿"
-        },
-        {
-          "evidence_id": "GNEWS-026",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 16:37:42",
-          "published_at_raw": "Tue, 22 Dec 2026 08:37:42 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "NOWnews今日新聞",
-          "source_media_home": "https://www.nownews.com",
-          "rss_title": "大茗帕比順順絨毛杯袋、飲料架！草莓芭樂開喝 龜記GD愛貓第2波 | 美食旅遊 | 生活 - NOWnews今日新聞",
-          "clean_title": "大茗帕比順順絨毛杯袋、飲料架！草莓芭樂開喝 龜記GD愛貓第2波 | 美食旅遊 | 生活",
-          "rss_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hVG1XUm12LVJUVFlrOVBhQmJZRW5KVXJGblBiRlp5azN3OTkwV1A2TW43YlFRWkg3bjhWc1gyeWtHZExsWllvQ2dKZS0?oc=5",
-          "rss_description_text": "大茗帕比順順絨毛杯袋、飲料架！草莓芭樂開喝 龜記GD愛貓第2波 | 美食旅遊 | 生活 NOWnews今日新聞",
-          "brand_detected": "多品牌提及（龜記、大茗）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "NOWnews今日新聞",
-          "title_clean": "大茗帕比順順絨毛杯袋、飲料架！草莓芭樂開喝 龜記GD愛貓第2波 | 美食旅遊 | 生活"
-        },
-        {
-          "evidence_id": "GNEWS-013",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-23 09:37:24",
-          "published_at_raw": "Wed, 23 Dec 2026 01:37:24 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "udnSTYLE",
-          "source_media_home": "https://style.udn.com",
-          "rss_title": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣 - udnSTYLE",
-          "clean_title": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣",
-          "rss_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xTXo0Znlid2xsNFpWQVFYUWNUOTVHZTl4RXlxbzd2cGdmeUlKVkxPR0JSTjF6U0hxTHRoNjdoZzZKVDhpU2l0ZVpkdG9CYzV4RkVaSUZhZDVfUXY4aDF1VzZB?oc=5",
-          "rss_description_text": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣 udnSTYLE",
-          "brand_detected": "多品牌提及（龜記、大茗）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "udnSTYLE",
-          "title_clean": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣"
-        },
-        {
-          "evidence_id": "GNEWS-014",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-23 08:43:08",
-          "published_at_raw": "Wed, 23 Dec 2026 00:43:08 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "udnSTYLE",
-          "source_media_home": "https://style.udn.com",
-          "rss_title": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣 - udnSTYLE",
-          "clean_title": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣",
-          "rss_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VcmZOQW83c0trRmd6NlNnSjdlWE5kU3lpb1MyRjVreE02cHRYUE96anVsZnFhWjhQbHpsX0s0SDc4a2ZMQ1BQcXV1bno1b1p2VzBUY1JGNlJuaTk1UEFHdzl3?oc=5",
-          "rss_description_text": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣 udnSTYLE",
-          "brand_detected": "多品牌提及（龜記、大茗）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "udnSTYLE",
-          "title_clean": "大茗×SUNSUN「5款聯名周邊」太可愛 龜記「ZO&FRIENDS」第二波開賣"
-        },
-        {
-          "evidence_id": "GNEWS-018",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 22:50:21",
-          "published_at_raw": "Tue, 22 Dec 2026 14:50:21 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "CMoney",
-          "source_media_home": "https://www.cmoney.tw",
-          "rss_title": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣 - CMoney",
-          "clean_title": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣",
-          "rss_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yWmM1X0o1NVluZFFyeGNjVXd3MTJtLTNXZkpsXzB4ckRHR08xWTRjNUZIMnk1VzlVZjhtTjZ0eXUwb19zTy1aNnhERTkwNGZqVzNBcDNXeTI?oc=5",
-          "rss_description_text": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣 CMoney",
-          "brand_detected": "多品牌提及（龜記、大茗）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "CMoney",
-          "title_clean": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣"
-        },
-        {
-          "evidence_id": "GNEWS-019",
-          "query_id": "Q2_TW_BRANDS",
-          "query_string": "(迷客夏 OR 得正 OR 一沐日 OR 五桐號 OR 龜記 OR 八曜和茶 OR 大茗 OR CoCo OR 麻古茶坊) (新品 OR 推出 OR 開賣 OR 聯名) when:30d",
-          "captured_at": "2026-12-24 06:59:56",
-          "published_at": "2026-12-22 22:47:36",
-          "published_at_raw": "Tue, 22 Dec 2026 14:47:36 GMT",
-          "source_platform": "Google News RSS",
-          "source_role": "media",
-          "source_media": "UDN",
-          "source_media_home": "https://udn.com",
-          "rss_title": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣 - UDN",
-          "clean_title": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣",
-          "rss_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wVV9zSFpLRmFUdVUyWG83aGFCSHNKV0ZTelgtTDUzY2d1Rkp2N3I1OC11bWNsVlBBWV92YzR0eWZORVR4bzdKNzBvazFVLUhYSFk2QU9R0gFWQVVfeXFMTzBVX3NIWktGYVR1VTJYbzdoYUJIc0pXRlN6WC1MNTNjZ3VGSnY3cjU4LXVtY2xWUEFZX3ZjNHR5Zk5FVHhvN0o3MG9rMVUtSFhIWTZBT1E?oc=5",
-          "rss_description_text": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣 UDN",
-          "brand_detected": "多品牌提及（龜記、大茗）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導",
-          "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
-          "article_body_fetched": false,
-          "price_from_article": "未取得（RSS 不含內文價格）",
-          "social_engagement": "未取得（新聞來源無社群互動數）",
-          "sentiment_and_intent": "未取得（未爬取消費者留言）",
-          "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "UDN",
-          "title_clean": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣"
-        }
-      ],
-      "resolved_current_ptt": [],
-      "resolved_recent_push_ptt": [],
-      "resolved_historical_ptt": [],
-      "resolved_youtube_videos": [
-        {
-          "video_id": "LhZPNLdsieg",
-          "url": "https://www.youtube.com/watch?v=LhZPNLdsieg",
-          "title": "【草莓季開箱】飲料店×甜點店的新作太犯規！每一口都是戀愛感🍓💕 Drinkstore 水雲朵、大茗本位製茶堂、1%bakery、傳遞幸福法式甜點",
-          "channel_name": "好食少女",
-          "published_time_text": "11 個月前",
-          "view_count_text": "觀看次數：385次",
-          "view_count_numeric": 385,
-          "duration_text": "10:32",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-010",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "4UQ1fj3EGqs",
-          "url": "https://www.youtube.com/watch?v=4UQ1fj3EGqs",
-          "title": "【完整版】台中網美的最愛女生一定要知道飲料店！#大茗本位製茶堂 #大茗 #酪梨奶蓋紅玉 #蘋果玉露青 #烤蕎麥凍奶青 #台中美食 #美食推薦 #yobro",
-          "channel_name": "好奇",
-          "published_time_text": "2 年前",
-          "view_count_text": "觀看次數：1,073次",
-          "view_count_numeric": 1073,
-          "duration_text": "1:30",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-011",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "CS1oVEbehLw",
-          "url": "https://www.youtube.com/watch?v=CS1oVEbehLw",
-          "title": "「對你/妳而言，怎樣才算是滿分的飲料?」【大茗形象影片】",
-          "channel_name": "大茗本位製茶堂",
-          "published_time_text": "2 年前",
-          "view_count_text": "觀看次數：311次",
-          "view_count_numeric": 311,
-          "duration_text": "1:02",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-012",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "ChNFZlI2ljM",
-          "url": "https://www.youtube.com/watch?v=ChNFZlI2ljM",
-          "title": "這杯是今年最好喝的果茶！大茗開箱",
-          "channel_name": "厭世甜點店",
-          "published_time_text": "3 年前",
-          "view_count_text": "觀看次數：112,748次",
-          "view_count_numeric": 112748,
-          "duration_text": "19:46",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-013",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "aN4HkZoU-2g",
-          "url": "https://www.youtube.com/watch?v=aN4HkZoU-2g",
-          "title": "大茗全品項開箱！一次喝37杯！私心推薦哪幾杯？我們的寶藏手搖！酪梨奶蓋好喝嗎？只有大茗才有的蕎麥凍？我們最愛的品項？這杯有洨味不要點！！｜內內",
-          "channel_name": "內內 Nene",
-          "published_time_text": "3 年前",
-          "view_count_text": "觀看次數：99,356次",
-          "view_count_numeric": 99356,
-          "duration_text": "26:02",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-014",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        }
-      ],
-      "resolved_social_posts": []
+      ]
     },
     {
       "product_id": "PROD-EVT-BRAND-7A229923",
@@ -7666,13 +7186,13 @@ const verifiedProductsPayload = {
           "published_at_raw": "Thu, 17 Dec 2026 08:00:00 GMT",
           "source_platform": "Google News RSS",
           "source_role": "media",
-          "source_media": "網路溫度計 DailyView",
-          "source_media_home": "https://dailyview.tw",
-          "rss_title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題 - 網路溫度計 DailyView",
-          "clean_title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題",
-          "rss_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVcTJTNXB4QnhWaUR5TzQzdEtXR0JSVDdlTlFEYllmcGR3VW1vcmtlWWNXZDR6OFJHcUxIckoxeVNfZDVlUUJadlVhOVJJWWxjWmx3?oc=5",
-          "rss_description_text": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題 網路溫度計 DailyView",
-          "brand_detected": "多品牌提及（五桐號、CoCo都可、萬波）",
+          "source_media": "風傳媒",
+          "source_media_home": "https://www.storm.mg",
+          "rss_title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理 - 風傳媒",
+          "clean_title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理",
+          "rss_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lQVZVUlFTakFBQ3hXSmxWMUg4TGhDSkk1aDZOMDRwTUdkcGt0bTlGMXhyb3FMZFoxT1RrLW1uUTA3RlYycjJhRXJmQVNPSDI4?oc=5",
+          "rss_description_text": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理 風傳媒",
+          "brand_detected": "多品牌提及（CoCo都可、麻古茶坊、可不可）",
           "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
           "parse_status": "多商品或合集報導",
           "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
@@ -7681,8 +7201,8 @@ const verifiedProductsPayload = {
           "social_engagement": "未取得（新聞來源無社群互動數）",
           "sentiment_and_intent": "未取得（未爬取消費者留言）",
           "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "網路溫度計 DailyView",
-          "title_clean": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題"
+          "publisher_name": "風傳媒",
+          "title_clean": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理"
         },
         {
           "evidence_id": "GNEWS-069",
@@ -8750,13 +8270,13 @@ const verifiedProductsPayload = {
           "published_at_raw": "Thu, 17 Dec 2026 08:00:00 GMT",
           "source_platform": "Google News RSS",
           "source_role": "media",
-          "source_media": "網路溫度計 DailyView",
-          "source_media_home": "https://dailyview.tw",
-          "rss_title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題 - 網路溫度計 DailyView",
-          "clean_title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題",
-          "rss_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVcTJTNXB4QnhWaUR5TzQzdEtXR0JSVDdlTlFEYllmcGR3VW1vcmtlWWNXZDR6OFJHcUxIckoxeVNfZDVlUUJadlVhOVJJWWxjWmx3?oc=5",
-          "rss_description_text": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題 網路溫度計 DailyView",
-          "brand_detected": "多品牌提及（五桐號、CoCo都可、萬波）",
+          "source_media": "風傳媒",
+          "source_media_home": "https://www.storm.mg",
+          "rss_title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理 - 風傳媒",
+          "clean_title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理",
+          "rss_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lQVZVUlFTakFBQ3hXSmxWMUg4TGhDSkk1aDZOMDRwTUdkcGt0bTlGMXhyb3FMZFoxT1RrLW1uUTA3RlYycjJhRXJmQVNPSDI4?oc=5",
+          "rss_description_text": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理 風傳媒",
+          "brand_detected": "多品牌提及（CoCo都可、麻古茶坊、可不可）",
           "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
           "parse_status": "多商品或合集報導",
           "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
@@ -8765,8 +8285,8 @@ const verifiedProductsPayload = {
           "social_engagement": "未取得（新聞來源無社群互動數）",
           "sentiment_and_intent": "未取得（未爬取消費者留言）",
           "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "網路溫度計 DailyView",
-          "title_clean": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看｜熱門話題"
+          "publisher_name": "風傳媒",
+          "title_clean": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理"
         },
         {
           "evidence_id": "GNEWS-069",
@@ -10852,8 +10372,8 @@ const verifiedProductsPayload = {
           "social_engagement": "未取得（新聞來源無社群互動數）",
           "sentiment_and_intent": "未取得（未爬取消費者留言）",
           "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-          "publisher_name": "風傳媒",
-          "title_clean": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理"
+          "publisher_name": "食尚玩家",
+          "title_clean": "CoCo珍奶39元、０元喝八曜和茶！雙12「手搖飲優惠」６間，可不可、麻古買一送一"
         },
         {
           "evidence_id": "GNEWS-092",
@@ -11480,7 +11000,7 @@ const verifiedProductsPayload = {
     {
       "product_id": "PROD-EVT-BRAND-362D9B09",
       "entity_type": "活動",
-      "launch_stage": "📌 延續觀察期（上市 22 天，仍在 30 天窗內）",
+      "launch_stage": "📌 延續觀察期（上市 24 天，仍在 30 天窗內）",
       "region": "台灣",
       "brand": "鶴茶樓",
       "brand_short": "鶴茶樓",
@@ -11756,57 +11276,13 @@ const verifiedProductsPayload = {
         "GNEWS-120",
         "GNEWS-069"
       ],
+      "current_period_ptt_ids": [],
       "recent_push_old_post_ids": [],
       "historical_ref_ptt_ids": [],
       "current_official_social_ids": [],
       "current_official_social_posts": [],
-      "annotated_ptt_evidence": [
-        {
-          "ptt_evidence_id": "PTT-DRINK-009",
-          "relevance_class": "CURRENT_INQUIRY",
-          "signal_subtype": "當期討論／詢問 (12/03)",
-          "valid_tasting_push_users": 0,
-          "valid_intent_promo_push_users": 0
-        }
-      ],
-      "annotated_yt_evidence": [
-        {
-          "video_id": "b5DY2Xj0IfE",
-          "url": "https://www.youtube.com/watch?v=b5DY2Xj0IfE",
-          "title": "必喝草莓季限量手搖飲！一杯100元的草莓甘露好喝嗎？ 鶴茶樓 五桐號 Mr.wish 進發家 歇腳亭",
-          "channel_name": "阿瑞不姓賴",
-          "published_time_text": "3 年前",
-          "view_count_text": "觀看次數：483次",
-          "view_count_numeric": 483,
-          "duration_text": "7:16",
-          "query_used": "五桐號 草莓系列 開箱",
-          "captured_at": "2026-12-24 07:00:18",
-          "yt_evidence_id": "YT-015",
-          "query_id": "YT-Q4",
-          "linked_product_ids": [
-            "EVT-BRAND-B19BABD1"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "-Jm2C3LpyZA",
-          "url": "https://www.youtube.com/watch?v=-Jm2C3LpyZA",
-          "title": "【2022草莓季】IG話題草莓蛋糕開箱！星巴克甜點、好市多新品好吃嗎？鶴茶樓滿滿17顆的草莓甘露太爽了吧！（星巴克、好市多、Mister donut、鶴茶樓、五桐號）",
-          "channel_name": "錢錢的避雷針",
-          "published_time_text": "4 年前",
-          "view_count_text": "觀看次數：7,215次",
-          "view_count_numeric": 7215,
-          "duration_text": "9:59",
-          "query_used": "五桐號 草莓系列 開箱",
-          "captured_at": "2026-12-24 07:00:18",
-          "yt_evidence_id": "YT-018",
-          "query_id": "YT-Q4",
-          "linked_product_ids": [
-            "EVT-BRAND-B19BABD1"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        }
-      ],
+      "annotated_ptt_evidence": [],
+      "annotated_yt_evidence": [],
       "coverage_badges": [
         "新聞RSS ✅",
         "PTT ✅",
@@ -11833,12 +11309,12 @@ const verifiedProductsPayload = {
           "品傳媒",
           "食尚玩家"
         ],
-        "current_period_ptt_count": 1,
+        "current_period_ptt_count": 0,
         "recent_push_old_post_count": 0,
         "historical_ref_ptt_count": 0,
-        "total_ptt_count": 1,
-        "total_ptt_pushes": 4,
-        "youtube_video_count": 2,
+        "total_ptt_count": 0,
+        "total_ptt_pushes": 0,
+        "youtube_video_count": 0,
         "current_youtube_count": 0,
         "social_index_count": 0,
         "current_official_social_count": 0,
@@ -11938,8 +11414,7 @@ const verifiedProductsPayload = {
           "title_clean": "喝買一送一！台北首間八曜和茶在內湖，2大開幕優惠、大湖草莓新品一次看|美食"
         }
       ],
-      "resolved_roundup_news": [],
-      "resolved_current_ptt": [
+      "resolved_roundup_news": [
         {
           "evidence_id": "GNEWS-083",
           "query_id": "Q1_TW_BEVERAGE_NEW",
@@ -12049,46 +11524,10 @@ const verifiedProductsPayload = {
           "title_clean": "草莓手搖冬季新品登場 大苑子12月12日開賣、八曜和茶、CoCo優惠整理"
         }
       ],
+      "resolved_current_ptt": [],
       "resolved_recent_push_ptt": [],
       "resolved_historical_ptt": [],
-      "resolved_youtube_videos": [
-        {
-          "video_id": "b5DY2Xj0IfE",
-          "url": "https://www.youtube.com/watch?v=b5DY2Xj0IfE",
-          "title": "必喝草莓季限量手搖飲！一杯100元的草莓甘露好喝嗎？ 鶴茶樓 五桐號 Mr.wish 進發家 歇腳亭",
-          "channel_name": "阿瑞不姓賴",
-          "published_time_text": "3 年前",
-          "view_count_text": "觀看次數：483次",
-          "view_count_numeric": 483,
-          "duration_text": "7:16",
-          "query_used": "五桐號 草莓系列 開箱",
-          "captured_at": "2026-12-24 07:00:18",
-          "yt_evidence_id": "YT-015",
-          "query_id": "YT-Q4",
-          "linked_product_ids": [
-            "EVT-BRAND-B19BABD1"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "-Jm2C3LpyZA",
-          "url": "https://www.youtube.com/watch?v=-Jm2C3LpyZA",
-          "title": "【2022草莓季】IG話題草莓蛋糕開箱！星巴克甜點、好市多新品好吃嗎？鶴茶樓滿滿17顆的草莓甘露太爽了吧！（星巴克、好市多、Mister donut、鶴茶樓、五桐號）",
-          "channel_name": "錢錢的避雷針",
-          "published_time_text": "4 年前",
-          "view_count_text": "觀看次數：7,215次",
-          "view_count_numeric": 7215,
-          "duration_text": "9:59",
-          "query_used": "五桐號 草莓系列 開箱",
-          "captured_at": "2026-12-24 07:00:18",
-          "yt_evidence_id": "YT-018",
-          "query_id": "YT-Q4",
-          "linked_product_ids": [
-            "EVT-BRAND-B19BABD1"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        }
-      ],
+      "resolved_youtube_videos": [],
       "resolved_social_posts": []
     },
     {
@@ -12347,7 +11786,6 @@ const verifiedProductsPayload = {
           "WalkerLand 窩客島",
           "Yahoo新聞",
           "Zeek玩家誌",
-          "udn",
           "品傳媒",
           "玩咖Playing",
           "食尚玩家"
@@ -12777,7 +12215,6 @@ const verifiedProductsPayload = {
           "UDN",
           "WalkerLand 窩客島",
           "Yahoo新聞",
-          "udn",
           "上報Up Media",
           "品傳媒",
           "玩咖Playing",
@@ -12821,7 +12258,7 @@ const verifiedProductsPayload = {
           "media_score": 7.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
-          "rank": 13
+          "rank": 15
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
@@ -13281,7 +12718,7 @@ const verifiedProductsPayload = {
           "media_score": 6.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
-          "rank": 16
+          "rank": 17
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
@@ -13912,7 +13349,7 @@ const verifiedProductsPayload = {
           "media_score": 7.5,
           "discussion_score": 0.0,
           "video_score": 0.0,
-          "rank": 19
+          "rank": 18
         },
         "Scheme_B_Discussion_Up": {
           "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
@@ -13920,7 +13357,7 @@ const verifiedProductsPayload = {
           "media_score": 6.8,
           "discussion_score": 0.0,
           "video_score": 0.0,
-          "rank": 19
+          "rank": 18
         },
         "Scheme_C_Strict_Roundup": {
           "label": "方案 C（合集新聞與跨界攻略權重減半）",
@@ -15440,10 +14877,10 @@ const verifiedProductsPayload = {
       "entity_type": "系列",
       "launch_stage": "🔥 發酵觀察期（上市 8～21 天，已觀察 13 天）",
       "region": "台灣",
-      "brand": "大茗本位製茶堂",
-      "brand_short": "大茗",
-      "product_name": "大茗本位製茶堂 — 「聖誕檔期」相關新品／活動報導",
-      "short_word": "大茗・聖誕檔期",
+      "brand": "萬波島嶼紅茶",
+      "brand_short": "萬波",
+      "product_name": "萬波島嶼紅茶 — 「草莓系列」相關新品／活動報導",
+      "short_word": "萬波・草莓系列",
       "item_types": [
         "促銷"
       ],
@@ -15489,79 +14926,7 @@ const verifiedProductsPayload = {
           "yt_evidence_id": "YT-018",
           "query_id": "YT-Q5",
           "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "4UQ1fj3EGqs",
-          "url": "https://www.youtube.com/watch?v=4UQ1fj3EGqs",
-          "title": "【完整版】台中網美的最愛女生一定要知道飲料店！#大茗本位製茶堂 #大茗 #酪梨奶蓋紅玉 #蘋果玉露青 #烤蕎麥凍奶青 #台中美食 #美食推薦 #yobro",
-          "channel_name": "好奇",
-          "published_time_text": "2 年前",
-          "view_count_text": "觀看次數：1,073次",
-          "view_count_numeric": 1073,
-          "duration_text": "1:30",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-011",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "CS1oVEbehLw",
-          "url": "https://www.youtube.com/watch?v=CS1oVEbehLw",
-          "title": "「對你/妳而言，怎樣才算是滿分的飲料?」【大茗形象影片】",
-          "channel_name": "大茗本位製茶堂",
-          "published_time_text": "2 年前",
-          "view_count_text": "觀看次數：311次",
-          "view_count_numeric": 311,
-          "duration_text": "1:02",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-012",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "ChNFZlI2ljM",
-          "url": "https://www.youtube.com/watch?v=ChNFZlI2ljM",
-          "title": "這杯是今年最好喝的果茶！大茗開箱",
-          "channel_name": "厭世甜點店",
-          "published_time_text": "3 年前",
-          "view_count_text": "觀看次數：112,748次",
-          "view_count_numeric": 112748,
-          "duration_text": "19:46",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-013",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
-          ],
-          "video_class": "HISTORICAL_VIDEO"
-        },
-        {
-          "video_id": "aN4HkZoU-2g",
-          "url": "https://www.youtube.com/watch?v=aN4HkZoU-2g",
-          "title": "大茗全品項開箱！一次喝37杯！私心推薦哪幾杯？我們的寶藏手搖！酪梨奶蓋好喝嗎？只有大茗才有的蕎麥凍？我們最愛的品項？這杯有洨味不要點！！｜內內",
-          "channel_name": "內內 Nene",
-          "published_time_text": "3 年前",
-          "view_count_text": "觀看次數：99,356次",
-          "view_count_numeric": 99356,
-          "duration_text": "26:02",
-          "query_used": "大茗本位製茶堂 聯名活動 開箱",
-          "captured_at": "2026-12-24 07:00:17",
-          "yt_evidence_id": "YT-014",
-          "query_id": "YT-Q3",
-          "linked_product_ids": [
-            "EVT-BRAND-D2791767"
+            "GENERAL"
           ],
           "video_class": "HISTORICAL_VIDEO"
         }
@@ -15586,7 +14951,7 @@ const verifiedProductsPayload = {
         "total_news_count": 7,
         "unique_publisher_count": 6,
         "unique_publishers": [
-          "CMoney",
+          "BEAUTY美人圈",
           "NOWnews今日新聞",
           "WalkerLand 窩客島",
           "上報Up Media",
@@ -15598,7 +14963,7 @@ const verifiedProductsPayload = {
         "historical_ref_ptt_count": 0,
         "total_ptt_count": 0,
         "total_ptt_pushes": 0,
-        "youtube_video_count": 0,
+        "youtube_video_count": 1,
         "current_youtube_count": 0,
         "social_index_count": 0,
         "current_official_social_count": 0,
@@ -15754,7 +15119,7 @@ const verifiedProductsPayload = {
           "title_clean": "2026必喝「草莓手搖」推薦：五桐號雪絨草莓奶酪、大苑子莓好時光、萬波米麻糬草莓歐蕾"
         },
         {
-          "evidence_id": "GNEWS-035",
+          "evidence_id": "GNEWS-043",
           "query_id": "Q1_TW_BEVERAGE_NEW",
           "query_string": "(手搖飲 OR 手搖杯) (新品 OR 新上市 OR 聯名 OR 買一送一) when:30d",
           "captured_at": "2026-12-26 10:46:22",
@@ -16122,11 +15487,11 @@ const verifiedProductsPayload = {
       "product_name": "一沐日 — 「聖誕檔期」相關新品／活動報導",
       "short_word": "一沐日・聖誕檔期",
       "item_types": [
-        "新品"
+        "促銷"
       ],
-      "info_status": "⏳ 單杯原價待內文核對（已採集新聞證據）",
-      "is_pending_confirm": true,
-      "flavor_category": "季節鮮果／果茶",
+      "info_status": "✅ 活動／促銷資訊已取得",
+      "is_pending_confirm": false,
+      "flavor_category": "聯名／綜合手搖飲",
       "price_promo": "詳見關聯新聞報導（Google News RSS 僅含標題與摘要，單杯原價待核對門市菜單）",
       "observation_weeks": [
         "2026-W52"
@@ -16263,8 +15628,8 @@ const verifiedNewsData = {
       "rss_url": "https://news.google.com/rss/search?q=%28%E6%89%8B%E6%90%96%E9%A3%B2%20OR%20%E6%89%8B%E6%90%96%E6%9D%AF%29%20%28%E6%96%B0%E5%93%81%20OR%20%E6%96%B0%E4%B8%8A%E5%B8%82%20OR%20%E8%81%AF%E5%90%8D%20OR%20%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%29%20when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "captured_at": "2026-12-26 10:46:22",
       "http_status": 200,
-      "raw_items_returned": 62,
-      "unique_items_saved": 62,
+      "raw_items_returned": 61,
+      "unique_items_saved": 61,
       "status": "已測試可取得"
     },
     {
@@ -19420,13 +18785,13 @@ const verifiedNewsData = {
       "published_at_raw": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source_platform": "Google News RSS",
       "source_role": "media",
-      "source_media": "中時新聞網",
-      "source_media_home": "https://www.chinatimes.com",
-      "rss_title": "39元珍奶回到10年前價！CoCo周三買一送一 3大手搖12月優惠開喝 - 中時新聞網",
-      "clean_title": "39元珍奶回到10年前價！CoCo周三買一送一 3大手搖12月優惠開喝",
-      "rss_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wTmxDTURSeE9LYUEteTBwTFRaQU9hSFdzd25ndnViaGJwQ1piQzNQaGlfNWVBTzR4V1p0Q1gxY1pnbXZzeUNJZ1FGM0ZzYnBwWU1lSzZ1aUljUEV0TnlIeXV6cWhPSlg4YktQRGZB?oc=5",
-      "rss_description_text": "39元珍奶回到10年前價！CoCo周三買一送一 3大手搖12月優惠開喝 中時新聞網",
-      "brand_detected": "CoCo都可",
+      "source_media": "鏡週刊Mirror Media",
+      "source_media_home": "https://www.mirrormedia.mg",
+      "rss_title": "珍奶價回到10年前！整個12月只要39元 - 鏡週刊Mirror Media",
+      "clean_title": "珍奶價回到10年前！整個12月只要39元",
+      "rss_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Sbi12Zzd6TllaOTlZcm5zeXVyVXBWclBnX0w4QkhEZlVRZU5NOG1FT0h4bjY5VV91R2duajVnTFVBTVBTdDkyaXlaQU9RbmQwWWk4V3lLTWJ3WVA0?oc=5",
+      "rss_description_text": "珍奶價回到10年前！整個12月只要39元 鏡週刊Mirror Media",
+      "brand_detected": "待確認品牌",
       "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
       "parse_status": "品名未明",
       "data_scope": "僅 RSS XML 欄位（未進入目標新聞網站爬取內文）",
@@ -19435,8 +18800,8 @@ const verifiedNewsData = {
       "social_engagement": "未取得（新聞來源無社群互動數）",
       "sentiment_and_intent": "未取得（未爬取消費者留言）",
       "commercial_signals": "未取得（無排隊/售罄/銷量實證）",
-      "publisher_name": "中時新聞網",
-      "title_clean": "39元珍奶回到10年前價！CoCo周三買一送一 3大手搖12月優惠開喝"
+      "publisher_name": "鏡週刊Mirror Media",
+      "title_clean": "珍奶價回到10年前！整個12月只要39元"
     },
     {
       "evidence_id": "GNEWS-118",
@@ -20078,7 +19443,7 @@ const newsEventsData = {
       "舊品回歸": 1,
       "促銷": 34,
       "合集": 3,
-      "其他／待單篇核對": 2
+      "其他／待單篇核對": 4
     },
     "category_record_counts": {
       "新品": 68,
@@ -20110,7 +19475,7 @@ const newsEventsData = {
             "published_at": "2026-12-04 16:00:00",
             "captured_at": "2026-12-26 10:46:22",
             "rss_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pUU9GcjBvbE5acHZkRU5PZTktZGdvY1hxa3MySEFKUVRDajFPYVN3TTRnYjFsUkVJam9QM2ZLYjlmNXpjWmV6X1V2ZE1USTRkQVBFNUVucw?oc=5",
-            "query_id": "Q2_TW_BRANDS",
+            "query_id": "Q1_TW_BEVERAGE_NEW",
             "brand_detected": "龜記",
             "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
             "parse_status": "品名未明"
@@ -20207,6 +19572,7 @@ const newsEventsData = {
       "brand_label": "大茗本位製茶堂",
       "event_title": "大茗本位製茶堂 — 「聯名活動」相關新品／活動報導",
       "event_categories": [
+        "新品",
         "促銷"
       ],
       "media_source_count": 9,
@@ -20318,7 +19684,6 @@ const newsEventsData = {
       "brand_label": "CoCo都可",
       "event_title": "CoCo都可 — 「聖誕檔期」相關新品／活動報導",
       "event_categories": [
-        "新品",
         "促銷"
       ],
       "media_source_count": 9,
@@ -20334,9 +19699,9 @@ const newsEventsData = {
             "captured_at": "2026-12-26 10:46:22",
             "rss_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXhoNjdIMUc4OGFGSkFCR21jc3F0ajBmdnM0VGRTVXY2Wl9NLVE5ZjZKSXFBZHhpYnBnR0NPZHpLY0xpWWZ0X0twdmttZXV4RjZsWFVaOGRUa3N1NWZzM3dJMVN1d2xoV1MzemVZYUFaWmowZ3UtSGZySGhFbVJsR19mNjc1ejFfRlZxeXNUbFpEanVHZFhKVkdGTUNzVWJpS2pocnQwYWxiNnZIZmRYVk1uU1ZOUk0?oc=5",
             "query_id": "Q1_TW_BEVERAGE_NEW",
-            "brand_detected": "大茗",
-            "candidate_product_name": "待確認候選：帕比順順 SUNSUN（取自標題引號，需核對內文）",
-            "parse_status": "單一候選待確認"
+            "brand_detected": "CoCo都可",
+            "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
+            "parse_status": "品名未明"
           },
           {
             "evidence_id": "GNEWS-039",
@@ -20436,7 +19801,7 @@ const newsEventsData = {
           "published_at": "2026-12-04 16:00:00",
           "captured_at": "2026-12-26 10:46:22",
           "rss_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pUU9GcjBvbE5acHZkRU5PZTktZGdvY1hxa3MySEFKUVRDajFPYVN3TTRnYjFsUkVJam9QM2ZLYjlmNXpjWmV6X1V2ZE1USTRkQVBFNUVucw?oc=5",
-          "query_id": "Q2_TW_BRANDS",
+          "query_id": "Q1_TW_BEVERAGE_NEW",
           "brand_detected": "龜記",
           "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
           "parse_status": "品名未明"
@@ -20602,7 +19967,7 @@ const newsEventsData = {
         "玩咖Playing",
         "造咖"
       ],
-      "unique_publisher_count": 12
+      "unique_publisher_count": 13
     },
     {
       "event_id": "EVT-BRAND-D2791767",
@@ -20870,127 +20235,6 @@ const newsEventsData = {
         "風傳媒"
       ],
       "unique_publisher_count": 9
-    },
-    {
-      "event_id": "EVT-BRAND-D2791767",
-      "brand_label": "大茗本位製茶堂",
-      "event_title": "大茗本位製茶堂 — 「聯名活動」相關新品／活動報導",
-      "event_categories": [
-        "新品",
-        "促銷"
-      ],
-      "is_merged_event": true,
-      "merge_basis": "同品牌（大茗本位製茶堂）且標題聚焦共同主題「聯名活動」之新聞報導。",
-      "source_records": [
-        {
-          "evidence_id": "GNEWS-001",
-          "title_clean": "大茗×帕比順順元旦聯名開賣 草莓芭樂手搖79元起 周邊249元起",
-          "publisher_name": "品傳媒",
-          "published_at": "2026-12-24 12:13:48",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vX2RZZGJ5VHY3cFhBczdCWlJPSXV5Rjc2ZGlvcHRPVHhZaldJbUNFN2J3djQyWmdoeTBSbUZIdEs4N0hvMTRTaWlFbXVUS0E?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        },
-        {
-          "evidence_id": "GNEWS-009",
-          "title_clean": "大茗 × 帕比順順元旦聯名！草莓紅心芭樂手搖、5款療癒周邊可愛登場",
-          "publisher_name": "Niusnews妞新聞",
-          "published_at": "2026-12-23 11:20:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xN05RX0lhRWI3VlFyc1RFeGhDTlNYVEJoMjdWdzVHTDVyUkh6QUljdzdKWVM4MUlsY2RDb21KbHc1YXVIdXJrTDEwMA?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        },
-        {
-          "evidence_id": "GNEWS-016",
-          "title_clean": "大茗聯名帕比順順！元旦限時31天「草莓奶綠」搭紅心芭樂奶蓋開賣，滿299元再送紅包袋快衝|美食",
-          "publisher_name": "WalkerLand 窩客島",
-          "published_at": "2026-12-23 06:00:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yU1JIYWctN25CUlY3bGsxZDl1V0ZsYnB5UDlCa1FmV0NqN2xZRWxMYjJaMWlLMFBuM0JqS0taVndNU0l5R2oxLUJDdlQ3Nlo2Zi1Gbm02NnRmUkhBZ0E?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認候選：草莓奶綠（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認"
-        },
-        {
-          "evidence_id": "GNEWS-020",
-          "title_clean": "大茗 ×「帕比順順 SUNSUN」聯名元旦登場！4 款周邊加價購搶先看 草莓紅心芭樂手搖飲新上市",
-          "publisher_name": "上報Up Media",
-          "published_at": "2026-12-22 19:00:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMLXZmVWtPTDNrYmVaWGlKajNiQWF6Sm9BbXhkdGpyTkdkN3dJY0R2TS1EWm9WTktMUWJKaGhtOWEzYlNIazl0MFpCd1gyUlZQTVVOcUhIY1BqZDg?oc=5",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認候選：帕比順順 SUNSUN（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認"
-        },
-        {
-          "evidence_id": "GNEWS-021",
-          "title_clean": "大茗推《帕比順順》聯名絨毛周邊　草莓芭樂3款飲品同步上市",
-          "publisher_name": "ETtoday旅遊雲",
-          "published_at": "2026-12-22 17:57:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DcjVfUDh5aW5rZTdYdERrSm9ST3FZXzB3UnV1NjBTRzZVUlk0dGRvTXNkaTh6Z3NkMXE4aHh4Ymo5a0Z4RThaalFrM0hDdnJNeHYtVkFRd2Q3QdIBT0FVX3lxTE56WXR4SUNqUkRpTWFVbFZHRy1wMWlCTGNLZVA1MjZmNXFVelVnakpUX0pTNG5MNWkwYnVJQ3VDakVCcGlvR0FuTlA4TGQxTDA?oc=5",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        },
-        {
-          "evidence_id": "GNEWS-022",
-          "title_clean": "手搖控元旦開搶！大茗聯名日本帕比順順、草莓芭樂新飲五款周邊登場- 尋夢新聞",
-          "publisher_name": "尋夢園聊天室",
-          "published_at": "2026-12-22 17:44:08",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OUUNJZ0dVYlQyblliQTFXUERzNjZJZVVmVU1mY1BXOEMtNGVfbVl1MHVqMzYxQ2N6aWRBcjRoX1IxejRhdzdfVS1IZDJkNmFYdlRpYjNUVzVNQQ?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        },
-        {
-          "evidence_id": "GNEWS-023",
-          "title_clean": "大茗聯名最Q「帕比順順」！草莓ｘ紅心芭樂手搖，大臉絨毛杯袋、卡套５周邊",
-          "publisher_name": "食尚玩家",
-          "published_at": "2026-12-22 17:40:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBySFZZOFlYQ0NjaEhLdE9aUFlFRUYwTGQxYTVBZWRYRW82cWRnakloZ2g1QkZzY240clhyMFUzNkV4dV94ZElYYVlIN1R4RHNoYkxyag?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認候選：帕比順順（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認"
-        },
-        {
-          "evidence_id": "GNEWS-025",
-          "title_clean": "大茗×帕比順順聯名1/1開賣！SUNSUN絨毛杯套等5大周邊必買，草莓×紅心芭樂手搖新品登場",
-          "publisher_name": "女人我最大",
-          "published_at": "2026-12-22 16:44:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZ3h2ZFd2d1BkN3AwYnM0bjdBaFZ6WnZxZTlILUlPLW04eS1mZVhPY1JzS0pPNnhGQ0Y0UUZaeG91d2dKS05XXzRBMjE4UDJSbFU4?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "大茗",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        }
-      ],
-      "source_count": 8,
-      "unique_publishers": [
-        "ETtoday旅遊雲",
-        "Niusnews妞新聞",
-        "WalkerLand 窩客島",
-        "上報Up Media",
-        "品傳媒",
-        "女人我最大",
-        "尋夢園聊天室",
-        "食尚玩家"
-      ],
-      "unique_publisher_count": 8
     },
     {
       "event_id": "EVT-BRAND-EC1FC3FC",
@@ -21263,46 +20507,17 @@ const newsEventsData = {
         "WalkerLand 窩客島",
         "上報Up Media"
       ],
-      "unique_publisher_count": 1
+      "unique_publisher_count": 2
     },
     {
-      "event_id": "EVT-BRAND-B322594C",
-      "brand_label": "一沐日",
-      "event_title": "一沐日 — 「聖誕檔期」相關新品／活動報導",
-      "event_categories": [
-        "促銷"
-      ],
-      "is_merged_event": true,
-      "merge_basis": "同品牌（一沐日）且標題聚焦共同主題「聖誕檔期」之新聞報導。",
-      "source_records": [
-        {
-          "evidence_id": "GNEWS-004",
-          "title_clean": "送限量聖誕紙袋｜一沐日｜最新優惠",
-          "publisher_name": "食尚玩家",
-          "published_at": "2026-12-23 19:59:08",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXaU5hX0FqQW1odWVmdUpQY0p5VnpnMXpUbVBtLXNhc1hTVGdjNUtRM2JVZE9aZzFqUGNrZEpySkpTZjFOeTVCbnR0MVV2WERpTVRBeUdn?oc=5",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "一沐日",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        }
-      ],
-      "source_count": 1,
-      "unique_publishers": [
-        "食尚玩家"
-      ],
-      "unique_publisher_count": 1
-    },
-    {
-      "event_id": "EVT-BRAND-3DC3E8BD",
-      "brand_label": "迷客夏",
-      "event_title": "迷客夏 — 「珍珠娜杯紅茶拿鐵」相關新品／活動報導",
+      "event_id": "EVT-BRAND-7156CF26",
+      "brand_label": "麻古茶坊",
+      "event_title": "麻古茶坊 — 「拾捌啡凡」相關新品／活動報導",
       "event_categories": [
         "新品"
       ],
       "is_merged_event": true,
-      "merge_basis": "同品牌（迷客夏）且標題聚焦共同主題「珍珠娜杯紅茶拿鐵」之新聞報導。",
+      "merge_basis": "同品牌（麻古茶坊）且標題聚焦共同主題「拾捌啡凡」之新聞報導。",
       "source_records": [
         {
           "evidence_id": "GNEWS-081",
@@ -21324,14 +20539,15 @@ const newsEventsData = {
           "captured_at": "2026-12-26 10:46:22",
           "rss_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnelRNY2ZOM1BlbmN0WmJ0SGhpZS1ZT2Etenl4OWx6REt0anVXT21fNFB0azNyWEpxbnVSb2ZYTXk0amwzZEtOUUpCT1YxMHlVVHc?oc=5",
           "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "迷客夏",
-          "candidate_product_name": "待確認候選：珍珠娜杯紅茶拿鐵（取自標題引號，需核對內文）",
+          "brand_detected": "麻古茶坊",
+          "candidate_product_name": "待確認候選：拾捌啡凡（取自標題引號，需核對內文）",
           "parse_status": "單一候選待確認"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "unique_publishers": [
-        "中華新聞雲／中華日報"
+        "中華新聞雲／中華日報",
+        "蕃新聞"
       ],
       "unique_publisher_count": 2
     },
@@ -21668,35 +20884,6 @@ const newsEventsData = {
       "source_count": 1,
       "unique_publishers": [
         "上報Up Media"
-      ],
-      "unique_publisher_count": 1
-    },
-    {
-      "event_id": "EVT-BRAND-7156CF26",
-      "brand_label": "麻古茶坊",
-      "event_title": "麻古茶坊 — 「拾捌啡凡」相關新品／活動報導",
-      "event_categories": [
-        "新品"
-      ],
-      "is_merged_event": true,
-      "merge_basis": "同品牌（麻古茶坊）且標題聚焦共同主題「拾捌啡凡」之新聞報導。",
-      "source_records": [
-        {
-          "evidence_id": "GNEWS-073",
-          "title_clean": "麻古茶坊跨足咖啡市場！18週年推「拾捌啡凡」系列 12/17正式開賣",
-          "publisher_name": "蕃新聞",
-          "published_at": "2026-12-11 16:00:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95aDRlUzcxNFpaaEplV0NYV0NjUUp2Q1B2NDcxVjhJZm15OTM4V3Q1VnhmeTRjQUgteWsxNktTT1pncE1DTmlFVXZVZThNSi1UR3c?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "麻古茶坊",
-          "candidate_product_name": "待確認候選：拾捌啡凡（取自標題引號，需核對內文）",
-          "parse_status": "單一候選待確認"
-        }
-      ],
-      "source_count": 1,
-      "unique_publishers": [
-        "蕃新聞"
       ],
       "unique_publisher_count": 1
     },
@@ -22124,19 +21311,7 @@ const newsEventsData = {
           "captured_at": "2026-12-26 10:46:22",
           "rss_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YTVFIX09sSHBPZHhGTVNhbzNWQVJUY3BkUkhrdjUxb3pSYlVySFlaZnJ4MVBWYkVMdl85dkFKYlA4TTE0SzJ3ek1IQ2E5WVUweUtHcA?oc=5",
           "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "多品牌提及（迷客夏、CoCo都可、功夫茶、大苑子）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導"
-        },
-        {
-          "evidence_id": "GNEWS-029",
-          "title_clean": "耶誕省錢喝爆！ 星巴克買1送1今限9小時、明搶CoCo百香雙響炮、大苑子2杯119元、迷客夏甜蜜99元",
-          "publisher_name": "UDN",
-          "published_at": "2026-12-22 10:57:18",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMGI4UFBoVFJQdHFOb09OUEZQNHlVNHljV2tGYk13U3VHcTJMUUtWOUxkVHpzQy1QWnE5X2FsWUh6QTl0UjZpeF85TlF3aTFycjRCdTN5azR0cmJZ?oc=5",
-          "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "多品牌提及（迷客夏、CoCo都可、星巴克、大苑子）",
+          "brand_detected": "多品牌提及（麻古茶坊、可不可、清心福全）",
           "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
           "parse_status": "多商品或合集報導"
         },
@@ -22148,31 +21323,7 @@ const newsEventsData = {
           "captured_at": "2026-12-26 10:46:22",
           "rss_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fcWlmbVgtZG9sSUJsejlyYWZRamRsOG1zM1M3MzdJRHE5Q2s5eFZ3R242YzZodDZVZFowTkVKekVWUXk2d1ZXcUl3bXE?oc=5",
           "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "待確認品牌",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        },
-        {
-          "evidence_id": "GNEWS-032",
-          "title_clean": "第２杯半價｜COMEBUY｜最新優惠",
-          "publisher_name": "食尚玩家",
-          "published_at": "2026-12-21 16:00:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oWmg1VXg2X2JaSVRTckR6XzR5b19BNEJVa1poT0x1TTVHQjBaeXdOQk5DMWFCQnJhbEZET1Bvd2oxTlBkN1RZZ0Y0S3BKY0xldlRNdVZR?oc=5",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "COMEBUY",
-          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
-          "parse_status": "品名未明"
-        },
-        {
-          "evidence_id": "GNEWS-036",
-          "title_clean": "草莓控的飲料主場！2026草莓手搖飲7大推薦，五桐號、萬波、大苑子必喝清單一次看|美食",
-          "publisher_name": "WalkerLand 窩客島",
-          "published_at": "2026-12-19 07:00:00",
-          "captured_at": "2026-12-24 06:59:56",
-          "rss_link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YR3AzZVFsWGdxU080UzZXRFRXNjV5YjB5Y2YxVWhLZWI2MzhuUll3eExodVlRbHc4QkNZRXdNZjZTamQ5ZFMwRTNhaEExcFRGV3JzdllYdDhUU2VQbGc?oc=5",
-          "query_id": "Q1_TW_BEVERAGE_NEW",
-          "brand_detected": "多品牌提及（五桐號、萬波、大苑子）",
+          "brand_detected": "多品牌提及（CoCo都可、麻古茶坊、可不可）",
           "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
           "parse_status": "多商品或合集報導"
         },
@@ -22629,9 +21780,9 @@ const newsEventsData = {
           "captured_at": "2026-12-26 10:46:22",
           "rss_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qM0dVVXVyOU52dlU0OWVTSUh5ZTlBcHM5RThRSUdJTDhrSTVVSGVCNFpkYV9Mb2J1VVF2MVhGZkFCbjFGVjY4OEllZnVBNU5POGtr?oc=5",
           "query_id": "Q2_TW_BRANDS",
-          "brand_detected": "多品牌提及（CoCo都可、八曜和茶、大苑子）",
-          "candidate_product_name": "待確認（標題提及多品牌或多品項／促銷活動）",
-          "parse_status": "多商品或合集報導"
+          "brand_detected": "待確認品牌",
+          "candidate_product_name": "待確認（標題未含明確單一品名，需開啟原文核對）",
+          "parse_status": "品名未明"
         },
         {
           "evidence_id": "GNEWS-087",
@@ -22991,9 +22142,8 @@ const newsEventsData = {
     {
       "event_id": "EVT-INDEPENDENT-GNEWS-094",
       "brand_label": "非單一手搖品牌／跨通路新聞（待單篇核對）",
-      "event_title": "【單篇獨立保留（未強制合併）】草莓控快衝！3大手搖冬季新品開喝 挑戰成功整單免費",
+      "event_title": "【單篇獨立保留（未強制合併）】知名手搖飲聯名活動太忙出包？店員臭臉「飲料砸桌」…還要她「1個月內別再訂」",
       "event_categories": [
-        "新品",
         "促銷"
       ],
       "is_merged_event": false,
