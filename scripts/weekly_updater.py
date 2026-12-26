@@ -965,7 +965,10 @@ function renderMatrixChart(filteredProducts) {
       label: {
         show: true,
         position: 'right',
-        formatter: () => `${pri.toFixed(1)} 分`,
+        formatter: () => {
+          const tName = pri >= 80 ? '爆紅' : (pri >= 60 ? '熱門' : (pri >= 40 ? '升溫' : '觀察'));
+          return `${pri.toFixed(1)} 分 (${tName})`;
+        },
         fontSize: 13,
         fontWeight: 'bold',
         color: pri >= 80 ? '#e11d48' : (pri >= 60 ? '#d97706' : (pri >= 40 ? '#059669' : '#0284c7'))
@@ -980,7 +983,12 @@ function renderMatrixChart(filteredProducts) {
       formatter: function(params) {
         if (!params || !params.length) return '';
         const d = params[0].data;
+        const pVal = d.priorityScore;
+        const tierBadge = pVal >= 80
+          ? '🔥 爆紅關注區 (80~100分)'
+          : (pVal >= 60 ? '🟠 熱門焦點區 (60~79分)' : (pVal >= 40 ? '🟢 穩健升溫區 (40~59分)' : '🔵 觀察名單區 (0~39分，屬初期追蹤，非評價難喝)'));
         return `<div style="font-weight:bold;font-size:15px;margin-bottom:6px;">${d.fullTitle}</div>
+                <div style="font-weight:bold;color:#0f172a;background:#f1f5f9;padding:4px 8px;border-radius:6px;margin-bottom:6px;">${tierBadge}</div>
                 🌟 <b>綜合熱度總分：${d.priorityScore.toFixed(1)} / 100 分</b><br/>
                 📰 媒體原始分：<b>${d.rawMedia.toFixed(1)} / 40</b><br/>
                 💬 討論原始分：<b>${d.rawDisc.toFixed(1)} / 40</b><br/>
@@ -993,7 +1001,7 @@ function renderMatrixChart(filteredProducts) {
       top: 0,
       textStyle: { fontSize: 14, fontWeight: 'bold' }
     },
-    grid: { left: '3%', right: '8%', top: '12%', bottom: '6%', containLabel: true },
+    grid: { left: '3%', right: '11%', top: '18%', bottom: '7%', containLabel: true },
     xAxis: {
       type: 'value',
       min: 0,
@@ -1013,7 +1021,55 @@ function renderMatrixChart(filteredProducts) {
         stack: 'total',
         barWidth: 20,
         data: mediaSeries,
-        itemStyle: { color: '#059669' }
+        itemStyle: { color: '#059669' },
+        markArea: {
+          silent: true,
+          data: [
+            [
+              {
+                name: '🔵 觀察名單區',
+                xAxis: 0,
+                itemStyle: { color: 'rgba(2, 132, 199, 0.06)' },
+                label: { show: true, position: 'insideTop', color: '#0369a1', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 39.9 }
+            ],
+            [
+              {
+                name: '🟢 穩健升溫區',
+                xAxis: 40,
+                itemStyle: { color: 'rgba(5, 150, 105, 0.07)' },
+                label: { show: true, position: 'insideTop', color: '#047857', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 59.9 }
+            ],
+            [
+              {
+                name: '🟠 熱門焦點區',
+                xAxis: 60,
+                itemStyle: { color: 'rgba(217, 119, 6, 0.08)' },
+                label: { show: true, position: 'insideTop', color: '#b45309', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 79.9 }
+            ],
+            [
+              {
+                name: '🔥 爆紅區',
+                xAxis: 80,
+                itemStyle: { color: 'rgba(225, 29, 72, 0.08)' },
+                label: { show: true, position: 'insideTop', color: '#be123c', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 100 }
+            ]
+          ]
+        },
+        markLine: {
+          silent: true,
+          symbol: 'none',
+          lineStyle: { type: 'dashed', color: '#94a3b8', width: 1.5 },
+          label: { show: false },
+          data: [{ xAxis: 40 }, { xAxis: 60 }, { xAxis: 80 }]
+        }
       },
       {
         name: '💬 消費者討論貢獻',

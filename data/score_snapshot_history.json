@@ -2,7 +2,7 @@
   "snapshots": [
     {
       "snapshot_id": "SNAP-20261226-V01",
-      "generated_at": "2026-12-26T10:54:41+08:00",
+      "generated_at": "2026-12-26T11:12:13+08:00",
       "model_version": "v0.1-trial",
       "rolling_window_range": "2026-11-26 ~ 2026-12-26",
       "parameters": {

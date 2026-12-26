@@ -7,7 +7,7 @@
 // ============================================================================
 
 const verifiedProductsPayload = {
-  "generated_at": "2026-12-26T10:54:41+08:00",
+  "generated_at": "2026-12-26T11:12:13+08:00",
   "model_metadata": {
     "model_version": "v0.1-trial",
     "rolling_window_days": 30,
@@ -89,7 +89,7 @@ const verifiedProductsPayload = {
   "crawl_batches": [
     {
       "batch_id": "BATCH-20261226-SCORE",
-      "executed_at": "2026-12-26 10:54:41",
+      "executed_at": "2026-12-26 11:12:13",
       "source_pipeline": "動態滾動 30 天計分引擎 (v0.1-trial)",
       "query_scope": "滾動觀察窗 2026-11-26 ~ 2026-12-26 + 敏感度測試",
       "records_collected": "自動歸納 24 項單品／系列／活動並產出分數與快照",
@@ -113,7 +113,7 @@ const verifiedProductsPayload = {
     },
     {
       "batch_id": "BATCH-20261226-GNEWS",
-      "executed_at": "2026-12-26 10:54:41",
+      "executed_at": "2026-12-26 11:12:13",
       "source_pipeline": "Google News RSS 台灣手搖飲新品與品牌檢索 (when:30d)",
       "query_scope": "Q1 (手搖飲新品/聯名/買一送一 30d) + Q2 (連鎖品牌新品 30d)",
       "records_collected": "依連結去重保存 140 筆新聞紀錄",
@@ -26371,7 +26371,10 @@ function renderMatrixChart(filteredProducts) {
       label: {
         show: true,
         position: 'right',
-        formatter: () => `${pri.toFixed(1)} 分`,
+        formatter: () => {
+          const tName = pri >= 80 ? '爆紅' : (pri >= 60 ? '熱門' : (pri >= 40 ? '升溫' : '觀察'));
+          return `${pri.toFixed(1)} 分 (${tName})`;
+        },
         fontSize: 13,
         fontWeight: 'bold',
         color: pri >= 80 ? '#e11d48' : (pri >= 60 ? '#d97706' : (pri >= 40 ? '#059669' : '#0284c7'))
@@ -26386,7 +26389,12 @@ function renderMatrixChart(filteredProducts) {
       formatter: function(params) {
         if (!params || !params.length) return '';
         const d = params[0].data;
+        const pVal = d.priorityScore;
+        const tierBadge = pVal >= 80
+          ? '🔥 爆紅關注區 (80~100分)'
+          : (pVal >= 60 ? '🟠 熱門焦點區 (60~79分)' : (pVal >= 40 ? '🟢 穩健升溫區 (40~59分)' : '🔵 觀察名單區 (0~39分，屬初期追蹤，非評價難喝)'));
         return `<div style="font-weight:bold;font-size:15px;margin-bottom:6px;">${d.fullTitle}</div>
+                <div style="font-weight:bold;color:#0f172a;background:#f1f5f9;padding:4px 8px;border-radius:6px;margin-bottom:6px;">${tierBadge}</div>
                 🌟 <b>綜合熱度總分：${d.priorityScore.toFixed(1)} / 100 分</b><br/>
                 📰 媒體原始分：<b>${d.rawMedia.toFixed(1)} / 40</b><br/>
                 💬 討論原始分：<b>${d.rawDisc.toFixed(1)} / 40</b><br/>
@@ -26399,7 +26407,7 @@ function renderMatrixChart(filteredProducts) {
       top: 0,
       textStyle: { fontSize: 14, fontWeight: 'bold' }
     },
-    grid: { left: '3%', right: '8%', top: '12%', bottom: '6%', containLabel: true },
+    grid: { left: '3%', right: '11%', top: '18%', bottom: '7%', containLabel: true },
     xAxis: {
       type: 'value',
       min: 0,
@@ -26419,7 +26427,55 @@ function renderMatrixChart(filteredProducts) {
         stack: 'total',
         barWidth: 20,
         data: mediaSeries,
-        itemStyle: { color: '#059669' }
+        itemStyle: { color: '#059669' },
+        markArea: {
+          silent: true,
+          data: [
+            [
+              {
+                name: '🔵 觀察名單區',
+                xAxis: 0,
+                itemStyle: { color: 'rgba(2, 132, 199, 0.06)' },
+                label: { show: true, position: 'insideTop', color: '#0369a1', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 39.9 }
+            ],
+            [
+              {
+                name: '🟢 穩健升溫區',
+                xAxis: 40,
+                itemStyle: { color: 'rgba(5, 150, 105, 0.07)' },
+                label: { show: true, position: 'insideTop', color: '#047857', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 59.9 }
+            ],
+            [
+              {
+                name: '🟠 熱門焦點區',
+                xAxis: 60,
+                itemStyle: { color: 'rgba(217, 119, 6, 0.08)' },
+                label: { show: true, position: 'insideTop', color: '#b45309', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 79.9 }
+            ],
+            [
+              {
+                name: '🔥 爆紅區',
+                xAxis: 80,
+                itemStyle: { color: 'rgba(225, 29, 72, 0.08)' },
+                label: { show: true, position: 'insideTop', color: '#be123c', fontWeight: 'bold', fontSize: 13, distance: 6 }
+              },
+              { xAxis: 100 }
+            ]
+          ]
+        },
+        markLine: {
+          silent: true,
+          symbol: 'none',
+          lineStyle: { type: 'dashed', color: '#94a3b8', width: 1.5 },
+          label: { show: false },
+          data: [{ xAxis: 40 }, { xAxis: 60 }, { xAxis: 80 }]
+        }
       },
       {
         name: '💬 消費者討論貢獻',
