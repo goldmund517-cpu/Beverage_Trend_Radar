@@ -1,7 +1,7 @@
 {
   "collection_metadata": {
     "source_name": "公開搜尋引擎社群索引 (Yahoo TW Search site:instagram.com / facebook.com / dcard.tw / threads.net)",
-    "executed_at": "2026-12-26 11:18:19",
+    "executed_at": "2026-12-30 00:26:19",
     "total_unique_posts": 0,
     "queries_executed": [
       {
@@ -17,8 +17,8 @@
         "query_id": "SOC-IG-2",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
-        "query_string": "site:instagram.com 大茗本位製茶堂 聯名活動",
-        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95&setlang=zh-Hant&cc=TW",
+        "query_string": "site:instagram.com CoCo都可 買一送一",
+        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80&setlang=zh-Hant&cc=TW",
         "http_status": 200,
         "items_found": 0
       },
@@ -26,8 +26,8 @@
         "query_id": "SOC-IG-3",
         "platform": "Instagram 公開貼文索引",
         "site_domain": "instagram.com",
-        "query_string": "site:instagram.com CoCo都可 聖誕檔期",
-        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F&setlang=zh-Hant&cc=TW",
+        "query_string": "site:instagram.com 大茗本位製茶堂 聯名活動",
+        "search_url": "https://www.bing.com/search?q=site%3Ainstagram.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95&setlang=zh-Hant&cc=TW",
         "http_status": 200,
         "items_found": 0
       },
@@ -44,8 +44,8 @@
         "query_id": "SOC-FB-2",
         "platform": "Facebook 粉專貼文索引",
         "site_domain": "facebook.com",
-        "query_string": "site:facebook.com 大茗本位製茶堂 聯名活動",
-        "search_url": "https://www.bing.com/search?q=site%3Afacebook.com%20%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95&setlang=zh-Hant&cc=TW",
+        "query_string": "site:facebook.com CoCo都可 買一送一",
+        "search_url": "https://www.bing.com/search?q=site%3Afacebook.com%20CoCo%E9%83%BD%E5%8F%AF%20%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80&setlang=zh-Hant&cc=TW",
         "http_status": 200,
         "items_found": 0
       },
