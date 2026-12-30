@@ -28,10 +28,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python scripts/collect_news_rss.py
-          python scripts/collect_ptt_and_events.py --force-ptt
-          python scripts/collect_youtube_and_social.py
-          python scripts/collect_brand_official.py
-          python scripts/collect_google_trends.py
+          python scripts/collect_ptt_and_events.py --force-ptt || echo "[WARN] PTT 採集遇到雲端阻擋，保留既有資料繼續更新"
+          python scripts/collect_youtube_and_social.py || echo "[WARN] YouTube/社群索引暫時受限"
+          python scripts/collect_brand_official.py || echo "[WARN] 品牌官網補充暫時受限"
+          python scripts/collect_google_trends.py || echo "[WARN] Google Trends 暫時受限"
           python scripts/weekly_updater.py
 
       - name: 4. 自動提交最新週期資料庫與前端數據至 main 分支 (自動觸發 GitHub Pages 部署)

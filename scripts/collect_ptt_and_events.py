@@ -516,26 +516,38 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
                 "articles": existing["articles"]
             }
 
+    def safe_fetch(target_url, label):
+        for attempt in range(2):
+            try:
+                return fetch_html(target_url)
+            except Exception as err:
+                print(f"[PTT 採集] {label} 請求受限 (第 {attempt + 1} 次): {err}")
+                if attempt == 0:
+                    time.sleep(1.5)
+        return ""
+
     print("[PTT 採集] 1. 正在讀取 PTT Drink 板最新文章列表 (https://www.ptt.cc/bbs/Drink/index.html)...")
     index_url = "https://www.ptt.cc/bbs/Drink/index.html"
-    index_html = fetch_html(index_url)
-    candidate_entries = parse_ptt_list_page(index_html, "PTT Drink 板最新列表頁 (index.html)")
+    index_html = safe_fetch(index_url, "Drink 最新列表")
+    candidate_entries = parse_ptt_list_page(index_html, "PTT Drink 板最新列表頁 (index.html)") if index_html else []
 
     m_prev = re.search(r'<a class="btn wide" href="(/bbs/Drink/index\d+\.html)">[^<]*上頁</a>', index_html)
     prev_page_url = None
     if m_prev:
         prev_page_url = "https://www.ptt.cc" + m_prev.group(1)
         print(f"[PTT 採集] 2. 正在讀取 PTT Drink 板上頁列表 ({prev_page_url})...")
-        time.sleep(0.35)
-        prev_html = fetch_html(prev_page_url)
-        candidate_entries.extend(parse_ptt_list_page(prev_html, f"PTT Drink 板上頁列表 ({m_prev.group(1)})"))
-        m_prev2 = re.search(r'<a class="btn wide" href="(/bbs/Drink/index\d+\.html)">[^<]*上頁</a>', prev_html)
-        if m_prev2:
-            prev2_url = "https://www.ptt.cc" + m_prev2.group(1)
-            print(f"[PTT 採集] 2b. 正在讀取 PTT Drink 板第 3 頁列表 ({prev2_url})...")
-            time.sleep(0.35)
-            prev2_html = fetch_html(prev2_url)
-            candidate_entries.extend(parse_ptt_list_page(prev2_html, f"PTT Drink 板第 3 頁 ({m_prev2.group(1)})"))
+        time.sleep(0.5)
+        prev_html = safe_fetch(prev_page_url, "Drink 上頁列表")
+        if prev_html:
+            candidate_entries.extend(parse_ptt_list_page(prev_html, f"PTT Drink 板上頁列表 ({m_prev.group(1)})"))
+            m_prev2 = re.search(r'<a class="btn wide" href="(/bbs/Drink/index\d+\.html)">[^<]*上頁</a>', prev_html)
+            if m_prev2:
+                prev2_url = "https://www.ptt.cc" + m_prev2.group(1)
+                print(f"[PTT 採集] 2b. 正在讀取 PTT Drink 板第 3 頁列表 ({prev2_url})...")
+                time.sleep(0.5)
+                prev2_html = safe_fetch(prev2_url, "Drink 第 3 頁列表")
+                if prev2_html:
+                    candidate_entries.extend(parse_ptt_list_page(prev2_html, f"PTT Drink 板第 3 頁 ({m_prev2.group(1)})"))
 
     default_brands = ["迷客夏", "CoCo", "龜記", "麻古", "大茗", "五桐號", "可不可", "八曜和茶"]
     search_queries = []
@@ -625,6 +637,18 @@ def collect_ptt_drink_sample(force_refresh=False, dynamic_brands=None):
             collected_articles.append(art)
         except Exception as e:
             print(f"     [!] 擷取失敗: {entry['url']} -> {e}")
+
+    if not collected_articles and os.path.exists(VERIFIED_PTT_PATH):
+        print("[PTT 採集] 本次雲端 IP 遭到 PTT 暫時阻擋 (0 篇)，降級保留既有已驗證 PTT 資料庫...")
+        with open(VERIFIED_PTT_PATH, "r", encoding="utf-8") as f:
+            existing = json.load(f)
+        return {
+            "board_url": existing.get("collection_metadata", {}).get("board_url", index_url),
+            "prev_page_url": existing.get("collection_metadata", {}).get("prev_page_url"),
+            "executed_at": existing.get("collection_metadata", {}).get("executed_at", datetime.now(TZ_TW).isoformat(timespec="seconds")),
+            "search_logs": search_logs,
+            "articles": existing.get("articles", [])
+        }
 
     return {
         "board_url": index_url,
