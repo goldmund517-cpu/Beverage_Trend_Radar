@@ -1,7 +1,7 @@
 {
   "collection_metadata": {
     "source_name": "主力手搖飲品牌官網最新消息（補充資訊）",
-    "executed_at": "2026-12-30 08:26:20",
+    "executed_at": "2026-12-31 15:40:47",
     "total_brands_checked": 6,
     "success_count": 3
   },
@@ -11,7 +11,7 @@
       "url": "https://www.milksha.com/news.php",
       "status": "成功取得",
       "http_status": 200,
-      "captured_at": "2026-12-30 08:26:20",
+      "captured_at": "2026-12-31 15:40:47",
       "recent_titles": [
         "ENGLISH",
         "Dec 16 2026 迷客夏高雄武廟店 飲品異常聲明",
@@ -27,7 +27,7 @@
       "url": "https://www.coco-tea.com/news",
       "status": "成功取得",
       "http_status": 200,
-      "captured_at": "2026-12-30 08:26:20",
+      "captured_at": "2026-12-31 15:40:47",
       "recent_titles": [
         "CoCo Story",
         "Products",
@@ -43,7 +43,7 @@
       "url": "https://www.macutea.com.tw/news",
       "status": "無法取得",
       "error": "HTTP Error 404: Not Found",
-      "captured_at": "2026-12-30 08:26:20",
+      "captured_at": "2026-12-31 15:40:47",
       "recent_titles": [],
       "detected_price_samples": []
     },
@@ -52,7 +52,7 @@
       "url": "https://www.wootea.com/news/",
       "status": "無法取得",
       "error": "HTTP Error 403: Forbidden",
-      "captured_at": "2026-12-30 08:26:20",
+      "captured_at": "2026-12-31 15:40:47",
       "recent_titles": [],
       "detected_price_samples": []
     },
@@ -61,7 +61,7 @@
       "url": "https://www.kebuke.com/news/",
       "status": "成功取得",
       "http_status": 200,
-      "captured_at": "2026-12-30 08:26:20",
+      "captured_at": "2026-12-31 15:40:47",
       "recent_titles": [
         "0800-000-961",
         "info@kebuke.com"
@@ -73,7 +73,7 @@
       "url": "https://guiji-group.com/news/",
       "status": "無法取得",
       "error": "HTTP Error 404: Not Found",
-      "captured_at": "2026-12-30 08:26:20",
+      "captured_at": "2026-12-31 15:40:47",
       "recent_titles": [],
       "detected_price_samples": []
     }

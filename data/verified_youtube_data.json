@@ -1,36 +1,36 @@
 {
   "collection_metadata": {
     "source_name": "YouTube 公開搜尋結果 (ytInitialData 實測採集)",
-    "executed_at": "2026-12-30 00:26:19",
-    "total_unique_videos": 20,
+    "executed_at": "2026-12-31 07:40:47",
+    "total_unique_videos": 19,
     "queries_executed": [
       {
         "query_id": "YT-Q1",
-        "query_string": "龜記茗品 聯名活動 開箱",
-        "search_url": "https://www.youtube.com/results?search_query=%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
-        "http_status": 200,
-        "items_found": 5
-      },
-      {
-        "query_id": "YT-Q2",
         "query_string": "CoCo都可 買一送一 開箱",
         "search_url": "https://www.youtube.com/results?search_query=CoCo%E9%83%BD%E5%8F%AF%20%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
         "http_status": 200,
-        "items_found": 0
+        "items_found": 1
+      },
+      {
+        "query_id": "YT-Q2",
+        "query_string": "清心福全 聖誕檔期 開箱",
+        "search_url": "https://www.youtube.com/results?search_query=%E6%B8%85%E5%BF%83%E7%A6%8F%E5%85%A8%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
+        "http_status": 200,
+        "items_found": 5
       },
       {
         "query_id": "YT-Q3",
         "query_string": "大茗本位製茶堂 聯名活動 開箱",
         "search_url": "https://www.youtube.com/results?search_query=%E5%A4%A7%E8%8C%97%E6%9C%AC%E4%BD%8D%E8%A3%BD%E8%8C%B6%E5%A0%82%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 4
       },
       {
         "query_id": "YT-Q4",
-        "query_string": "清心福全 聖誕檔期 開箱",
-        "search_url": "https://www.youtube.com/results?search_query=%E6%B8%85%E5%BF%83%E7%A6%8F%E5%85%A8%20%E8%81%96%E8%AA%95%E6%AA%94%E6%9C%9F%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
+        "query_string": "龜記茗品 聯名活動 開箱",
+        "search_url": "https://www.youtube.com/results?search_query=%E9%BE%9C%E8%A8%98%E8%8C%97%E5%93%81%20%E8%81%AF%E5%90%8D%E6%B4%BB%E5%8B%95%20%E9%96%8B%E7%AE%B1&hl=zh-TW&gl=TW",
         "http_status": 200,
-        "items_found": 5
+        "items_found": 4
       },
       {
         "query_id": "YT-Q5",
@@ -43,88 +43,105 @@
   },
   "videos": [
     {
-      "video_id": "8z12jHy5abc",
-      "url": "https://www.youtube.com/watch?v=8z12jHy5abc",
-      "title": "《決策者》龜記茗品創辦人 李其翰座右銘",
-      "channel_name": "民視讚夯 Formosa TV Thumbs Up",
+      "video_id": "AdwwiNB1fRU",
+      "url": "https://www.youtube.com/watch?v=AdwwiNB1fRU",
+      "title": "【CoCo 都可🧋🧋2杯99真香】",
+      "channel_name": "CoCo都可",
       "published_time_text": "1 年前",
-      "view_count_text": "觀看次數：1,476次",
-      "view_count_numeric": 1476,
-      "duration_text": "2:39",
-      "query_used": "龜記茗品 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:09",
+      "view_count_text": "觀看次數：744次",
+      "view_count_numeric": 744,
+      "duration_text": "0:12",
+      "query_used": "CoCo都可 買一送一 開箱",
+      "captured_at": "2026-12-31 07:40:36",
       "yt_evidence_id": "YT-001",
       "query_id": "YT-Q1",
       "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
+        "EVT-BRAND-EC1FC3FC"
       ]
     },
     {
-      "video_id": "TDEy1kNkyCU",
-      "url": "https://www.youtube.com/watch?v=TDEy1kNkyCU",
-      "title": "免費喝一個月龜記茗品，嚴選挑出四款必喝推薦！！",
-      "channel_name": "Yellow Wu",
-      "published_time_text": "7 年前",
-      "view_count_text": "觀看次數：1,787次",
-      "view_count_numeric": 1787,
-      "duration_text": "2:56",
-      "query_used": "龜記茗品 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:09",
+      "video_id": "5TdUiMLS38s",
+      "url": "https://www.youtube.com/watch?v=5TdUiMLS38s",
+      "title": "2026 7-11聖誕福袋也太會玩！電熱毯、全電壓電煮鍋，連購物車都會爬樓梯？！【毆睨Oni】",
+      "channel_name": "毆睨Oni",
+      "published_time_text": "1 個月前",
+      "view_count_text": "觀看次數：277,788次",
+      "view_count_numeric": 277788,
+      "duration_text": "35:53",
+      "query_used": "清心福全 聖誕檔期 開箱",
+      "captured_at": "2026-12-31 07:40:37",
       "yt_evidence_id": "YT-002",
-      "query_id": "YT-Q1",
+      "query_id": "YT-Q2",
       "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
+        "EVT-BRAND-416D8A22"
       ]
     },
     {
-      "video_id": "wstIrKLp9Dw",
-      "url": "https://www.youtube.com/watch?v=wstIrKLp9Dw",
-      "title": "【手搖杯開箱】全自動AI飲料店！科技UG🥤Uni Green超好喝？",
-      "channel_name": "搞神馬",
-      "published_time_text": "1 年前",
-      "view_count_text": "觀看次數：331,118次",
-      "view_count_numeric": 331118,
-      "duration_text": "11:03",
-      "query_used": "龜記茗品 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:09",
+      "video_id": "Fcq5a0i08Hg",
+      "url": "https://www.youtube.com/watch?v=Fcq5a0i08Hg",
+      "title": "”無預算”聖誕交換禮物!!!🎄🎁｜結果總金額竟然高達$100,000台幣...(*_*)｜想送對方什麼就送什麼🎅｜怎麼有這麼好的女友🥺💕",
+      "channel_name": "進藤喜彥 Yoziness",
+      "published_time_text": "3 年前",
+      "view_count_text": "觀看次數：296,095次",
+      "view_count_numeric": 296095,
+      "duration_text": "24:19",
+      "query_used": "清心福全 聖誕檔期 開箱",
+      "captured_at": "2026-12-31 07:40:37",
       "yt_evidence_id": "YT-003",
-      "query_id": "YT-Q1",
+      "query_id": "YT-Q2",
       "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
+        "EVT-BRAND-416D8A22"
       ]
     },
     {
-      "video_id": "wrK_NJbSFl0",
-      "url": "https://www.youtube.com/watch?v=wrK_NJbSFl0",
-      "title": "9月扭蛋新品，107款！海賊王、寶可夢、三麗鷗｜日本迷",
-      "channel_name": "日本迷",
-      "published_time_text": "11 天前",
-      "view_count_text": "觀看次數：18次",
-      "view_count_numeric": 18,
-      "duration_text": "9:55",
-      "query_used": "龜記茗品 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:09",
+      "video_id": "xhKNxeLeAjc",
+      "url": "https://www.youtube.com/watch?v=xhKNxeLeAjc",
+      "title": "【波波又趣喝#1】清心全福飲料開箱！店員推薦 vs 私心購買，結果讓我失望的是隱藏版！！！｜波波又趣吃",
+      "channel_name": "波波ㄡ趣吃",
+      "published_time_text": "3 年前",
+      "view_count_text": "觀看次數：1,498次",
+      "view_count_numeric": 1498,
+      "duration_text": "8:00",
+      "query_used": "清心福全 聖誕檔期 開箱",
+      "captured_at": "2026-12-31 07:40:37",
       "yt_evidence_id": "YT-004",
-      "query_id": "YT-Q1",
+      "query_id": "YT-Q2",
       "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
+        "EVT-BRAND-416D8A22"
       ]
     },
     {
-      "video_id": "jA8J78xnlFo",
-      "url": "https://www.youtube.com/watch?v=jA8J78xnlFo",
-      "title": "【手搖杯必喝】推薦🔥龜記10大排行！內行人才知道的飲料點法！",
-      "channel_name": "搞神馬",
-      "published_time_text": "10 個月前",
-      "view_count_text": "觀看次數：109,852次",
-      "view_count_numeric": 109852,
-      "duration_text": "11:16",
-      "query_used": "龜記茗品 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:09",
+      "video_id": "l7UNvWbmxSQ",
+      "url": "https://www.youtube.com/watch?v=l7UNvWbmxSQ",
+      "title": "最新》超商三麗鷗今開賣！ 7-11「丹寧」PK全家「白金聖誕」@newsebc",
+      "channel_name": "東森新聞 CH51",
+      "published_time_text": "1 個月前",
+      "view_count_text": "觀看次數：21,588次",
+      "view_count_numeric": 21588,
+      "duration_text": "2:10",
+      "query_used": "清心福全 聖誕檔期 開箱",
+      "captured_at": "2026-12-31 07:40:37",
       "yt_evidence_id": "YT-005",
-      "query_id": "YT-Q1",
+      "query_id": "YT-Q2",
       "linked_product_ids": [
-        "EVT-BRAND-884FBFC9"
+        "EVT-BRAND-416D8A22"
+      ]
+    },
+    {
+      "video_id": "4nS7T5Psft8",
+      "url": "https://www.youtube.com/watch?v=4nS7T5Psft8",
+      "title": "聖誕試茶禮包開箱直擊🔥",
+      "channel_name": "歐可行銷部",
+      "published_time_text": "4 週前",
+      "view_count_text": "觀看次數：12,930次",
+      "view_count_numeric": 12930,
+      "duration_text": "0:20",
+      "query_used": "清心福全 聖誕檔期 開箱",
+      "captured_at": "2026-12-31 07:40:37",
+      "yt_evidence_id": "YT-006",
+      "query_id": "YT-Q2",
+      "linked_product_ids": [
+        "EVT-BRAND-416D8A22"
       ]
     },
     {
@@ -137,8 +154,8 @@
       "view_count_numeric": 1073,
       "duration_text": "1:30",
       "query_used": "大茗本位製茶堂 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:11",
-      "yt_evidence_id": "YT-006",
+      "captured_at": "2026-12-31 07:40:38",
+      "yt_evidence_id": "YT-007",
       "query_id": "YT-Q3",
       "linked_product_ids": [
         "EVT-BRAND-D2791767"
@@ -154,24 +171,7 @@
       "view_count_numeric": 385,
       "duration_text": "10:32",
       "query_used": "大茗本位製茶堂 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:11",
-      "yt_evidence_id": "YT-007",
-      "query_id": "YT-Q3",
-      "linked_product_ids": [
-        "EVT-BRAND-D2791767"
-      ]
-    },
-    {
-      "video_id": "CS1oVEbehLw",
-      "url": "https://www.youtube.com/watch?v=CS1oVEbehLw",
-      "title": "「對你/妳而言，怎樣才算是滿分的飲料?」【大茗形象影片】",
-      "channel_name": "大茗本位製茶堂",
-      "published_time_text": "2 年前",
-      "view_count_text": "觀看次數：314次",
-      "view_count_numeric": 314,
-      "duration_text": "1:02",
-      "query_used": "大茗本位製茶堂 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:11",
+      "captured_at": "2026-12-31 07:40:38",
       "yt_evidence_id": "YT-008",
       "query_id": "YT-Q3",
       "linked_product_ids": [
@@ -184,11 +184,11 @@
       "title": "這杯是今年最好喝的果茶！大茗開箱",
       "channel_name": "厭世甜點店",
       "published_time_text": "3 年前",
-      "view_count_text": "觀看次數：112,769次",
-      "view_count_numeric": 112769,
+      "view_count_text": "觀看次數：112,784次",
+      "view_count_numeric": 112784,
       "duration_text": "19:46",
       "query_used": "大茗本位製茶堂 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:11",
+      "captured_at": "2026-12-31 07:40:38",
       "yt_evidence_id": "YT-009",
       "query_id": "YT-Q3",
       "linked_product_ids": [
@@ -196,16 +196,16 @@
       ]
     },
     {
-      "video_id": "_OBpDlo6kkk",
-      "url": "https://www.youtube.com/watch?v=_OBpDlo6kkk",
-      "title": "手搖新品!再睡５分鐘攜手哈利波特 迷客夏飲品升級.大茗萬聖限定｜TVBS新聞 @TVBSNEWS02",
-      "channel_name": "TVBS選新聞",
-      "published_time_text": "2 個月前",
-      "view_count_text": "觀看次數：622次",
-      "view_count_numeric": 622,
-      "duration_text": "1:30",
+      "video_id": "CS1oVEbehLw",
+      "url": "https://www.youtube.com/watch?v=CS1oVEbehLw",
+      "title": "「對你/妳而言，怎樣才算是滿分的飲料?」【大茗形象影片】",
+      "channel_name": "大茗本位製茶堂",
+      "published_time_text": "2 年前",
+      "view_count_text": "觀看次數：316次",
+      "view_count_numeric": 316,
+      "duration_text": "1:02",
       "query_used": "大茗本位製茶堂 聯名活動 開箱",
-      "captured_at": "2026-12-30 00:26:11",
+      "captured_at": "2026-12-31 07:40:38",
       "yt_evidence_id": "YT-010",
       "query_id": "YT-Q3",
       "linked_product_ids": [
@@ -213,88 +213,71 @@
       ]
     },
     {
-      "video_id": "5TdUiMLS38s",
-      "url": "https://www.youtube.com/watch?v=5TdUiMLS38s",
-      "title": "2026 7-11聖誕福袋也太會玩！電熱毯、全電壓電煮鍋，連購物車都會爬樓梯？！【毆睨Oni】",
-      "channel_name": "毆睨Oni",
-      "published_time_text": "4 週前",
-      "view_count_text": "觀看次數：274,992次",
-      "view_count_numeric": 274992,
-      "duration_text": "35:53",
-      "query_used": "清心福全 聖誕檔期 開箱",
-      "captured_at": "2026-12-30 00:26:12",
+      "video_id": "8z12jHy5abc",
+      "url": "https://www.youtube.com/watch?v=8z12jHy5abc",
+      "title": "《決策者》龜記茗品創辦人 李其翰座右銘",
+      "channel_name": "民視讚夯 Formosa TV Thumbs Up",
+      "published_time_text": "1 年前",
+      "view_count_text": "觀看次數：1,477次",
+      "view_count_numeric": 1477,
+      "duration_text": "2:39",
+      "query_used": "龜記茗品 聯名活動 開箱",
+      "captured_at": "2026-12-31 07:40:39",
       "yt_evidence_id": "YT-011",
       "query_id": "YT-Q4",
       "linked_product_ids": [
-        "EVT-BRAND-416D8A22"
+        "EVT-BRAND-884FBFC9"
       ]
     },
     {
-      "video_id": "oYjKLXqUR7Y",
-      "url": "https://www.youtube.com/watch?v=oYjKLXqUR7Y",
-      "title": "小胖！我一定要買咖波炒鍋！【7-11聖誕福袋】 2026",
-      "channel_name": "Chu",
-      "published_time_text": "15 小時前",
-      "view_count_text": "觀看次數：941次",
-      "view_count_numeric": 941,
-      "duration_text": "3:45",
-      "query_used": "清心福全 聖誕檔期 開箱",
-      "captured_at": "2026-12-30 00:26:12",
+      "video_id": "g6AkhdSreVg",
+      "url": "https://www.youtube.com/watch?v=g6AkhdSreVg",
+      "title": "零踩雷！龜記這9杯超必喝😍集結粉絲清單💗",
+      "channel_name": "吃吧!Dana & Una",
+      "published_time_text": "3 年前",
+      "view_count_text": "觀看次數：37,678次",
+      "view_count_numeric": 37678,
+      "duration_text": "13:27",
+      "query_used": "龜記茗品 聯名活動 開箱",
+      "captured_at": "2026-12-31 07:40:39",
       "yt_evidence_id": "YT-012",
       "query_id": "YT-Q4",
       "linked_product_ids": [
-        "EVT-BRAND-416D8A22"
+        "EVT-BRAND-884FBFC9"
       ]
     },
     {
-      "video_id": "xhKNxeLeAjc",
-      "url": "https://www.youtube.com/watch?v=xhKNxeLeAjc",
-      "title": "【波波又趣喝#1】清心全福飲料開箱！店員推薦 vs 私心購買，結果讓我失望的是隱藏版！！！｜波波又趣吃",
-      "channel_name": "波波ㄡ趣吃",
+      "video_id": "G2uPW9-j4yo",
+      "url": "https://www.youtube.com/watch?v=G2uPW9-j4yo",
+      "title": "【開箱出任務】龜記茗品之一日手搖飲店員體驗！甜度、冰塊、特調這麼多記得住嗎？",
+      "channel_name": "東風衛視",
       "published_time_text": "3 年前",
-      "view_count_text": "觀看次數：1,498次",
-      "view_count_numeric": 1498,
-      "duration_text": "8:00",
-      "query_used": "清心福全 聖誕檔期 開箱",
-      "captured_at": "2026-12-30 00:26:12",
+      "view_count_text": "觀看次數：1,370次",
+      "view_count_numeric": 1370,
+      "duration_text": "5:10",
+      "query_used": "龜記茗品 聯名活動 開箱",
+      "captured_at": "2026-12-31 07:40:39",
       "yt_evidence_id": "YT-013",
       "query_id": "YT-Q4",
       "linked_product_ids": [
-        "EVT-BRAND-416D8A22"
+        "EVT-BRAND-884FBFC9"
       ]
     },
     {
-      "video_id": "rl9-DMRnq6A",
-      "url": "https://www.youtube.com/watch?v=rl9-DMRnq6A",
-      "title": "Vlogmas 2026 🎄 聖誕週全紀錄！5本日雜＋美樂蒂＆Jill Stuart開箱、粉紅靴穿搭與聖誕大餐",
-      "channel_name": "愛吃的肥橘",
-      "published_time_text": "2 天前",
-      "view_count_text": "觀看次數：139次",
-      "view_count_numeric": 139,
-      "duration_text": "10:13",
-      "query_used": "清心福全 聖誕檔期 開箱",
-      "captured_at": "2026-12-30 00:26:12",
+      "video_id": "TDEy1kNkyCU",
+      "url": "https://www.youtube.com/watch?v=TDEy1kNkyCU",
+      "title": "免費喝一個月龜記茗品，嚴選挑出四款必喝推薦！！",
+      "channel_name": "Yellow Wu",
+      "published_time_text": "7 年前",
+      "view_count_text": "觀看次數：1,787次",
+      "view_count_numeric": 1787,
+      "duration_text": "2:56",
+      "query_used": "龜記茗品 聯名活動 開箱",
+      "captured_at": "2026-12-31 07:40:39",
       "yt_evidence_id": "YT-014",
       "query_id": "YT-Q4",
       "linked_product_ids": [
-        "EVT-BRAND-416D8A22"
-      ]
-    },
-    {
-      "video_id": "DLMmbdLTBEk",
-      "url": "https://www.youtube.com/watch?v=DLMmbdLTBEk",
-      "title": "（採購）聖誕節文具大採購!這次居然買到要開車來載!!?",
-      "channel_name": "喪屍老爸",
-      "published_time_text": "2 年前",
-      "view_count_text": "觀看次數：354,184次",
-      "view_count_numeric": 354184,
-      "duration_text": "9:37",
-      "query_used": "清心福全 聖誕檔期 開箱",
-      "captured_at": "2026-12-30 00:26:12",
-      "yt_evidence_id": "YT-015",
-      "query_id": "YT-Q4",
-      "linked_product_ids": [
-        "EVT-BRAND-416D8A22"
+        "EVT-BRAND-884FBFC9"
       ]
     },
     {
@@ -307,8 +290,8 @@
       "view_count_numeric": 6282,
       "duration_text": "5:12",
       "query_used": "台灣 手搖飲 新品 開箱 2026",
-      "captured_at": "2026-12-30 00:26:13",
-      "yt_evidence_id": "YT-016",
+      "captured_at": "2026-12-31 07:40:40",
+      "yt_evidence_id": "YT-015",
       "query_id": "YT-Q5",
       "linked_product_ids": [
         "GENERAL"
@@ -320,29 +303,29 @@
       "title": "【2026全台手搖飲排行榜TOP10】第一名居然不是五十嵐？台灣人最愛的國民飲料揭曉！",
       "channel_name": "FORMOSA PROUD 寶島驕傲",
       "published_time_text": "11 個月前",
-      "view_count_text": "觀看次數：437次",
-      "view_count_numeric": 437,
+      "view_count_text": "觀看次數：440次",
+      "view_count_numeric": 440,
       "duration_text": "8:34",
       "query_used": "台灣 手搖飲 新品 開箱 2026",
-      "captured_at": "2026-12-30 00:26:13",
-      "yt_evidence_id": "YT-017",
+      "captured_at": "2026-12-31 07:40:40",
+      "yt_evidence_id": "YT-016",
       "query_id": "YT-Q5",
       "linked_product_ids": [
         "GENERAL"
       ]
     },
     {
-      "video_id": "h237fDU7fXw",
-      "url": "https://www.youtube.com/watch?v=h237fDU7fXw",
-      "title": "手搖飲50嵐12/30起漲 最多貴15元 |【民生八方事】| 2026122916 #八大民生新聞",
-      "channel_name": "八大民生新聞",
-      "published_time_text": "12 小時前",
-      "view_count_text": "觀看次數：1,070次",
-      "view_count_numeric": 1070,
-      "duration_text": "1:42",
+      "video_id": "aYr3nm9GI0w",
+      "url": "https://www.youtube.com/watch?v=aYr3nm9GI0w",
+      "title": "2026手搖新品大亂鬥！7大品牌15款實測，這杯根本就是甜點吧！",
+      "channel_name": "厭世甜點店",
+      "published_time_text": "1 個月前",
+      "view_count_text": "觀看次數：383,428次",
+      "view_count_numeric": 383428,
+      "duration_text": "22:59",
       "query_used": "台灣 手搖飲 新品 開箱 2026",
-      "captured_at": "2026-12-30 00:26:13",
-      "yt_evidence_id": "YT-018",
+      "captured_at": "2026-12-31 07:40:40",
+      "yt_evidence_id": "YT-017",
       "query_id": "YT-Q5",
       "linked_product_ids": [
         "GENERAL"
@@ -358,25 +341,25 @@
       "view_count_numeric": 4193,
       "duration_text": "1:45",
       "query_used": "台灣 手搖飲 新品 開箱 2026",
-      "captured_at": "2026-12-30 00:26:13",
-      "yt_evidence_id": "YT-019",
+      "captured_at": "2026-12-31 07:40:40",
+      "yt_evidence_id": "YT-018",
       "query_id": "YT-Q5",
       "linked_product_ids": [
         "GENERAL"
       ]
     },
     {
-      "video_id": "aYr3nm9GI0w",
-      "url": "https://www.youtube.com/watch?v=aYr3nm9GI0w",
-      "title": "2026手搖新品大亂鬥！7大品牌15款實測，這杯根本就是甜點吧！",
-      "channel_name": "厭世甜點店",
-      "published_time_text": "1 個月前",
-      "view_count_text": "觀看次數：383,166次",
-      "view_count_numeric": 383166,
-      "duration_text": "22:59",
+      "video_id": "s9R2xxhI0m0",
+      "url": "https://www.youtube.com/watch?v=s9R2xxhI0m0",
+      "title": "【美食開箱】那些你可能沒看過的飲料店🧋不同品牌手搖開箱😋隱藏在巷弄中的飲料探索💘｜話盒子",
+      "channel_name": "話盒子",
+      "published_time_text": "10 個月前",
+      "view_count_text": "觀看次數：273次",
+      "view_count_numeric": 273,
+      "duration_text": "11:43",
       "query_used": "台灣 手搖飲 新品 開箱 2026",
-      "captured_at": "2026-12-30 00:26:13",
-      "yt_evidence_id": "YT-020",
+      "captured_at": "2026-12-31 07:40:40",
+      "yt_evidence_id": "YT-019",
       "query_id": "YT-Q5",
       "linked_product_ids": [
         "GENERAL"

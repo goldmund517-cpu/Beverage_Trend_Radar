@@ -1,6 +1,1169 @@
 {
   "snapshots": [
     {
+      "snapshot_id": "SNAP-20261231-V01",
+      "generated_at": "2026-12-31T15:40:55+08:00",
+      "model_version": "v0.1-trial",
+      "rolling_window_range": "2026-12-01 ~ 2026-12-31",
+      "parameters": {
+        "model_version": "v0.1-trial",
+        "rolling_window_days": 30,
+        "rolling_window_range": "2026-12-01 ~ 2026-12-31",
+        "media_cap": 40.0,
+        "focused_publisher_unit": 3.5,
+        "focused_publisher_cap": 28.0,
+        "roundup_news_unit": 0.5,
+        "roundup_news_cap": 6.0,
+        "official_social_unit": 2.0,
+        "official_social_cap": 6.0,
+        "discussion_cap": 40.0,
+        "ptt_tasting_post_unit": 12.0,
+        "ptt_inquiry_post_unit": 6.0,
+        "ptt_promo_post_unit": 4.0,
+        "ptt_old_post_active_trigger": 4.0,
+        "ptt_push_tasting_unit": 2.0,
+        "ptt_push_intent_promo_unit": 1.5,
+        "ptt_push_per_post_cap": 10.0,
+        "video_cap": 20.0,
+        "yt_single_long_unit": 5.0,
+        "yt_single_short_unit": 3.0,
+        "yt_collab_guide_unit": 3.5,
+        "yt_multi_brand_news_unit": 1.5,
+        "yt_view_tier_1k": 2.0,
+        "yt_view_tier_5k": 3.0
+      },
+      "items": [
+        {
+          "product_id": "PROD-EVT-BRAND-EC1FC3FC",
+          "entity_type": "單品",
+          "brand": "CoCo都可",
+          "product_name": "CoCo都可 — 「買一送一」相關新品／活動報導",
+          "media_score": 34.0,
+          "discussion_score": 28.0,
+          "video_score": 0.0,
+          "priority_score": 89.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 9 家 × 3.5 = 28.0 分（達上限 28.0 分）",
+            "[媒體] 當期跨品牌合集提及 33 筆 × 0.5（按合集比重折減）= 6.0 分",
+            "[討論] PTT-DRINK-024 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-039 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-051 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/12/09)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-052 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/09/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-053 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/23)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-073 當期促銷情報文（當期情報／聯名訊息 (12/22)）：+4.0 分",
+            "[討論] PTT-DRINK-073 當期目標相關有效推文（實測 4 人×2.0 ＋ 購買/促銷意圖 3 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-074 當期促銷情報文（當期情報／聯名訊息 (12/02)）：+4.0 分",
+            "[討論] PTT-DRINK-074 當期目標相關有效推文（實測 17 人×2.0 ＋ 購買/促銷意圖 15 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-075 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/11/01)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-001 為非當期舊片（1 年前，觀看次數：744次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 34.0 ＋ 討論 28.0 ＋ 影音 0.0 = 62.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 89.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 89.9,
+              "media_score": 34.0,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 1
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 85.3,
+              "media_score": 28.4,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 1
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 87.4,
+              "media_score": 31.0,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 1
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-A4545226",
+          "entity_type": "單品",
+          "brand": "CoCo都可",
+          "product_name": "CoCo都可 — 「聖誕檔期」相關新品／活動報導",
+          "media_score": 30.5,
+          "discussion_score": 28.0,
+          "video_score": 0.0,
+          "priority_score": 87.0,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 7 家 × 3.5 = 24.5 分",
+            "[媒體] 當期跨品牌合集提及 33 筆 × 0.5（按合集比重折減）= 6.0 分",
+            "[討論] PTT-DRINK-024 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-039 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-051 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/12/09)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-052 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/09/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-053 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/23)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-073 當期促銷情報文（當期情報／聯名訊息 (12/22)）：+4.0 分",
+            "[討論] PTT-DRINK-073 當期目標相關有效推文（實測 4 人×2.0 ＋ 購買/促銷意圖 3 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-074 當期促銷情報文（當期情報／聯名訊息 (12/02)）：+4.0 分",
+            "[討論] PTT-DRINK-074 當期目標相關有效推文（實測 17 人×2.0 ＋ 購買/促銷意圖 15 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-075 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/11/01)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-001 為非當期舊片（1 年前，觀看次數：744次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 30.5 ＋ 討論 28.0 ＋ 影音 0.0 = 58.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 87.0 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 87.0,
+              "media_score": 30.5,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 2
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 82.9,
+              "media_score": 25.6,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 2
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 84.5,
+              "media_score": 27.5,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 2
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-7A229923",
+          "entity_type": "系列",
+          "brand": "CoCo都可",
+          "product_name": "CoCo都可 — 「奶茶系列」相關新品／活動報導",
+          "media_score": 9.5,
+          "discussion_score": 28.0,
+          "video_score": 0.0,
+          "priority_score": 68.0,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 1 家 × 3.5 = 3.5 分",
+            "[媒體] 當期跨品牌合集提及 33 筆 × 0.5（按合集比重折減）= 6.0 分",
+            "[討論] PTT-DRINK-024 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-039 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-051 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/12/09)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-052 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/09/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-053 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/23)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-073 當期促銷情報文（當期情報／聯名訊息 (12/22)）：+4.0 分",
+            "[討論] PTT-DRINK-073 當期目標相關有效推文（實測 4 人×2.0 ＋ 購買/促銷意圖 3 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-074 當期促銷情報文（當期情報／聯名訊息 (12/02)）：+4.0 分",
+            "[討論] PTT-DRINK-074 當期目標相關有效推文（實測 17 人×2.0 ＋ 購買/促銷意圖 15 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-075 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/11/01)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-001 為非當期舊片（1 年前，觀看次數：744次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 9.5 ＋ 討論 28.0 ＋ 影音 0.0 = 37.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 68.0 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 68.0,
+              "media_score": 9.5,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 3
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 67.3,
+              "media_score": 8.8,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 3
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 64.9,
+              "media_score": 6.5,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 3
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-5E48A76E",
+          "entity_type": "活動",
+          "brand": "CoCo都可",
+          "product_name": "CoCo都可 — 「聯名活動」相關新品／活動報導",
+          "media_score": 9.5,
+          "discussion_score": 28.0,
+          "video_score": 0.0,
+          "priority_score": 68.0,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 1 家 × 3.5 = 3.5 分",
+            "[媒體] 當期跨品牌合集提及 33 筆 × 0.5（按合集比重折減）= 6.0 分",
+            "[討論] PTT-DRINK-024 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-039 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-051 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/12/09)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-052 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/09/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-053 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/23)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-073 當期促銷情報文（當期情報／聯名訊息 (12/22)）：+4.0 分",
+            "[討論] PTT-DRINK-073 當期目標相關有效推文（實測 4 人×2.0 ＋ 購買/促銷意圖 3 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-074 當期促銷情報文（當期情報／聯名訊息 (12/02)）：+4.0 分",
+            "[討論] PTT-DRINK-074 當期目標相關有效推文（實測 17 人×2.0 ＋ 購買/促銷意圖 15 人×1.5，同帳號去重）= +10.0 分（達單篇推文上限 10.0 分）",
+            "[討論] PTT-DRINK-075 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/11/01)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-001 為非當期舊片（1 年前，觀看次數：744次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 9.5 ＋ 討論 28.0 ＋ 影音 0.0 = 37.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 68.0 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 68.0,
+              "media_score": 9.5,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 4
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 67.3,
+              "media_score": 8.8,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 4
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 64.9,
+              "media_score": 6.5,
+              "discussion_score": 28.0,
+              "video_score": 0.0,
+              "rank": 4
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-362D9B09",
+          "entity_type": "活動",
+          "brand": "鶴茶樓",
+          "product_name": "鶴茶樓 — 「聯名活動」相關新品／活動報導",
+          "media_score": 29.0,
+          "discussion_score": 6.0,
+          "video_score": 0.0,
+          "priority_score": 65.5,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 10 家 × 3.5 = 28.0 分（達上限 28.0 分）",
+            "[媒體] 當期跨品牌合集提及 2 筆 × 0.5（按合集比重折減）= 1.0 分",
+            "[討論] PTT-DRINK-009 當期消費詢問／討論文（當期討論／詢問 (12/03)）：+6.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-046 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/03)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-064 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/11/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-065 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/09/26)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 29.0 ＋ 討論 6.0 ＋ 影音 0.0 = 35.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 65.5 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 65.5,
+              "media_score": 29.0,
+              "discussion_score": 6.0,
+              "video_score": 0.0,
+              "rank": 5
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 61.1,
+              "media_score": 23.4,
+              "discussion_score": 7.5,
+              "video_score": 0.0,
+              "rank": 5
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 64.9,
+              "media_score": 28.5,
+              "discussion_score": 6.0,
+              "video_score": 0.0,
+              "rank": 5
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-EAFE7F40",
+          "entity_type": "活動",
+          "brand": "茶湯會",
+          "product_name": "茶湯會 — 「聯名活動」相關新品／活動報導",
+          "media_score": 32.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 62.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 9 家 × 3.5 = 28.0 分（達上限 28.0 分）",
+            "[媒體] 當期跨品牌合集提及 9 筆 × 0.5（按合集比重折減）= 4.5 分",
+            "[討論] PTT-DRINK-026 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/29)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 32.5 ＋ 討論 0.0 ＋ 影音 0.0 = 32.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 62.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 62.9,
+              "media_score": 32.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 6
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 56.7,
+              "media_score": 26.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 6
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 60.4,
+              "media_score": 30.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 6
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-884FBFC9",
+          "entity_type": "活動",
+          "brand": "龜記茗品",
+          "product_name": "龜記茗品 — 「聯名活動」相關新品／活動報導",
+          "media_score": 31.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 61.8,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 9 家 × 3.5 = 28.0 分（達上限 28.0 分）",
+            "[媒體] 當期跨品牌合集提及 7 筆 × 0.5（按合集比重折減）= 3.5 分",
+            "[討論] PTT-DRINK-021 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/07)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-022 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-042 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-043 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/28)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-047 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/05)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-062 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/07/21)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-011 為非當期舊片（1 年前，觀看次數：1,477次），列歷史參考 = 0.0 分",
+            "[影音] YT-012 為非當期舊片（3 年前，觀看次數：37,678次），列歷史參考 = 0.0 分",
+            "[影音] YT-013 為非當期舊片（3 年前，觀看次數：1,370次），列歷史參考 = 0.0 分",
+            "[影音] YT-014 為非當期舊片（7 年前，觀看次數：1,787次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 31.5 ＋ 討論 0.0 ＋ 影音 0.0 = 31.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 61.8 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 61.8,
+              "media_score": 31.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 7
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 55.6,
+              "media_score": 25.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 7
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 59.9,
+              "media_score": 29.75,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 7
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-D2791767",
+          "entity_type": "活動",
+          "brand": "大茗本位製茶堂",
+          "product_name": "大茗本位製茶堂 — 「聯名活動」相關新品／活動報導",
+          "media_score": 31.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 61.3,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 10 家 × 3.5 = 28.0 分（達上限 28.0 分）",
+            "[媒體] 當期跨品牌合集提及 6 筆 × 0.5（按合集比重折減）= 3.0 分",
+            "[討論] PTT-DRINK-025 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/29)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-058 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/01/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-059 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/08/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-060 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/05/05)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-061 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2024/02/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-080 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/19)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-007 為非當期舊片（2 年前，觀看次數：1,073次），列歷史參考 = 0.0 分",
+            "[影音] YT-008 為非當期舊片（1 年前，觀看次數：385次），列歷史參考 = 0.0 分",
+            "[影音] YT-009 為非當期舊片（3 年前，觀看次數：112,784次），列歷史參考 = 0.0 分",
+            "[影音] YT-010 為非當期舊片（2 年前，觀看次數：316次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 31.0 ＋ 討論 0.0 ＋ 影音 0.0 = 31.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 61.3 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 61.3,
+              "media_score": 31.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 8
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 55.0,
+              "media_score": 25.4,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 8
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 59.6,
+              "media_score": 29.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 8
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-416D8A22",
+          "entity_type": "單品",
+          "brand": "清心福全",
+          "product_name": "清心福全 — 「聖誕檔期」相關新品／活動報導",
+          "media_score": 28.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 58.5,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 9 家 × 3.5 = 28.0 分（達上限 28.0 分）",
+            "[媒體] 當期跨品牌合集提及 1 筆 × 0.5（按合集比重折減）= 0.5 分",
+            "[討論] PTT-DRINK-054 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2021/11/26)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-055 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2019/02/11)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-056 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2018/02/24)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-057 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2017/05/06)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-076 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/05/12)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-077 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2024/10/01)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-078 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2022/06/13)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 28.5 ＋ 討論 0.0 ＋ 影音 0.0 = 28.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 58.5 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 58.5,
+              "media_score": 28.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 9
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 52.0,
+              "media_score": 22.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 9
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 58.2,
+              "media_score": 28.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 9
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-B19BABD1",
+          "entity_type": "系列",
+          "brand": "五桐號",
+          "product_name": "五桐號 — 「草莓系列」相關新品／活動報導",
+          "media_score": 25.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 54.5,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 6 家 × 3.5 = 21.0 分",
+            "[媒體] 當期跨品牌合集提及 8 筆 × 0.5（按合集比重折減）= 4.0 分",
+            "[討論] PTT-DRINK-035 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/01)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-069 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/11/10)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-070 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/08/31)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-071 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/08/28)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-072 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/04/29)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 25.0 ＋ 討論 0.0 ＋ 影音 0.0 = 25.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 54.5 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 54.5,
+              "media_score": 25.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 10
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 49.4,
+              "media_score": 20.8,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 10
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 52.1,
+              "media_score": 23.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 10
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-72DA8114",
+          "entity_type": "系列",
+          "brand": "萬波島嶼紅茶",
+          "product_name": "萬波島嶼紅茶 — 「草莓系列」相關新品／活動報導",
+          "media_score": 25.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 54.5,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 6 家 × 3.5 = 21.0 分",
+            "[媒體] 當期跨品牌合集提及 8 筆 × 0.5（按合集比重折減）= 4.0 分",
+            "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
+            "[影音] YT-015 為非當期舊片（4 年前，觀看次數：6,282次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 25.0 ＋ 討論 0.0 ＋ 影音 0.0 = 25.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 54.5 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 54.5,
+              "media_score": 25.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 11
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 49.4,
+              "media_score": 20.8,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 11
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 52.1,
+              "media_score": 23.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 11
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-CDA71A8D",
+          "entity_type": "單品",
+          "brand": "星巴克",
+          "product_name": "星巴克 — 「買一送一」相關新品／活動報導",
+          "media_score": 17.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 45.0,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 4 家 × 3.5 = 14.0 分",
+            "[媒體] 當期跨品牌合集提及 7 筆 × 0.5（按合集比重折減）= 3.5 分",
+            "[討論] PTT-DRINK-004 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/09/22)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-008 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/11/22)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-032 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/03/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-048 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/09)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-015 為非當期舊片（4 年前，觀看次數：6,282次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 17.5 ＋ 討論 0.0 ＋ 影音 0.0 = 17.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 45.0 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 45.0,
+              "media_score": 17.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 12
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 41.0,
+              "media_score": 14.7,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 12
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 42.5,
+              "media_score": 15.75,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 12
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-ACF0B6BC",
+          "entity_type": "單品",
+          "brand": "迷客夏",
+          "product_name": "迷客夏 — 「聖誕檔期」相關新品／活動報導",
+          "media_score": 16.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 42.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 3 家 × 3.5 = 10.5 分",
+            "[媒體] 當期跨品牌合集提及 11 筆 × 0.5（按合集比重折減）= 5.5 分",
+            "[討論] PTT-DRINK-015 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/06/11)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-027 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/08/05)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-039 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-050 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/13)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-066 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/06)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-067 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/05/18)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 16.0 ＋ 討論 0.0 ＋ 影音 0.0 = 16.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 42.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 42.9,
+              "media_score": 16.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 13
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 39.8,
+              "media_score": 13.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 14
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 38.8,
+              "media_score": 13.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 16
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-09AECFB8",
+          "entity_type": "單品",
+          "brand": "迷客夏",
+          "product_name": "迷客夏 — 「酸奶硬珍珠」相關新品／活動報導",
+          "media_score": 16.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 42.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 3 家 × 3.5 = 10.5 分",
+            "[媒體] 當期跨品牌合集提及 11 筆 × 0.5（按合集比重折減）= 5.5 分",
+            "[討論] PTT-DRINK-015 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/06/11)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-027 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/08/05)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-039 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/08)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-050 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/13)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-066 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/06)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-067 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/05/18)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 16.0 ＋ 討論 0.0 ＋ 影音 0.0 = 16.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 42.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 42.9,
+              "media_score": 16.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 14
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 39.8,
+              "media_score": 13.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 15
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 38.8,
+              "media_score": 13.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 17
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-64F0CDEC",
+          "entity_type": "活動",
+          "brand": "大苑子",
+          "product_name": "大苑子 — 「聯名活動」相關新品／活動報導",
+          "media_score": 16.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 42.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 3 家 × 3.5 = 10.5 分",
+            "[媒體] 當期跨品牌合集提及 11 筆 × 0.5（按合集比重折減）= 5.5 分",
+            "[討論] PTT-DRINK-040 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/09)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-053 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/23)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 16.0 ＋ 討論 0.0 ＋ 影音 0.0 = 16.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 42.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 42.9,
+              "media_score": 16.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 15
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 39.8,
+              "media_score": 13.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 16
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 38.8,
+              "media_score": 13.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 18
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-A33D5C26",
+          "entity_type": "單品",
+          "brand": "八曜和茶",
+          "product_name": "八曜和茶 — 「買一送一」相關新品／活動報導",
+          "media_score": 16.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 42.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 4 家 × 3.5 = 14.0 分",
+            "[媒體] 當期跨品牌合集提及 4 筆 × 0.5（按合集比重折減）= 2.0 分",
+            "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 16.0 ＋ 討論 0.0 ＋ 影音 0.0 = 16.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 42.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 42.9,
+              "media_score": 16.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 16
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 38.7,
+              "media_score": 13.2,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 17
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 41.4,
+              "media_score": 15.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 13
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-0F338271",
+          "entity_type": "系列",
+          "brand": "再睡5分鐘",
+          "product_name": "再睡5分鐘 — 「抹茶系列」相關新品／活動報導",
+          "media_score": 14.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 40.7,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 4 家 × 3.5 = 14.0 分",
+            "[媒體] 當期跨品牌合集提及 1 筆 × 0.5（按合集比重折減）= 0.5 分",
+            "[討論] PTT-DRINK-025 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/07/29)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 14.5 ＋ 討論 0.0 ＋ 影音 0.0 = 14.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 40.7 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 40.7,
+              "media_score": 14.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 17
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 36.3,
+              "media_score": 11.7,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 19
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 40.3,
+              "media_score": 14.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 14
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-C9C7E2E7",
+          "entity_type": "活動",
+          "brand": "星巴克",
+          "product_name": "星巴克 — 「聯名活動」相關新品／活動報導",
+          "media_score": 14.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 39.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 3 家 × 3.5 = 10.5 分",
+            "[媒體] 當期跨品牌合集提及 7 筆 × 0.5（按合集比重折減）= 3.5 分",
+            "[討論] PTT-DRINK-004 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/09/22)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-008 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/11/22)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-032 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/03/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-048 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/09)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-015 為非當期舊片（4 年前，觀看次數：6,282次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 14.0 ＋ 討論 0.0 ＋ 影音 0.0 = 14.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 39.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 39.9,
+              "media_score": 14.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 18
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 36.6,
+              "media_score": 11.9,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 18
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 37.2,
+              "media_score": 12.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 19
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-32CAF6A2",
+          "entity_type": "活動",
+          "brand": "鶴茶樓",
+          "product_name": "鶴茶樓 — 「7款周邊＋4種杯身」相關新品／活動報導",
+          "media_score": 8.0,
+          "discussion_score": 6.0,
+          "video_score": 0.0,
+          "priority_score": 39.9,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 2 家 × 3.5 = 7.0 分",
+            "[媒體] 當期跨品牌合集提及 2 筆 × 0.5（按合集比重折減）= 1.0 分",
+            "[討論] PTT-DRINK-009 當期消費詢問／討論文（當期討論／詢問 (12/03)）：+6.0 分",
+            "[討論] PTT-DRINK-045 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/04/30)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-046 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/03)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-064 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/11/15)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-065 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/09/26)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 8.0 ＋ 討論 6.0 ＋ 影音 0.0 = 14.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 39.9 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 39.9,
+              "media_score": 8.0,
+              "discussion_score": 6.0,
+              "video_score": 0.0,
+              "rank": 19
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 40.1,
+              "media_score": 6.6,
+              "discussion_score": 7.5,
+              "video_score": 0.0,
+              "rank": 13
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 39.2,
+              "media_score": 7.5,
+              "discussion_score": 6.0,
+              "video_score": 0.0,
+              "rank": 15
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-ECD166AA",
+          "entity_type": "單品",
+          "brand": "可不可熟成紅茶",
+          "product_name": "可不可熟成紅茶 — 「買一送一」相關新品／活動報導",
+          "media_score": 13.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 38.4,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 2 家 × 3.5 = 7.0 分",
+            "[媒體] 當期跨品牌合集提及 13 筆 × 0.5（按合集比重折減）= 6.0 分",
+            "[討論] PTT-DRINK-003 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/09/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-012 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2026/05/19)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 13.0 ＋ 討論 0.0 ＋ 影音 0.0 = 13.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 38.4 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 38.4,
+              "media_score": 13.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 20
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 36.1,
+              "media_score": 11.6,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 20
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 33.4,
+              "media_score": 10.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 21
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-26F639D3",
+          "entity_type": "系列",
+          "brand": "八曜和茶",
+          "product_name": "八曜和茶 — 「草莓系列」相關新品／活動報導",
+          "media_score": 12.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 37.6,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 3 家 × 3.5 = 10.5 分",
+            "[媒體] 當期跨品牌合集提及 4 筆 × 0.5（按合集比重折減）= 2.0 分",
+            "[討論] 當期 30 天滾動窗內無直接 PTT 試喝或目標推文（未檢出不倒扣）= 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 12.5 ＋ 討論 0.0 ＋ 影音 0.0 = 12.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 37.6 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 37.6,
+              "media_score": 12.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 21
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 34.1,
+              "media_score": 10.4,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 22
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 36.0,
+              "media_score": 11.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 20
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-7156CF26",
+          "entity_type": "單品",
+          "brand": "麻古茶坊",
+          "product_name": "麻古茶坊 — 「拾捌啡凡」相關新品／活動報導",
+          "media_score": 12.0,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 36.8,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 2 家 × 3.5 = 7.0 分",
+            "[媒體] 當期跨品牌合集提及 10 筆 × 0.5（按合集比重折減）= 5.0 分",
+            "[討論] PTT-DRINK-051 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/12/09)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-053 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/06/23)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-059 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/08/20)），依規不計入當期分 = 0.0 分",
+            "[討論] PTT-DRINK-068 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2025/05/20)），依規不計入當期分 = 0.0 分",
+            "[影音] YT-015 為非當期舊片（4 年前，觀看次數：6,282次），列歷史參考 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 12.0 ＋ 討論 0.0 ＋ 影音 0.0 = 12.0 ➔ 經熱度曲線校準後【綜合熱度關注分】= 36.8 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 36.8,
+              "media_score": 12.0,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 22
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 34.5,
+              "media_score": 10.6,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 21
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 32.5,
+              "media_score": 9.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 22
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-90186935",
+          "entity_type": "單品",
+          "brand": "50嵐",
+          "product_name": "50嵐 — 「最多貴15元」相關新品／活動報導",
+          "media_score": 11.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 36.0,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 2 家 × 3.5 = 7.0 分",
+            "[媒體] 當期跨品牌合集提及 9 筆 × 0.5（按合集比重折減）= 4.5 分",
+            "[討論] PTT-DRINK-056 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2018/02/24)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 11.5 ＋ 討論 0.0 ＋ 影音 0.0 = 11.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 36.0 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 36.0,
+              "media_score": 11.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 23
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 33.6,
+              "media_score": 10.1,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 23
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 32.1,
+              "media_score": 9.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 23
+            }
+          }
+        },
+        {
+          "product_id": "PROD-EVT-BRAND-06D34B26",
+          "entity_type": "單品",
+          "brand": "50嵐",
+          "product_name": "50嵐 — 「估最多貴15元」相關新品／活動報導",
+          "media_score": 11.5,
+          "discussion_score": 0.0,
+          "video_score": 0.0,
+          "priority_score": 36.0,
+          "score_breakdown": [
+            "[媒體] 當期單品/專題獨立媒體 2 家 × 3.5 = 7.0 分",
+            "[媒體] 當期跨品牌合集提及 9 筆 × 0.5（按合集比重折減）= 4.5 分",
+            "[討論] PTT-DRINK-056 為超過 30 天之歷史參考文（超過30天之同品牌歷史參考 (2018/02/24)），依規不計入當期分 = 0.0 分",
+            "[影音] 當期 30 天無對應 YouTube 實測或報導影片 = 0.0 分",
+            "👉 原始三維度加總 = 媒體 11.5 ＋ 討論 0.0 ＋ 影音 0.0 = 11.5 ➔ 經熱度曲線校準後【綜合熱度關注分】= 36.0 分"
+          ],
+          "sensitivity_scores": {
+            "Scheme_A_Baseline": {
+              "label": "方案 A（基準試行版 40/40/20）",
+              "priority_score": 36.0,
+              "media_score": 11.5,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 24
+            },
+            "Scheme_B_Discussion_Up": {
+              "label": "方案 B（降媒體權重 -20% ／ 升消費者討論 +25%）",
+              "priority_score": 33.6,
+              "media_score": 10.1,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 24
+            },
+            "Scheme_C_Strict_Roundup": {
+              "label": "方案 C（合集新聞與跨界攻略權重減半）",
+              "priority_score": 32.1,
+              "media_score": 9.25,
+              "discussion_score": 0.0,
+              "video_score": 0.0,
+              "rank": 24
+            }
+          }
+        }
+      ]
+    },
+    {
       "snapshot_id": "SNAP-20261230-V01",
       "generated_at": "2026-12-30T08:26:28+08:00",
       "model_version": "v0.1-trial",
